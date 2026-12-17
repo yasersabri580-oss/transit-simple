@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent
 # Offline browser harness: exact module bodies, no network requests.
 # Only imports/exports are linked in memory; storage is sandbox-local.
-MODULES = ['numbers','store','finance','transport','cargo','i18n','ui','financial-ui','transport-ui','cargo-ui','app']
+MODULES = ['numbers','store','finance','transport','cargo','i18n','ui','financial-ui','transport-ui','cargo-ui','reports','reports-ui','app']
 def bundle(source):
     chunks=['window.__localModules = {};', "Object.defineProperty(window,'localStorage',{configurable:true,value:(()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),clear:()=>m.clear()}})()});"]
     for name in MODULES:

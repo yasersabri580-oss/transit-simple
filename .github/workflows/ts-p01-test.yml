@@ -1,7 +1,7 @@
-name: TS-P01 through TS-P04 acceptance
+name: TS-P01 through TS-P05 acceptance
 on:
   push:
-    branches: [main]
+    branches: [main, ts-p05-acceptance]
     paths:
       - 'prototype/**'
       - '.github/workflows/ts-p01-test.yml'
@@ -11,7 +11,7 @@ permissions:
 jobs:
   acceptance:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,3 +32,4 @@ jobs:
           python prototype/tests/transport_browser_test.py
 
           python prototype/tests/cargo_browser_test.py
+          python prototype/tests/reports_browser_test.py
