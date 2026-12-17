@@ -1,5 +1,6 @@
 """TS-P02 actual browser workflows in both languages and all widths."""
 from playwright.sync_api import sync_playwright
+from picker_test_helper import choose
 URL="http://127.0.0.1:8000/"
 with sync_playwright() as p:
     browser=p.chromium.launch(channel="chrome")
@@ -26,9 +27,9 @@ with sync_playwright() as p:
             def op(kind,amount,person=False,custom=False,date="2026-01-01"):
                 click("[data-new="+kind+"]")
                 if person and page.locator("#op-person").input_value()=="":
-                    page.locator("#person-search").fill("Test Person")
-                    page.locator("#op-person").select_option(index=1)
+                    choose(page,"#op-person",index=1,query="Test Person")
                 if custom:
+                    click(".category-options summary")
                     page.locator("#new-category").fill("Custom category")
                     click("#add-category")
                 elif kind in ("income","expense"):
@@ -54,13 +55,13 @@ with sync_playwright() as p:
             assert page.locator("#finance-list [data-op]").count()==0
             go("home");assert "43,000" in page.locator(".amount bdi").inner_text()
             page.locator("#currency").select_option("USD");assert page.locator(".amount bdi").inner_text()=="0"
-            click("[data-new=receive]");page.locator("#op-person").select_option(index=1);page.locator("#op-amount").fill("0.1");page.locator("#op-description").fill("USD")
+            click("[data-new=receive]");choose(page,"#op-person",index=1);page.locator("#op-amount").fill("0.1");page.locator("#op-description").fill("USD")
             page.evaluate("()=>{const f=document.querySelector('#modal form');f.dispatchEvent(new Event('submit',{cancelable:true}));f.dispatchEvent(new Event('submit',{cancelable:true}));}")
             assert page.locator(".amount bdi").inner_text()=="0.1"
             page.reload();assert page.locator("#currency").input_value()=="USD";assert page.locator(".amount bdi").inner_text()=="0.1"
             page.locator("#currency").select_option("AFN")
             page.locator("#language").select_option("ps-AF" if lang=="fa-AF" else "fa-AF")
-            go("persons/1");click("#delete-person");click("#modal [data-confirm]")
+            go("persons/1");click(".secondary-actions summary");click("#delete-person");click("#modal [data-confirm]")
             go("home");assert "55,000" in page.locator(".amount bdi").inner_text()
             page.locator("#currency").select_option("USD");assert page.locator(".amount bdi").inner_text()=="0"
             check();assert not errors,errors;assert not external,external

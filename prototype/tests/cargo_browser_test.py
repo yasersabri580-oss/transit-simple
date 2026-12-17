@@ -1,4 +1,5 @@
 from playwright.sync_api import sync_playwright
+from picker_test_helper import choose
 URL="http://127.0.0.1:8000/"
 with sync_playwright() as p:
     browser=p.chromium.launch(channel="chrome")
@@ -15,7 +16,7 @@ with sync_playwright() as p:
                 page.wait_for_function("r=>location.hash==='#'+r&&document.querySelector('main')?.dataset.route===r.split('/')[0]",arg=r)
             def click(q):page.locator(q).click()
             def fill(q,v):page.locator(q).fill(v)
-            def select(q,v):page.locator(q).select_option(v)
+            def select(q,v):choose(page,q,v)
             def check():
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
                 if page.locator("#modal").is_visible():assert page.locator("#modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
@@ -46,7 +47,7 @@ with sync_playwright() as p:
                 click(f"[data-goods-{typ}='0']");fill("#move-qty",q);save()
             move("transfer","60");move("delivery","60");assert "40" in page.locator("[data-goods='0']").inner_text()
             move("delivery","50");assert "-10" in page.locator("[data-goods='0']").inner_text()
-            click("#transfer-preview");assert "60" in page.locator("#modal").inner_text();click("#modal [data-close]")
+            click("#trader-tab-transfers");click("#transfer-preview");assert "60" in page.locator("#modal").inner_text();click("#modal [data-close]")
             go("shipments/1/entry/1");page.locator("#origin-preview").wait_for();click("#origin-preview");assert "9.5" in page.locator("#modal").inner_text();assert "Oil" in page.locator("#modal").inner_text();click("#modal [data-close]")
             click("#entry-edit");fill("#entry-qty-1","120");save()
             click("#entry-expense");page.locator("#op-category").select_option(index=1);fill("#op-amount","5000");save();assert "5,000" in page.locator("#entry-total").inner_text()

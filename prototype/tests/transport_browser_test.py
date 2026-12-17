@@ -1,4 +1,5 @@
 from playwright.sync_api import sync_playwright
+from picker_test_helper import choose
 URL="http://127.0.0.1:8000/"
 with sync_playwright() as p:
     browser=p.chromium.launch(channel="chrome")
@@ -23,7 +24,7 @@ with sync_playwright() as p:
             go("persons")
             for name in ("Trader","Driver"):
                 click("#add-person");fill("#p-name",name);save()
-            go("vehicles");click("#transport-add");fill("#v-vehicle_number","12");fill("#v-plate_number","X");page.locator("#v-type").select_option("tanker");page.locator("#v-owner").select_option("1");save()
+            go("vehicles");click("#transport-add");fill("#v-vehicle_number","12");fill("#v-plate_number","X");page.locator("#v-type").select_option("tanker");choose(page,"#v-owner","1");save()
             fill("#transport-search","X");assert page.locator("#transport-list a").count()==1
             click("#transport-list a");page.locator("#vehicle-total").wait_for();click("#transport-edit");fill("#v-brand","Test");save()
             click("#vehicle-expense");page.locator("#op-category").select_option(index=1);fill("#op-amount","5000");save()
@@ -34,7 +35,7 @@ with sync_playwright() as p:
             go("expenses");click("[data-new=expense]");page.locator("#op-category").select_option(index=1);fill("#op-amount","3000");save()
             assert "8,000" in page.locator("#list-total").inner_text()
             go("home");assert "-8,000" in page.locator(".amount bdi").inner_text()
-            go("waybills");click("#transport-add");fill("#w-number","12");fill("#w-trader-search","Trader");page.locator("#w-trader").select_option("1");fill("#w-driver-search","Driver");page.locator("#w-driver").select_option("2")
+            go("waybills");click("#transport-add");fill("#w-number","12");choose(page,"#w-trader","1",query="Trader");choose(page,"#w-driver","2",query="Driver")
             fill("#w-origin","Herat");fill("#w-destination","Kabul");fill("#w-rate","2000")
             def row(i,w):
                 fill(f"#name-{i}","Flour");fill(f"#qty-{i}","100");page.locator(f"#unit-{i}").select_option("sack");fill(f"#weight-{i}",w)

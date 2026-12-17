@@ -16,3 +16,23 @@ export function showDialog(title,body,closeLabel,sheet=false){const d=document.q
 export function confirmDialog(t,message,action){const d=showDialog(t('confirm'),'<p>'+esc(message)+'</p><div class="form-actions">'+btn(t('delete'),'type="button" data-confirm','danger')+btn(t('cancel'),'type="button" data-cancel')+'</div>',t('close'));d.querySelector('[data-cancel]').onclick=()=>d.close();d.querySelector('[data-confirm]').onclick=()=>{d.close();action()}}
 export function contextMenu(t,items){const d=showDialog(t('menu'),'<div class="menu">'+items.map(([id,label])=>btn(label,'type="button" data-item="'+esc(id)+'"')).join('')+'</div>',t('close'),true);return d}
 let timer;export function toast(message){const el=document.querySelector('#toast');el.textContent=message;clearTimeout(timer);timer=setTimeout(()=>{el.textContent=''},4000)}
+
+// One searchable picker, with the original select as the canonical stored ID.
+// The popup never auto-selects a person just because the name matches.
+export function enhancePicker(root, searchId, selectId, t){
+ const input=root.querySelector('#'+searchId), native=root.querySelector('#'+selectId);
+ if(!input||!native)return;
+ const field=native.closest('.field'), searchBox=input.closest('.search');
+ const label=field.querySelector('label');
+ const trigger=document.createElement('button');trigger.type='button';trigger.id=selectId+'-trigger';trigger.className='picker-trigger';trigger.setAttribute('aria-expanded','false');trigger.setAttribute('aria-controls',selectId+'-options');
+ if(label){label.htmlFor=trigger.id;label.id=selectId+'-label';trigger.setAttribute('aria-labelledby',label.id+' '+trigger.id)}
+ const panel=document.createElement('div');panel.className='picker-panel';panel.hidden=true;panel.id=selectId+'-options';
+ const list=document.createElement('div');list.className='picker-list';
+ input.oninput=null;input.value='';panel.append(searchBox,list);field.classList.add('picker');field.append(trigger,panel);native.hidden=true;
+ const update=()=>{trigger.textContent=native.selectedOptions[0]?.textContent||t('choose');trigger.title=trigger.textContent};
+ const normalize=x=>String(x).replace(/[۰-۹]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c))).replace(/[٠-٩]/g,c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c))).toLowerCase();
+ const populate=()=>{const query=normalize(input.value);list.replaceChildren();for(const option of native.options){if(option.value&&query&&!normalize(option.textContent).includes(query))continue;const b=document.createElement('button');b.type='button';b.className='picker-option';b.dataset.value=option.value;b.textContent=option.textContent;if(option.value===native.value)b.setAttribute('aria-current','true');b.onclick=()=>{native.value=option.value;native.dispatchEvent(new Event('change',{bubbles:true}));close(true)};list.append(b)}if(!list.querySelector('[data-value]:not([data-value=""])')){const msg=document.createElement('small');msg.textContent=t('noResults');list.append(msg)}};
+ const close=focus=>{panel.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus()};
+ const open=()=>{input.value='';populate();panel.hidden=false;trigger.setAttribute('aria-expanded','true');input.focus()};
+ trigger.onclick=()=>panel.hidden?open():close(true);input.addEventListener('input',populate);native.addEventListener('change',update);field.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){e.stopPropagation();e.preventDefault();close(true)}else if(e.key==='ArrowDown'&&e.target===input){e.preventDefault();list.querySelector('button')?.focus()}});field.addEventListener('focusout',e=>{if(e.relatedTarget&&!field.contains(e.relatedTarget))close(false)});update();
+}
