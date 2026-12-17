@@ -19,11 +19,11 @@ if(!s.select('waybills').some(b=>b.logical_id===waybill_id&&b.person_id===person
 if(!s.select('vehicles').some(v=>v.id===vehicle_id)&&!(old&&old.vehicle_id===vehicle_id))throw Error('vehicleRequired');
 if(!Array.isArray(items)||!items.length)throw Error('itemRequired');
 return s.saveShipment(revision,{person_id,waybill_id,vehicle_id,entry_date:date(input.entry_date),description:text(input.description)},items.map(r=>({...normalizeItem(r),iranian_vehicle_plate:text(r.iranian_vehicle_plate),iranian_vehicle_chassis:text(r.iranian_vehicle_chassis)})))}
-export function goodsSummary(s,p){
+export function goodsSummary(s,p,to=''){
 const out=new Map(),tenant=s.snapshot.tenant_id;
 const get=r=>{const key=goodsKey(tenant,p,r);if(!out.has(key))out.set(key,{key,...identity(r),received:0n,transferred:0n,delivered:0n,remaining:0n});return out.get(key)};
-for(const e of entries(s,p))for(const row of entryItems(s,e))get(row).received+=BigInt(row.quantity);
-for(const r of s.select('cargo_movements').filter(r=>r.person_id===p)){const g=get(r);g[r.type==='transfer'?'transferred':'delivered']+=BigInt(r.quantity)}
+for(const e of entries(s,p).filter(e=>!to||e.entry_date<=to))for(const row of entryItems(s,e))get(row).received+=BigInt(row.quantity);
+for(const r of s.select('cargo_movements').filter(r=>r.person_id===p&&(!to||r.movement_date<=to))){const g=get(r);g[r.type==='transfer'?'transferred':'delivered']+=BigInt(r.quantity)}
 for(const g of out.values())g.remaining=g.received-g.delivered;
 return [...out.values()]}
 export function knownGoods(s,p){
