@@ -29,3 +29,53 @@ h1{font-size:20px;line-height:1.35}h2{font-size:15px}h3{font-size:14px}.content{
 @media(min-width:1024px){.top-context{display:none}.top .identity{display:flex;visibility:visible}.top .identity strong{font-size:12px}.top .identity .logo{display:none}.top .identity small{display:none}}
 .quick-money>h2,.quick-access>h2{display:none}.person-profile .form-actions .btn.primary{min-width:0}.person-profile .form-actions .btn{flex:1 1 auto;padding-inline:8px;font-size:13px}.secondary-actions{position:relative;flex:none}.secondary-actions summary{display:flex;align-items:center;min-height:44px;padding:0 8px;cursor:pointer;color:var(--muted);border:1px solid var(--line);border-radius:8px}.secondary-actions[open]>.btn{position:absolute;inset-inline-end:0;top:100%;z-index:2;white-space:nowrap;background:#fff;box-shadow:0 4px 12px #0002}.person-summary{display:flex;gap:8px;align-items:center;justify-content:space-between}.person-summary .summary{flex:1}.person-summary .btn{font-size:13px;flex:none}.person-summary .summary>div{font-size:12px}.person-summary .summary strong{font-size:14px}
 @media(min-width:1024px){.content[data-route=home]{grid-template-columns:minmax(0,2.2fr) minmax(240px,1fr);align-items:start}.content[data-route=home]>.heading,.homegrid{grid-column:1/-1}.recent-list{grid-column:1;grid-row:3/span 2;align-content:start;min-width:0}.quick-money{grid-column:2;grid-row:3}.quick-access{grid-column:2;grid-row:4}.quick-money>h2,.quick-access>h2{display:block}.quick-money .grid,.quick-access .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-money .tile,.quick-access .tile{padding:7px 8px;font-size:13px}.recent-list .fin-values{flex-basis:48%;max-width:48%;gap:8px}.recent-list .fin-values>small{font-size:10px;max-width:140px}.recent-list .fin-values strong{font-size:15px}.recent-list .fin-row{min-height:58px}.person-summary .summary{grid-template-columns:repeat(2,minmax(0,150px))}}
+
+/* Compact financial list toolbar and Baxak-inspired person dossier. */
+.compact-filters{display:grid;gap:5px;min-width:0}
+.compact-search{display:flex;align-items:center;gap:5px;padding-inline:8px 2px;border:1px solid #bccbd3;border-radius:9px;background:#fff;min-width:0}
+.compact-search>svg{width:19px;height:19px;color:var(--muted);flex:none}
+.compact-search>input{border:0;border-radius:0;padding:5px 3px;flex:1;min-width:0;min-height:42px;background:transparent}
+.compact-search>input:focus-visible{outline-offset:-2px;border-radius:5px}
+.compact-search:focus-within{border-color:var(--brand)}
+.filter-toggle,.icon-control{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;flex:0 0 44px;border:0;background:transparent;border-radius:8px;color:var(--brand);position:relative;padding:0}
+.filter-toggle svg,.icon-control svg,.person-menu summary svg{width:21px;height:21px}
+.filter-toggle[aria-expanded=true],.filter-toggle.has-filters{background:#e3f0e8}
+#filter-count{position:absolute;inset-block-start:2px;inset-inline-end:1px;min-width:16px;height:16px;border-radius:12px;background:var(--brand);color:#fff;font-size:10px;line-height:16px;text-align:center}
+.compact-filter-panel{display:grid;gap:8px;padding:8px}
+.compact-filter-panel .form-actions{justify-content:flex-end}
+.compact-money-total{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px}
+.compact-total-value{display:grid;min-width:0;gap:0}
+.compact-money-total select{width:auto;max-width:110px;min-width:75px}
+.compact-money-total small,#list-total small{color:#e0eee9}
+#list-total{font-size:26px}
+#list-total small{font-size:12px}
+.person-dossier-header{display:flex;align-items:center;gap:4px;min-width:0}
+.person-title{flex:1;min-width:0;overflow-wrap:anywhere}
+.person-title h1{font-size:19px;line-height:1.2}
+.person-title small{font-size:11px;display:block;margin-top:2px}
+.person-dossier-header .icon-control{border:1px solid transparent}
+.person-menu summary{list-style:none;justify-content:center;width:44px;height:44px;padding:0;border:0;color:var(--brand)}
+.person-menu summary::-webkit-details-marker{display:none}
+.person-menu-panel{position:absolute;z-index:5;inset-inline-end:0;inset-block-start:100%;display:grid;gap:5px;width:min(230px,80vw);padding:8px;border:1px solid var(--line);border-radius:9px;background:#fff;box-shadow:0 5px 16px #0002;overflow-wrap:anywhere}
+.person-menu-panel .btn{width:100%;justify-content:flex-start;font-size:13px}
+.person-balance-card{background:#17584d;color:#fff;padding:8px 12px;display:grid;gap:5px}
+.person-balance-main{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.person-balance-main>div{min-width:0;flex:1}
+.person-balance-main>div>small{display:block;color:#e0eee9;font-size:12px}
+.person-balance-main select{width:auto;max-width:105px;min-height:36px;padding:4px 7px;color:#164333}
+#person-balance{display:block;font-size:28px;line-height:1.2}
+#person-balance>span{color:white}
+#person-balance>span>small{color:#e0eee9;font-size:12px;font-weight:400}
+.person-inline-totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.person-inline-totals>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 6px;font-size:11px;color:#e0eee9;min-width:0}
+.person-inline-totals strong{font-size:14px;overflow-wrap:anywhere}
+.person-inline-totals strong small{color:inherit;font-weight:400;font-size:10px}
+.person-inline-totals .positive{color:#b7efbc}
+.person-inline-totals .negative{color:#ffb9be}
+.person-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.person-quick-actions .btn{min-height:44px;padding:5px 8px}
+.receive-action{background:#def2e3;color:#126b43;border-color:#b8dfc4}
+.payment-action{background:#fce3e5;color:#a82b3b;border-color:#efc7cc}
+.person-history .fin-row{min-height:54px}
+@media(max-width:767px){.content:has(.person-dossier-header),.content:has(.compact-money-total){gap:6px;padding-top:6px}.content:has(.person-dossier-header) .person-dossier-header{margin-bottom:0}.person-dossier-header .icon-control{width:40px;flex-basis:40px}.person-balance-main select{min-height:36px}.content:has(.compact-money-total)> .heading h1{font-size:18px}}
+@media(min-width:768px){.compact-filters{max-width:none}.compact-filter-panel .filter-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.person-inline-totals{max-width:540px}.person-balance-card{padding:10px 14px}.person-quick-actions{max-width:460px}}
