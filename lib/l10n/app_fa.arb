@@ -1,0 +1,5016 @@
+{
+  "documentLayoutRelativeWidth": "عرض نسبی",
+  "documentLayoutGroup": "گروه",
+  "documentLayoutInspectorLayout": "چیدمان",
+  "documentLayoutWidthMode": "نوع عرض",
+  "documentLayoutColorCurrent": "رنگ فعلی",
+  "documentLayoutColorNew": "رنگ جدید",
+  "documentLayoutColorSpectrum": "طیف رنگ",
+  "documentLayoutColorHue": "نوع رنگ",
+  "documentLayoutColorSaturation": "شدت رنگ",
+  "documentLayoutColorBrightness": "روشنی رنگ",
+  "documentLayoutAppearance": "ظاهر",
+  "documentLayoutContent": "محتوا",
+  "documentLayoutRegionSettings": "تنظیمات بخش",
+  "documentLayoutExtent": "اندازه بخش (میلی‌متر)",
+  "documentLayoutFont": "اندازه فونت",
+  "documentLayoutBold": "ضخیم",
+  "documentLayoutItalic": "مایل",
+  "documentLayoutInk": "رنگ متن",
+  "documentLayoutFill": "پس‌زمینه",
+  "documentLayoutBorderColor": "رنگ کادر",
+  "documentLayoutBorder": "ضخامت حاشیه (میلی‌متر)",
+  "documentLayoutPadding": "فاصله داخلی (میلی‌متر)",
+  "documentLayoutMargin": "فاصله بیرونی (میلی‌متر)",
+  "documentLayoutHeight": "ارتفاع (میلی‌متر)",
+  "documentLayoutWidth": "عرض (درصد)",
+  "documentLayoutOpacity": "شفافیت (درصد)",
+  "documentLayoutAlign": "تراز",
+  "documentLayoutStart": "ابتدا",
+  "documentLayoutCenter": "وسط",
+  "documentLayoutEnd": "انتها",
+  "documentLayoutLiteral": "متن ثابت",
+  "documentLayoutBinding": "فیلد اطلاعات",
+  "documentLayoutPageNumber": "شماره صفحه",
+  "documentLayoutTextValue": "متن",
+  "documentLayoutManifestNumber": "شماره برنامه بارچلانی",
+  "documentLayoutDriverName": "نام راننده",
+  "documentLayoutVehicleNumber": "شماره موتر",
+  "documentLayoutCargoOrigin": "مبدأ",
+  "documentLayoutCargoDestination": "مقصد",
+  "documentLayoutCompanyLogo": "لوگوی شرکت (نمونه)",
+  "documentLayoutLocalImage": "تصویر دلخواه",
+  "documentLayoutImageFit": "نحوه نمایش تصویر",
+  "documentLayoutContain": "حفظ تناسب",
+  "documentLayoutCover": "پر کردن و برش",
+  "documentLayoutStretch": "کشیدن تصویر",
+  "documentLayoutPickImage": "انتخاب تصویر",
+  "documentLayoutImageError": "تصویر قابل استفاده نیست یا از حد مجاز طرح بیشتر است (۲ مگابایت برای هر تصویر؛ ۱۰ مجموع).",
+  "documentLayoutImageMissing": "تصویر انتخاب نشده",
+  "documentLayoutClearImage": "حذف تصویر",
+  "documentLayoutHorizontal": "افقی",
+  "documentLayoutVertical": "عمودی",
+  "documentLayoutAddChild": "افزودن به گروه",
+  "documentLayoutColumns": "ستون‌ها",
+  "documentLayoutUnit": "واحد",
+  "documentLayoutDescription": "شرح",
+  "documentLayoutHeaderColor": "رنگ سرستون",
+  "documentLayoutStriped": "ردیف‌های یکی‌درمیان",
+  "documentLayoutGridLines": "خطوط جدول",
+  "documentLayoutRepeatTableHeader": "تکرار سرستون",
+  "documentLayoutTop": "بالا",
+  "documentLayoutRight": "راست",
+  "documentLayoutBottom": "پایین",
+  "documentLayoutLeft": "چپ",
+  "documentLayoutTransparent": "بدون رنگ",
+  "documentLayoutCustomColor": "رنگ دلخواه (RRGGBB)",
+  "documentLayoutInvalidColor": "شش رقم هگزادسیمال وارد کنید",
+  "documentLayoutApply": "اعمال",
+  "documentLayoutClipped": "محتوا بیشتر از فضای بخش است",
+  "documentLayoutNone": "هیچ‌کدام",
+  "documentLayoutBlack": "سیاه",
+  "documentLayoutWhite": "سفید",
+  "documentLayoutEmerald": "زمردی",
+  "documentLayoutNavy": "سرمه‌ای",
+  "documentLayoutGray": "خاکستری",
+  "documentLayoutRed": "سرخ",
+  "documentLayoutRepeatNote": "تکرار هنگام اتصال صفحه‌بندی اعمال می‌شود.",
+  "documentLayoutTitle": "طراحی قالب‌ها",
+  "documentLayoutDraft": "طرح آزمایشی · ذخیره نشده",
+  "documentLayoutElements": "المنت‌ها",
+  "documentLayoutProperties": "تنظیمات",
+  "documentLayoutPaper": "کاغذ",
+  "documentLayoutPortrait": "عمودی",
+  "documentLayoutLandscape": "افقی",
+  "documentLayoutRegions": "بخش‌های سند",
+  "documentLayoutAdd": "افزودن المنت",
+  "documentLayoutSelectedRegion": "بخش انتخاب‌شده",
+  "documentLayoutEmpty": "این بخش خالی است",
+  "documentLayoutRepeat": "تکرار در صفحات",
+  "documentLayoutRemove": "حذف المنت",
+  "documentLayoutSample": "اطلاعات نمونه",
+  "documentLayoutMenu": "باز کردن منو",
+  "documentLayoutLimit": "حداکثر تعداد المنت‌های طرح",
+  "documentLayoutCompany": "نام شرکت",
+  "documentLayoutManifest": "برنامه بارچلانی",
+  "documentLayoutFieldSample": "شماره · نمونه",
+  "documentLayoutItem": "قلم بار",
+  "documentLayoutQty": "مقدار",
+  "documentLayoutSignature": "امضا / مهر",
+  "documentLayoutRegionHeader": "سربرگ",
+  "documentLayoutRegionBody": "محتوا",
+  "documentLayoutRegionFooter": "پاورق",
+  "documentLayoutRegionTopEdge": "حاشیه بالا",
+  "documentLayoutRegionBottomEdge": "حاشیه پایین",
+  "documentLayoutRegionLeftEdge": "حاشیه چپ",
+  "documentLayoutRegionRightEdge": "حاشیه راست",
+  "documentLayoutElementKindText": "متن",
+  "documentLayoutElementKindField": "فیلد اطلاعات",
+  "documentLayoutElementKindImage": "تصویر / لوگو",
+  "documentLayoutElementKindTable": "جدول",
+  "documentLayoutElementKindLine": "خط",
+  "documentLayoutElementKindBox": "کادر",
+  "documentLayoutElementKindSpacer": "فاصله",
+  "documentLayoutRepeatFirstPage": "صفحه اول",
+  "documentLayoutRepeatEveryPage": "تمام صفحات",
+  "documentLayoutRepeatLastPage": "صفحه آخر",
+  "@@locale": "fa",
+  "portalTrackingTitle": "پیگیری سفر ترانزیتی",
+  "portalTrackingText": "موقعیت سفر جاری شما با شرکت شریک می‌شود.",
+  "portalFollowVehicle": "دنبال‌کردن موتر",
+  "portalStopFollowing": "توقف دنبال‌کردن",
+  "portalStaleLocation": "موقعیت قدیمی است",
+  "portalLiveLocation": "موقعیت تازه است",
+  "portalCurrentSpeed": "سرعت فعلی",
+  "portalLastLocationTime": "آخرین موقعیت",
+  "portalMapUnavailable": "نقشه در اندروید و آی‌اواس در دسترس است.",
+  "portalSpeedUnit": "کیلومتر/ساعت",
+  "portalReceivable": "طلب شما از شرکت",
+  "portalPayable": "بدهی شما به شرکت",
+  "portalNoBalance": "مانده‌ای نیست",
+  "portalHome": "خانه",
+  "portalProfile": "پروفایل",
+  "portalDriver": "راننده",
+  "portalMerchant": "تاجر",
+  "portalUsername": "نام کاربری",
+  "portalUsernameAvailable": "این نام کاربری در دسترس است.",
+  "portalUsernameTaken": "این نام کاربری گرفته شده است. نام دیگری انتخاب کنید.",
+  "portalUsernameInvalid": "از ۳ تا ۵۰ حرف انگلیسی، عدد، نقطه، خط یا زیرخط استفاده کنید.",
+  "portalUsernameCheckFailed": "بررسی نام کاربری ممکن نشد. اتصال را بررسی کنید و دوباره تلاش کنید.",
+  "portalUsernameRetry": "بررسی دوباره",
+  "portalAccountEmailTaken": "این ایمیل قبلاً استفاده شده است. ایمیل دیگری انتخاب کنید.",
+  "portalTrackingActive": "پیگیری GPS فعال است",
+  "portalTrackingStopped": "پیگیری GPS متوقف است",
+  "portalActiveTrip": "سفر جاری",
+  "portalActiveShipments": "بارهای جاری",
+  "portalNoActiveTrip": "سفر جاری برای شما تعیین نشده است.",
+  "portalNoActiveShipments": "بار جاری ندارید.",
+  "portalVehicle": "موتر",
+  "portalExpectedArrival": "زمان رسیدن",
+  "portalAverageSpeed": "سرعت متوسط تخمینی",
+  "portalCargo": "بار",
+  "portalTripLegs": "بخش‌های سفر",
+  "portalVehicleLocation": "موقعیت موتر",
+  "adminResetSend": "ارسال لینک بازنشانی رمز",
+  "adminResetSent": "لینک بازنشانی به ایمیل این کاربر فرستاده شد.",
+  "adminResetFailed": "لینک بازنشانی فرستاده نشد. دوباره تلاش کنید.",
+  "abt_appName": "کارساز",
+  "@abt_appName": {
+    "description": "The name of the application"
+  },
+  "abt_version": "نسخه",
+  "@abt_version": {
+    "description": "Version label"
+  },
+  "prof_inventoryCostingMethod": "روش محاسبه هزینه موجودی",
+  "customization": "شخصی سازی",
+  "tutorialNext": "بعدی",
+"tutorialPrevious": "قبلی",
+"tutorialFinish": "پایان",
+"tutorialReplay": "پخش دوباره",
+"tutorialWaitForAction": "در انتظار اقدام شما...",
+"tutorialOfflineAudio": "صدای آفلاین",
+"tutorialExit": "خروج",
+"tutorialConfirm": "تأیید",
+"inv_costing_average": "میانگین",
+"inv_costing_last_cost": "آخرین قیمت",
+"inv_costing_fifo": "اول وارد، اول خارج",
+ 
+  "auth_stepBusiness": "تجارت",
+  "auth_stepAccount": "حساب",
+  "auth_preferences": "تنظیمات",
+  "auth_alreadyHaveAccount": "قبلاً حساب کاربری دارید؟ "
+,
+ 
+  "preparingWorkspaceProgress": "در حال آماده‌سازی محیط شما… {percent}٪",
+  "@preparingWorkspaceProgress": {
+    "description": "پیام نمایش داده‌شده هنگام آماده‌سازی محیط کاربر.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+
+  "smartAssistantTitle": "دستیار هوشمند",
+
+  "smartAssistantHeroTitle": "دستیار هوشمند کارساز",
+  "smartAssistantHeroSubtitle": "راهنمای هوشمند شما در هر مرحله",
+
+  "smartAssistantPreparingAudio": "در حال آماده‌سازی فایل‌های صوتی...",
+  "smartAssistantAudioReady": "فایل‌های صوتی آماده هستند",
+  "smartAssistantDownloadingAudio": "در حال دانلود فایل‌های صوتی...",
+  "smartAssistantPreparingGuide": "در حال آماده‌سازی راهنما...",
+  "smartAssistantAudioMaybeCached": "صدا ممکن است از قبل دانلود شده باشد",
+
+  "smartAssistantIntroTitle": "راهنمای دستیار",
+  "smartAssistantReadyTitle": "آماده‌اید!",
+  "smartAssistantStepCounter": "{current}/{total}",
+  "@smartAssistantStepCounter": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "smartAssistantCancel": "لغو",
+  "smartAssistantContinue": "ادامه",
+  "smartAssistantStart": "شروع!",
+
+  "smartAssistantEnableCardTitle": "فعال‌سازی دستیار",
+  "smartAssistantEnableCardDesc": "دستیار آموزشی را روشن یا خاموش کنید",
+  "smartAssistantEnabledLabel": "دستیار فعال است",
+  "smartAssistantDisabledLabel": "دستیار غیرفعال است",
+
+  "smartAssistantDownloadCardTitle": "دانلود آموزش‌ها",
+  "smartAssistantDownloadCardDesc": "فایل‌های صوتی را برای استفاده آفلاین دانلود کنید",
+  "smartAssistantCancelDownload": "لغو دانلود",
+  "smartAssistantAudioReadyLine": "آموزش‌های صوتی آماده استفاده",
+  "smartAssistantUpdateTutorials": "بروزرسانی آموزش‌ها",
+  "smartAssistantDownloadCancelled": "دانلود لغو شد",
+  "smartAssistantDownloadError": "دانلود با خطا مواجه شد",
+  "smartAssistantResumeDownload": "ادامه دانلود",
+  "smartAssistantDownloadTutorials": "دانلود آموزش‌ها",
+  "smartAssistantDownloadDialogTitle": "دانلود آموزش‌های صوتی",
+  "smartAssistantDownloadDialogBody": "آیا اجازه می‌دهید فایل‌های صوتی آموزش برای استفاده آفلاین روی دستگاه ذخیره شوند؟",
+  "smartAssistantDownload": "دانلود",
+  "smartAssistantDownloadInfoTitle": "دانلود فایل‌های صوتی",
+
+  "smartAssistantClearCacheCardTitle": "پاک کردن حافظه موقت",
+  "smartAssistantClearCacheCardDesc": "فایل‌های صوتی دانلود شده را حذف کنید",
+  "smartAssistantClearCacheButton": "پاک کردن حافظه",
+  "smartAssistantClearCacheDialogTitle": "پاک کردن حافظه موقت",
+  "smartAssistantClearCacheDialogBody": "آیا مطمئن هستید که می‌خواهید تمام فایل‌های صوتی دانلود شده را حذف کنید؟\n\nپس از پاک کردن، فایل‌ها دوباره دانلود خواهند شد.",
+  "smartAssistantClearCacheConfirm": "پاک کردن",
+  "smartAssistantClearCacheSuccess": "حافظه موقت با موفقیت پاک شد",
+  "smartAssistantCacheInfoTitle": "مدیریت حافظه",
+
+  "smartAssistantGotIt": "متوجه شدم",
+
+  "smartAssistantUsageGuideTitle": "نحوه استفاده",
+  "smartAssistantUsageStep1": "روی نوار بالای هر صفحه دو بار ضربه بزنید",
+  "smartAssistantUsageStep2": "راهنمای صوتی آن صفحه پخش می‌شود",
+  "smartAssistantUsageStep3": "مرحله‌به‌مرحله راهنما را دنبال کنید",
+
+  "smartAssistantAppBarDemoTitle": "امتحان کنید — روی این نوار دو ضربه بزنید",
+  "smartAssistantAppBarDemoHint": "دو ضربه بزنید",
+  "smartAssistantAppBarDemoSuccess": "دقیقاً همینطور — همین کار را در نوار بالای هر صفحه انجام دهید",
+
+  "smartAssistantWalkthroughDoneBody": "همه چیز آماده است! هر جا که نیاز به کمک داشتید، روی نوار بالای صفحه دو بار ضربه بزنید تا من راهنمای شما شوم.",
+  "smartAssistantCelebrationTitle": "آفرین!",
+  "smartAssistantCompletionTitle": "آماده شروع!",
+  "smartAssistantStartUsing": "شروع استفاده"
+,
+
+  "settingThingsUpProgress": "در حال آماده‌سازی… {percent}٪",
+  "@settingThingsUpProgress": {
+    "description": "پیام نمایش داده‌شده هنگام آماده‌سازی برنامه.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "allSet": "همه‌چیز آماده است!"
+,
+  "workspaceReady": "همه‌چیز آماده است!"
+,
+  "notif_title": "اعلان‌ها",
+  "notif_statusEnabled": "فعال — برای غیرفعال‌سازی ضربه بزنید",
+  "notif_statusDenied": "غیرفعال — برای فعال‌سازی ضربه بزنید",
+  "notif_statusBlocked": "مسدود — برای باز کردن تنظیمات ضربه بزنید",
+  "notif_dialogEnableTitle": "فعال‌سازی اعلان‌ها",
+  "notif_dialogEnableContent": "آیا می‌خواهید اعلان‌ها را فعال کنید تا از آخرین فعالیت‌های خود مطلع شوید؟",
+  "notif_dialogDisableTitle": "غیرفعال‌سازی اعلان‌ها",
+  "notif_dialogDisableContent": "برای خاموش کردن اعلان‌ها، تنظیمات برنامه را باز کنید و آن‌ها را غیرفعال نمایید.",
+  "notif_dialogBlockedTitle": "دسترسی مسدود شده",
+  "notif_dialogBlockedContent": "اعلان‌ها به‌طور دائمی مسدود شده‌اند.\n\nبرای فعال‌سازی، تنظیمات برنامه را باز کنید.",
+  "notif_snackEnabled": "اعلان‌ها فعال شد ✓",
+  "notif_snackDisabled": "اعلان‌ها همچنان غیرفعال است",
+  "notif_btnEnable": "فعال کن",
+  "notif_btnDisable": "غیرفعال کن",
+  "notif_btnCancel": "لغو",
+  "notif_btnNotNow": "نه، فعلاً",
+  "notif_btnOpenSettings": "باز کردن تنظیمات",
+  "notif_tooltipEnabled": "اعلان‌ها فعال است — برای غیرفعال‌سازی ضربه بزنید",
+  "notif_tooltipBlocked": "اعلان‌ها مسدود شده — برای رفع مشکل ضربه بزنید",
+  "notif_tooltipDenied": "برای فعال‌سازی اعلان‌ها ضربه بزنید",
+  "notif_tooltipDefault": "اعلان‌ها"
+,
+  "journalAlreadyApprovedEdit": "این سند حسابداری با این نوع قبلاً تأیید شده است و قابل ویرایش نیست.",
+  "journalAlreadyApprovedDelete": "این سند حسابداری با این نوع قبلاً تأیید شده است و قابل حذف نیست."
+,
+  "cashFlowDescription": "وجه نقد دریافتی منهای وجه نقد پرداختی، در تمام انواع فاکتورها."
+,
+  "abt_aboutTitle": "درباره کارساز",
+  "@abt_aboutTitle": {
+    "description": "Title for the About page"
+  },
+  "abt_description": "کارساز یک اپلیکیشن جامع مدیریت تجارت برای مدیریت محصولات، فروشات، خریدی‌ها و سوابق مشتریان است.",
+  "@abt_description": {
+    "description": "Description of the app on the About page"
+  },
+  "abt_contactSupport": "تماس با پشتیبانی",
+  "@abt_contactSupport": {
+    "description": "Label for contact support"
+  },
+  "abt_developer": "توسعه یافته توسط تیم کارساز",
+  "@abt_developer": {
+    "description": "Label for developer information"
+  },
+  "auth_username": "نام کاربری",
+  "@auth_username": {
+    "description": "Username field label"
+  },
+  "auth_email": "ایمیل",
+  "@auth_email": {
+    "description": "Email field label"
+  },
+  "auth_password": "رمز عبور",
+  "@auth_password": {
+    "description": "Password field label"
+  },
+  "auth_confirmPassword": "تایید رمز عبور",
+  "@auth_confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "auth_loginHeroBadge": "سیستم حسابداری ترانزیتی",
+  "@auth_loginHeroBadge": {"description": "Login hero category badge"},
+  "auth_loginHeroHeading": "مدیریت بار و سفر، ساده‌تر از همیشه",
+  "@auth_loginHeroHeading": {"description": "Login hero headline"},
+  "auth_loginHeroDescription": "بارها، سفرها، راننده‌ها و حساب‌ها را یک‌جا مدیریت کنید.",
+  "@auth_loginHeroDescription": {"description": "Login hero explanation"},
+  "auth_loginFeatureShipments": "بارها",
+  "@auth_loginFeatureShipments": {"description": "Login hero shipments feature"},
+  "auth_loginFeatureTrips": "سفرها",
+  "@auth_loginFeatureTrips": {"description": "Login hero trips feature"},
+  "auth_loginFeatureAccounts": "حساب‌ها",
+  "@auth_loginFeatureAccounts": {"description": "Login hero accounts feature"},
+  "auth_loginWelcomeBack": "خوش آمدید",
+  "@auth_loginWelcomeBack": {"description": "Login form welcome-back heading"},
+  "auth_loginPrompt": "برای ادامه وارد حساب راه‌بار خود شوید.",
+  "@auth_loginPrompt": {"description": "Login form subtitle"},
+  "auth_loginButton": "ورود به راه‌بار",
+  "@auth_loginButton": {"description": "Login submit button"},
+  "auth_signIn": "ورود",
+  "@auth_signIn": {
+    "description": "Sign in button"
+  },
+  "auth_signUp": "ثبت نام",
+  "@auth_signUp": {
+    "description": "Sign up button"
+  },
+  "auth_register": "راجستر",
+  "@auth_register": {
+    "description": "Register button"
+  },
+  "auth_back": "برگشت",
+  "@auth_back": {
+    "description": "Back button"
+  },
+
+  
+  "cus_customersCategory": "دسته‌بندی مشتریان",
+  "@cus_customersCategory": {
+    "description": "برچسب برای بخش یا فیلد دسته‌بندی مشتریان"
+  }
+,
+  "auth_next": "بعدی",
+  "@auth_next": {
+    "description": "Next button"
+  },
+  "auth_rememberPassword": "ایمیل مرا به خاطر بسپار",
+  "@auth_rememberPassword": {
+    "description": "Remember password checkbox"
+  },
+  "auth_forgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+  "@auth_forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "auth_businessInfo": "معلومات تجارت",
+  "@auth_businessInfo": {
+    "description": "Business information section title"
+  },
+  "auth_registerBusiness": "تجارت خود را ثبت کنید",
+  "@auth_registerBusiness": {
+    "description": "Register your business subtitle"
+  },
+  "auth_companyName": "نام شرکت",
+  "@auth_companyName": {
+    "description": "Company name field label"
+  },
+  "auth_ownerName": "نام مالک",
+  "@auth_ownerName": {
+    "description": "Owner name field label"
+  },
+  "auth_phone": "شماره تماس",
+  "@auth_phone": {
+    "description": "Phone field label"
+  },
+  "auth_address": "آدرس",
+  "@auth_address": {
+    "description": "Address field label"
+  },
+  "auth_language": "زبان",
+  "@auth_language": {
+    "description": "Language field label"
+  },
+  "auth_direction": "جهت متن",
+  "@auth_direction": {
+    "description": "Direction field label"
+  },
+  "auth_dateType": "نوعیت تاریخ",
+  "@auth_dateType": {
+    "description": "Date type field label"
+  },
+  "auth_ltr": "چپ به راست (LTR)",
+  "@auth_ltr": {
+    "description": "LTR direction label"
+  },
+  "auth_rtl": "راست به چپ (RTL)",
+  "@auth_rtl": {
+    "description": "RTL direction label"
+  },
+  "auth_gregorian": "میلادی",
+  "@auth_gregorian": {
+    "description": "Gregorian date type"
+  },
+  "auth_shamsi": "شمسی",
+  "@auth_shamsi": {
+    "description": "Shamsi date type"
+  },
+  "auth_hijri": "قمری",
+  "@auth_hijri": {
+    "description": "Hijri date type"
+  },
+  "auth_english": "انگلیسی",
+  "@auth_english": {
+    "description": "English language label"
+  },
+  "auth_dari": "دری",
+  "@auth_dari": {
+    "description": "Dari language label"
+  },
+  "auth_pashto": "پشتو",
+  "@auth_pashto": {
+    "description": "Pashto language label"
+  },
+  "auth_welcomeTitle": "به راه‌بار خوش آمدید",
+  "@auth_welcomeTitle": {
+    "description": "Welcome page title"
+  },
+  "auth_welcomeSubtitle": "بارها، سفرها و حساب‌های خود را در یک جا مدیریت کنید.",
+  "@auth_welcomeSubtitle": {
+    "description": "Welcome page description"
+  },
+  "auth_enterEmail": "ایمیل خود را وارد کنید",
+  "@auth_enterEmail": {
+    "description": "Email field hint"
+  },
+  "auth_enterPassword": "رمز عبور خود را وارد کنید",
+  "@auth_enterPassword": {
+    "description": "Password field hint"
+  },
+  "auth_invalidEmail": "ایمیل نامعتبر",
+  "@auth_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "auth_passwordTooShort": "رمز عبور خیلی کوتاه است",
+  "@auth_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "auth_offlineLoginFailed": "ورود آفلاین ناموفق بود.",
+  "@auth_offlineLoginFailed": {
+    "description": "Offline login failed error message"
+  },
+  "auth_noInternetConnection": "اتصال اینترنت وجود ندارد. تلاش برای ورود آفلاین.",
+  "@auth_noInternetConnection": {
+    "description": "No internet connection error message"
+  },
+  "auth_loginFailed": "ورود ناموفق بود. لطفاً اعتبارنامه‌های خود را بررسی کنید.",
+  "@auth_loginFailed": {
+    "description": "Login failed error message"
+  },
+  "auth_registrationSuccessful": "ثبت نام موفق بود",
+  "@auth_registrationSuccessful": {
+    "description": "Registration successful message"
+  },
+  "auth_registrationFailed": "ثبت نام ناموفق بود.",
+  "@auth_registrationFailed": {
+    "description": "Registration failed error message"
+  },
+  "auth_retypePassword": "تکرار رمز عبور",
+  "@auth_retypePassword": {
+    "description": "Re-type password field label"
+  },
+  "auth_welcomeToKarSaz": "به کارساز خوش آمدید",
+  "@auth_welcomeToKarSaz": {
+    "description": "Welcome to KarSaz title"
+  },
+  "auth_karSazDescription": "کارساز یک اپلیکیشن ساده برای مدیریت فروشات، خریدی‌ها و سوابق مشتریان است — همه در یک جا.",
+  "@auth_karSazDescription": {
+    "description": "KarSaz description"
+  },
+  "auth_businessInformation": "معلومات تجارت",
+  "@auth_businessInformation": {
+    "description": "Business Information title"
+  },
+  "auth_registerYourBusiness": "تجارت خود را ثبت کنید",
+  "@auth_registerYourBusiness": {
+    "description": "Register your Business subtitle"
+  },
+  "auth_phoneNumber": "شماره تماس",
+  "@auth_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "auth_createAccount": "ایجاد حساب کاربری",
+  "@auth_createAccount": {
+    "description": "Create user account title"
+  },
+  "auth_registerUser": "کاربری که می‌خواهد وارد سیستم شود را اینجا ثبت نام کنید.",
+  "@auth_registerUser": {
+    "description": "Register the user who wants to log in to the system here."
+  },
+  "auth_phoneHint": "شماره تماس خود را وارد کنید",
+  "@auth_phoneHint": {
+    "description": "Phone number hint"
+  },
+  "auth_countryCode": "93+",
+  "@auth_countryCode": {
+    "description": "Country code label"
+  },
+  "auth_userName": "نام کاربری",
+  "@auth_userName": {
+    "description": "User name field label"
+  },
+  "bal_balanceSheet": "بیلانس",
+  "@bal_balanceSheet": {
+    "description": "Balance sheet page title"
+  },
+  "bal_summaryByCurrency": "خلاصه بر اساس واحد پولی",
+  "@bal_summaryByCurrency": {
+    "description": "Summary by currency section header"
+  },
+  "bal_assets": "دارایی‌ها",
+  "@bal_assets": {
+    "description": "Assets label"
+  },
+  "bal_liabilities": "بدهی‌ها",
+  "@bal_liabilities": {
+    "description": "Liabilities label"
+  },
+  "bal_equity": "سرمایه",
+  "@bal_equity": {
+    "description": "Equity label"
+  },
+  "bal_receivables": "طلبات",
+  "@bal_receivables": {
+    "description": "Receivables label"
+  },
+  "bal_payables": "پرداختنی‌ها",
+  "@bal_payables": {
+    "description": "Payables label"
+  },
+  "bal_cashBalance": "موجودی نقد",
+  "@bal_cashBalance": {
+    "description": "Cash balance label"
+  },
+  "bal_refresh": "تازه‌سازی",
+  "@bal_refresh": {
+    "description": "Refresh button"
+  },
+  "bal_noBalanceSheetData": "اطلاعات بیلانس موجود نیست",
+  "@bal_noBalanceSheetData": {
+    "description": "Empty balance sheet message"
+  },
+  "bal_errorLoadingBalanceSheet": "خطا در بارگیری بیلانس",
+  "@bal_errorLoadingBalanceSheet": {
+    "description": "Error loading balance sheet"
+  },
+  "bal_quickLook": "نگاه سریع به بیلانس",
+  "@bal_quickLook": {
+    "description": "Quick look at balance sheet"
+  },
+  "bal_threeIndicators": "سه شاخص اصلی بیلانس برای تصمیم‌گیری سریع",
+  "@bal_threeIndicators": {
+    "description": "Three main balance sheet indicators for quick decision"
+  },
+  "cat_categories": "دسته‌بندی‌ها",
+  "@cat_categories": {
+    "description": "Categories page title"
+  },
+  "cat_categoryName": "نام دسته‌بندی",
+  "@cat_categoryName": {
+    "description": "Category name field label"
+  },
+  "cat_add": "افزودن",
+  "@cat_add": {
+    "description": "Add button"
+  },
+  "cat_edit": "ویرایش",
+  "@cat_edit": {
+    "description": "Edit button"
+  },
+  "cat_save": "ذخیره",
+  "@cat_save": {
+    "description": "Save button"
+  },
+  "cat_cancel": "لغو",
+  "@cat_cancel": {
+    "description": "Cancel button"
+  },
+  "cat_delete": "حذف",
+  "@cat_delete": {
+    "description": "Delete button"
+  },
+  "cat_actions": "اقدامات",
+  "@cat_actions": {
+    "description": "Actions column header"
+  },
+  "cat_noItemsFound": "موردی یافت نشد.",
+  "@cat_noItemsFound": {
+    "description": "Empty list message"
+  },
+  "cat_confirmDelete": "تایید حذف",
+  "@cat_confirmDelete": {
+    "description": "Delete confirmation dialog title"
+  },
+  "cat_confirmDeleteMessage": "آیا مطمئن هستید که می‌خواهید این مورد را حذف کنید؟",
+  "@cat_confirmDeleteMessage": {
+    "description": "Delete confirmation dialog message"
+  },
+  "cat_validatorRequired": "الزامی است.",
+  "@cat_validatorRequired": {
+    "description": "Validation error for required fields"
+  },
+  "cat_validatorMustBeNumber": "باید یک عدد بزرگتر از ۰ باشد",
+  "@cat_validatorMustBeNumber": {
+    "description": "Validation error for numeric fields"
+  },
+  "common_search": "جستجو",
+  "@common_search": {
+    "description": "Search bar placeholder"
+  },
+  "common_refresh": "تازه‌سازی",
+  "@common_refresh": {
+    "description": "Refresh button"
+  },
+  "common_retry": "تلاش مجدد",
+  "@common_retry": {
+    "description": "Retry button"
+  },
+  "common_clear": "پاک کردن",
+  "@common_clear": {
+    "description": "Clear button"
+  },
+  "common_apply": "تطبیق",
+  "@common_apply": {
+    "description": "Apply button"
+  },
+  "common_filter": "فلتر",
+  "@common_filter": {
+    "description": "Filter label"
+  },
+  "common_sort": "مرتب‌سازی",
+  "@common_sort": {
+    "description": "Sort label"
+  },
+  "common_date": "تاریخ",
+  "@common_date": {
+    "description": "Date field label"
+  },
+  "common_from": "از",
+  "@common_from": {
+    "description": "From date label"
+  },
+  "common_to": "تا",
+  "@common_to": {
+    "description": "To date label"
+  },
+  "common_total": "مجموع",
+  "@common_total": {
+    "description": "Total label"
+  },
+  "common_discount": "تخفیف",
+  "@common_discount": {
+    "description": "Discount label"
+  },
+  "common_description": "تفصیلات",
+  "@common_description": {
+    "description": "Description label"
+  },
+  "common_note": "یادداشت",
+  "@common_note": {
+    "description": "Note label"
+  },
+  "common_quantity": "تعداد / مقدار",
+  "@common_quantity": {
+    "description": "Quantity label"
+  },
+  "common_unitPrice": "قیمت فی واحد",
+  "@common_unitPrice": {
+    "description": "Unit price label"
+  },
+  "common_amount": "مبلغ",
+  "@common_amount": {
+    "description": "Amount label"
+  },
+  "common_status": "وضعیت",
+  "@common_status": {
+    "description": "Status label"
+  },
+  "common_active": "فعال",
+  "@common_active": {
+    "description": "Active status"
+  },
+  "common_inactive": "غیرفعال",
+  "@common_inactive": {
+    "description": "Inactive status"
+  },
+  "common_unknown": "نامعلوم",
+  "@common_unknown": {
+    "description": "Unknown status"
+  },
+  "common_update": "بروزرسانی",
+  "@common_update": {
+    "description": "Update button"
+  },
+  "common_remove": "حذف",
+  "@common_remove": {
+    "description": "Remove button"
+  },
+  "curr_currencies": "ارز پولی",
+  "@curr_currencies": {
+    "description": "Currencies page title"
+  },
+  "curr_currencyCode": "کد ",
+  "@curr_currencyCode": {
+    "description": "Currency code field label"
+  },
+  "curr_currencyName": "نام ",
+  "@curr_currencyName": {
+    "description": "Currency name field label"
+  },
+  "curr_baseCurrency": "ارز پایه",
+  "@curr_baseCurrency": {
+    "description": "Base currency label"
+  },
+  "curr_baseCurrencyCannotDelete": "واحد پولی پایه قابل حذف نیست. اول یک واحد پولی دیگر را به عنوان پایه تعیین کنید.",
+  "@curr_baseCurrencyCannotDelete": {
+    "description": "Error when deleting base currency"
+  },
+  "curr_exchangeRate": "تبادله اسعار (صرافی)",
+  "@curr_exchangeRate": {
+    "description": "Exchange rate page title"
+  },
+  "curr_addExchangeRate": "افزودن نرخ تبادله",
+  "@curr_addExchangeRate": {
+    "description": "Add exchange rate button"
+  },
+  "curr_editExchangeRate": "ویرایش نرخ تبادله",
+  "@curr_editExchangeRate": {
+    "description": "Edit exchange rate button"
+  },
+  "curr_fromCurrency": "از ارز",
+  "@curr_fromCurrency": {
+    "description": "From currency field label"
+  },
+  "curr_toCurrency": "به ارز",
+  "@curr_toCurrency": {
+    "description": "To currency field label"
+  },
+  "curr_rate": "نرخ",
+  "@curr_rate": {
+    "description": "Rate field label"
+  },
+  "curr_currency": "واحد ",
+  "@curr_currency": {
+    "description": "Currency label"
+  },
+  "curr_allCurrencies": "همه ارزها",
+  "@curr_allCurrencies": {
+    "description": "All currencies option"
+  },
+  "curr_selectCurrency": "انتخاب ارز ",
+  "@curr_selectCurrency": {
+    "description": "Select currency hint"
+  },
+  "cus_customerName": "نام مشتری",
+  "@cus_customerName": {
+    "description": "Customer name field label"
+  },
+  "cus_customerType":  "نوعیت مشتری",
+  "@cus_customerType": {
+    "description": "Customer type field label"
+  },
+  "cus_selectCustomerType": "انتخاب نوعیت...",
+  "@cus_selectCustomerType": {
+    "description": "Placeholder for customer type dropdown"
+  },
+  "cus_employeeName": "نام کارمند",
+  "@cus_employeeName": {
+    "description": "Employee name field label"
+  },
+  "cus_name": "نام",
+  "@cus_name": {
+    "description": "Generic name field label"
+  },
+  "cus_customerTypeName": "نوعیت ",
+  "@cus_customerTypeName": {
+    "description": "Customer type name field label"
+  },
+  "cus_customerDetails": "جزئیات مشتری",
+  "@cus_customerDetails": {
+    "description": "Customer details page title"
+  },
+  "cus_employeeDetails": "جزئیات کارمند",
+  "@cus_employeeDetails": {
+    "description": "Employee details page title"
+  },
+  "cus_selectTargetCurrency": "انتخاب ارز مقصد",
+  "@cus_selectTargetCurrency": {
+    "description": "Target currency selector label"
+  },
+  "cus_showEachCurrencySeparately": "نمایش هر ارز به صورت جداگانه",
+  "@cus_showEachCurrencySeparately": {
+    "description": "Option to show each currency separately"
+  },
+  "cus_baseCurrencyLabel": "واحد ارز پایه",
+  "@cus_baseCurrencyLabel": {
+    "description": "Base currency indicator"
+  },
+  "cus_currencyExchangeRateMissing": "نرخ تبادله در دسترس نیست",
+  "@cus_currencyExchangeRateMissing": {
+    "description": "Error when exchange rate missing"
+  },
+  "cus_convertToSelectedCurrency": "برای تبدیل به ارز انتخاب شده، نرخ تبادله برای ارز زیر ثبت نشده است:",
+  "@cus_convertToSelectedCurrency": {
+    "description": "Explanation for missing exchange rates"
+  },
+  "cus_pleaseRegisterRates": "لطفاً نرخ‌ها را در بخش مدیریت ارز ثبت کنید.",
+  "@cus_pleaseRegisterRates": {
+    "description": "Instruction to register exchange rates"
+  },
+  "cus_later": "بعداً",
+  "@cus_later": {
+    "description": "Later button"
+  },
+  "cus_goToExchangeRates": "رفتن به نرخ‌های تبادله",
+  "@cus_goToExchangeRates": {
+    "description": "Navigate to exchange rate page"
+  },
+  "cus_balanceSummary": "خلاصه حساب",
+  "@cus_balanceSummary": {
+    "description": "Balance summary label"
+  },
+  "cus_noBalanceRecorded": "هیچ حسابی ثبت نشده است",
+  "@cus_noBalanceRecorded": {
+    "description": "No balance recorded message"
+  },
+  "cus_settled": "تصفیه شده",
+  "@cus_settled": {
+    "description": "Settled status label"
+  },
+  "cus_debtor": "قرضدار",
+  "@cus_debtor": {
+    "description": "Debtor label"
+  },
+  "cus_creditor": "طلبکار",
+  "@cus_creditor": {
+    "description": "Creditor label"
+  },
+  "cus_searchTransactions": "جستجوی تراکنش‌ها...",
+  "@cus_searchTransactions": {
+    "description": "Search transactions placeholder"
+  },
+  "cus_all": "همه",
+  "@cus_all": {
+    "description": "All filter option"
+  },
+  "cus_sale": "فروش",
+  "@cus_sale": {
+    "description": "Sale label"
+  },
+  "cus_purchase": "خرید",
+  "@cus_purchase": {
+    "description": "Purchase label"
+  },
+  "cus_receive": "دریافت",
+  "@cus_receive": {
+    "description": "Receive label"
+  },
+  "cus_payment": "پرداخت",
+  "@cus_payment": {
+    "description": "Payment label"
+  },
+  "cus_allCurrenciesBasedOn": "همه ارز بر اساس",
+  "@cus_allCurrenciesBasedOn": {
+    "description": "All currencies based on label"
+  },
+  "cus_totalReceived": "مجموع دریافتی‌ها",
+  "@cus_totalReceived": {
+    "description": "Total received label"
+  },
+  "cus_totalPaid": "مجموع پرداختی‌ها",
+  "@cus_totalPaid": {
+    "description": "Total paid label"
+  },
+  "cus_debt": "قرض",
+  "@cus_debt": {
+    "description": "Debt label"
+  },
+  "cus_claim": "طلب",
+  "@cus_claim": {
+    "description": "Claim label"
+  },
+  "cus_saleRemaining": "باقیمانده فروش",
+  "@cus_saleRemaining": {
+    "description": "Sale remaining label"
+  },
+  "cus_cashReceived": "پول نقد دریافت شده",
+  "@cus_cashReceived": {
+    "description": "Cash received label"
+  },
+  "cus_purchaseRemaining": "باقیمانده خرید",
+  "@cus_purchaseRemaining": {
+    "description": "Purchase remaining label"
+  },
+  "cus_eachCurrencySeparately": "هر واحد پولی جداگانه",
+  "@cus_eachCurrencySeparately": {
+    "description": "Show each currency separately label"
+  },
+  "cus_noTransactionsYet": "تاکنون تراکنشی ثبت نشده است",
+  "@cus_noTransactionsYet": {
+    "description": "No transactions yet message"
+  },
+  "cus_noEmployeesFound": "هیچ کارمندی یافت نشد",
+  "@cus_noEmployeesFound": {
+    "description": "No employees found"
+  },
+  "cus_noCustomersFound": "هیچ مشتری یافت نشد",
+  "@cus_noCustomersFound": {
+    "description": "No customers found"
+  },
+  "cus_selectAType": "یک نوعیت را انتخاب کنید",
+  "@cus_selectAType": {
+    "description": "Select a type placeholder"
+  },
+  "cus_pleaseSelectCustomerType": "لطفاً یک نوعیت مشتری را انتخاب کنید",
+  "@cus_pleaseSelectCustomerType": {
+    "description": "Customer type validation message"
+  },
+  "cus_invoiceItems": "اقلام فاکتور",
+  "@cus_invoiceItems": {
+    "description": "Invoice items label"
+  },
+  "cus_unknownProduct": "محصول نامعلوم",
+  "@cus_unknownProduct": {
+    "description": "Unknown product label"
+  },
+  "cus_noInvoicesFound": "هیچ فاکتوری یافت نشد",
+  "@cus_noInvoicesFound": {
+    "description": "No invoices found"
+  },
+  "cus_noTransactionsInCategory": "هیچ تراکنشی در این دسته‌بندی وجود ندارد",
+  "@cus_noTransactionsInCategory": {
+    "description": "No transactions in category"
+  },
+  "cus_partial": "قسمی (ناتکمیل)",
+  "@cus_partial": {
+    "description": "Partial status label"
+  },
+  "cus_unpaid": "پرداخت نشده",
+  "@cus_unpaid": {
+    "description": "Unpaid status label"
+  },
+  "cus_receivable": "قابل دریافت",
+  "@cus_receivable": {
+    "description": "Receivable label"
+  },
+  "cus_payable": "قابل پرداخت",
+  "@cus_payable": {
+    "description": "Payable label"
+  },
+  "cus_dueAmount": "مبلغ باقیمانده",
+  "@cus_dueAmount": {
+    "description": "Due amount label"
+  },
+  "cus_paidAmount": "مبلغ پرداخت شده",
+  "@cus_paidAmount": {
+    "description": "Paid amount label"
+  },
+  "cus_totalAmount": "مبلغ مجموعی",
+  "@cus_totalAmount": {
+    "description": "Total amount label"
+  },
+  "cus_invoiceNumber": "شماره فاکتور",
+  "@cus_invoiceNumber": {
+    "description": "Invoice number label"
+  },
+  "cus_transactionType": "نوعیت تراکنش",
+  "@cus_transactionType": {
+    "description": "Transaction type label"
+  },
+  "cus_transactions": "تراکنش‌ها",
+  "@cus_transactions": {
+    "description": "Transactions label"
+  },
+  "cus_remaining": "باقیمانده",
+  "@cus_remaining": {
+    "description": "Remaining label"
+  },
+  "cus_noResultsFound": "هیچ نتیجه‌ای یافت نشد",
+  "@cus_noResultsFound": {
+    "description": "Empty search results message"
+  },
+  "cus_noResultsFor": "هیچ نتیجه‌ای برای این مورد یافت نشد",
+  "@cus_noResultsFor": {
+    "description": "No results for search query"
+  },
+  "cus_errorLoadingData": "خطا در بارگیری اطلاعات",
+  "@cus_errorLoadingData": {
+    "description": "Generic error loading data"
+  },
+  "cus_customer": "مشتری",
+  "@cus_customer": {
+    "description": "Customer label"
+  },
+  "cus_filterByCustomer": "فلتر بر اساس مشتری",
+  "@cus_filterByCustomer": {
+    "description": "Filter by customer label"
+  },
+  "homeJournalReceivedTotal": "مجموع دریافت‌ها",
+  "homeJournalPaidTotal": "مجموع پرداخت‌ها",
+  "homeJournalExpenseTotal": "مجموع مصارف",
+  "homeJournalAll": "همه",
+  "homeJournalReceived": "دریافت‌ها",
+  "homeJournalPaid": "پرداخت‌ها",
+  "homeJournalExpenses": "مصارف",
+  "homeJournalSalary": "معاش",
+  "homeJournalDamage": "غرامت",
+  "homeJournalFreight": "دریافت کرایه",
+  "homeJournalInternal": "انتقال و حواله",
+  "homeJournalOther": "سایر",
+  "homeJournalToday": "امروز",
+  "homeJournalYesterday": "دیروز",
+  "homeJournalAllDates": "همه تاریخ‌ها",
+  "homeJournalAllBranches": "همه شعبه‌ها",
+  "homeJournalFilters": "فیلترها",
+  "dash_home": "خانه",
+  "@dash_home": {
+    "description": "Home navigation label"
+  },
+  "dash_products": "محصولات",
+  "@dash_products": {
+    "description": "Products navigation label"
+  },
+  "dash_invoices": "فاکتورها",
+  "@dash_invoices": {
+    "description": "Invoices navigation label"
+  },
+  "dash_accounting": "حسابداری",
+  "@dash_accounting": {
+    "description": "Accounting navigation label"
+  },
+  "dash_settings": "تنظیمات",
+  "@dash_settings": {
+    "description": "Settings navigation label"
+  },
+  "dash_units": "واحدات",
+  "@dash_units": {
+    "description": "Units navigation label"
+  },
+  "dash_users": "کاربران",
+  "@dash_users": {
+    "description": "Users navigation label"
+  },
+  "dash_upgradeSystem": "ارتقای سیستم",
+  "@dash_upgradeSystem": {
+    "description": "Upgrade system navigation label"
+  },
+
+  "app_settings_title": "تنظیمات نمایش",
+  "app_settings_loading": "در حال بارگیری تنظیمات…",
+  "app_settings_reset": "بازگردانی به پیش‌فرض",
+  "app_settings_reset_success": "تنظیمات به مقادیر پیش‌فرض بازگردانیده شد",
+  "app_settings_reset_dialog_title": "بازگردانی تمام تنظیمات؟",
+  "app_settings_reset_dialog_message": "همه تنظیمات نمایش به مقادیر پیش‌فرض باز می‌گردند. این عمل قابل برگشت نیست.",
+  "app_settings_cancel": "لغو",
+  "app_settings_price_section": "نمایش قیمت",
+  "app_settings_show_price": "نمایش قیمت",
+  "app_settings_show_price_subtitle": "نمایش قیمت محصول روی کارت‌ها",
+  "app_settings_show_stock_multiply": "نمایش موجودی × قیمت خرید",
+  "app_settings_show_stock_multiply_subtitle": "نمایش محاسبه موجودی ضرب در قیمت خرید",
+  "app_settings_drawer_section": "تنظیمات منو",
+  "app_settings_logout_position": "نمایش دکمه خروج",
+  "app_settings_logout_position_subtitle": "نمایش دکمه خروج در منو",
+  "app_settings_tab_products": "محصولات",
+  "app_settings_tab_drawer": "منو",
+  "no_internet_connection": "اتصال به اینترنت وجود ندارد. لطفاً اتصال شبکه خود را بررسی کنید و دوباره تلاش کنید.",
+  "dash_profile": "پروفایل",
+  "@dash_profile": {
+    "description": "Profile navigation label"
+  },
+  "dash_journal": "روزنامچه",
+  "@dash_journal": {
+    "description": "Journal navigation label"
+  },
+  "dash_debtorsList": "لیست قرضداران",
+  "@dash_debtorsList": {
+    "description": "Debtors list navigation label"
+  },
+  "dash_creditorsList": "لیست طلبکاران",
+  "@dash_creditorsList": {
+    "description": "Creditors list navigation label"
+  },
+  "dash_employee": "کارمند",
+  "@dash_employee": {
+    "description": "Employee navigation label"
+  },
+  "dash_pointOfSale": "نقطه فروش",
+  "@dash_pointOfSale": {
+    "description": "Point of sale navigation label"
+  },
+  "dash_logout": "خروج از حساب",
+  "@dash_logout": {
+    "description": "Logout navigation label"
+  },
+  "dash_planRestrictionMessage": "شما در پلن پایه هستید و نمی‌توانید از ویژگی‌های فروش و خرید استفاده کنید. برای دسترسی به این ویژگی‌ها، پلن خود را ارتقا دهید.",
+  "@dash_planRestrictionMessage": {
+    "description": "Message shown when basic plan users try to access premium features"
+  },
+  "exp_expense": "مصرف",
+  "@exp_expense": {
+    "description": "Expense label"
+  },
+  "exp_expenses": "مصارف",
+  "@exp_expenses": {
+    "description": "Expenses label"
+  },
+  "exp_newExpense": "مصرف جدید",
+  "@exp_newExpense": {
+    "description": "New expense button"
+  },
+  "exp_editExpense": "ویرایش مصرف",
+  "@exp_editExpense": {
+    "description": "Edit expense button"
+  },
+  "exp_deleteExpense": "حذف مصرف",
+  "@exp_deleteExpense": {
+    "description": "Delete expense button"
+  },
+  "exp_expenseCategory": "دسته‌بندی مصارف",
+  "@exp_expenseCategory": {
+    "description": "Expense category label"
+  },
+  "exp_selectCategory": "انتخاب دسته‌بندی",
+  "@exp_selectCategory": {
+    "description": "Select category hint"
+  },
+  "exp_employee": "کارمند",
+  "@exp_employee": {
+    "description": "Employee label"
+  },
+  "exp_selectEmployee": "انتخاب کارمند",
+  "@exp_selectEmployee": {
+    "description": "Select employee hint"
+  },
+  "exp_type_food": "غذا",
+  "@exp_type_food": {
+    "description": "Expense type: Food"
+  },
+  "exp_type_rent": "اجاره",
+  "@exp_type_rent": {
+    "description": "Expense type: Rent"
+  },
+  "exp_type_salary": "حقوق",
+  "@exp_type_salary": {
+    "description": "Expense type: Salary"
+  },
+  "exp_type_electricity": "برق",
+  "@exp_type_electricity": {
+    "description": "Expense type: Electricity"
+  },
+  "exp_type_internet": "اینترنت",
+  "@exp_type_internet": {
+    "description": "Expense type: Internet"
+  },
+  "exp_type_water": "آب",
+  "@exp_type_water": {
+    "description": "Expense type: Water"
+  },
+  "exp_type_other": "سایر",
+  "@exp_type_other": {
+    "description": "Expense type: Other"
+  },
+  "flt_filter": "فلتر",
+  "@flt_filter": {
+    "description": "Filter label"
+  },
+  "flt_sort": "مرتب‌سازی",
+  "@flt_sort": {
+    "description": "Sort label"
+  },
+  "flt_apply": "تطبیق",
+  "@flt_apply": {
+    "description": "Apply button"
+  },
+  "flt_clear": "پاک کردن",
+  "@flt_clear": {
+    "description": "Clear button"
+  },
+  "flt_dateRange": "محدوده زمانی",
+  "@flt_dateRange": {
+    "description": "Date range label"
+  },
+  "flt_clearAll": "پاک کردن همه فلترها",
+  "@flt_clearAll": {
+    "description": "Clear all filters button"
+  },
+  "flt_noActiveFilters": "هیچ فلتری فعال نیست",
+  "@flt_noActiveFilters": {
+    "description": "No active filters message"
+  },
+  "flt_activeFiltersCount": "فلترهای فعال",
+  "@flt_activeFiltersCount": {
+    "description": "Active filters count"
+  },
+  "gen_generalReport": "راپور عمومی",
+  "@gen_generalReport": {
+    "description": "General report page title"
+  },
+  "gen_filterReport": "فلتر راپور",
+  "@gen_filterReport": {
+    "description": "Filter report button"
+  },
+  "gen_applyFilter": "تطبیق فلتر",
+  "@gen_applyFilter": {
+    "description": "Apply filter button"
+  },
+  "gen_clearFilters": "پاک کردن فلترها",
+  "@gen_clearFilters": {
+    "description": "Clear filters button"
+  },
+  "gen_profitLoss": "مفاد/زیان",
+  "@gen_profitLoss": {
+    "description": "Profit/loss label"
+  },
+  "gen_netProfit": "مفاد خالص",
+  "@gen_netProfit": {
+    "description": "Net profit label"
+  },
+  "gen_totalSales": "مجموع فروشات",
+  "@gen_totalSales": {
+    "description": "Total sales label"
+  },
+  "gen_totalPurchases": "مجموع خریدی‌ها",
+  "@gen_totalPurchases": {
+    "description": "Total purchases label"
+  },
+  "gen_totalExpenses": "مجموع مصارف",
+  "@gen_totalExpenses": {
+    "description": "Total expenses label"
+  },
+  "gen_cashFlow": "جریان نقدینگی",
+  "@gen_cashFlow": {
+    "description": "Cash flow label"
+  },
+  "gen_netCashFlow": "جریان نقدینگی خالص",
+  "@gen_netCashFlow": {
+    "description": "Net cash flow label"
+  },
+  "gen_salesNet": "فروشات خالص",
+  "@gen_salesNet": {
+    "description": "Sales net label"
+  },
+  "gen_purchasesNet": "خریدی‌های خالص",
+  "@gen_purchasesNet": {
+    "description": "Purchases net label"
+  },
+  "gen_today": "امروز",
+  "@gen_today": {
+    "description": "Today date preset"
+  },
+  "gen_yesterday": "دیروز",
+  "@gen_yesterday": {
+    "description": "Yesterday date preset"
+  },
+  "gen_thisWeek": "این هفته",
+  "@gen_thisWeek": {
+    "description": "This week date preset"
+  },
+  "gen_thisMonth": "این ماه",
+  "@gen_thisMonth": {
+    "description": "This month date preset"
+  },
+  "gen_lastMonth": "ماه گذشته",
+  "@gen_lastMonth": {
+    "description": "Last month date preset"
+  },
+  "gen_last3Months": "۳ ماه گذشته",
+  "@gen_last3Months": {
+    "description": "Last 3 months date preset"
+  },
+  "gen_last6Months": "۶ ماه گذشته",
+  "@gen_last6Months": {
+    "description": "Last 6 months date preset"
+  },
+  "gen_thisYear": "امسال",
+  "@gen_thisYear": {
+    "description": "This year date preset"
+  },
+  "gen_customDate": "تاریخ دلخواه",
+  "@gen_customDate": {
+    "description": "Custom date option"
+  },
+  "gen_grossAmount": "مبلغ ناخالص",
+  "@gen_grossAmount": {
+    "description": "Gross amount label"
+  },
+  "gen_netAmount": "مبلغ خالص",
+  "@gen_netAmount": {
+    "description": "Net amount label"
+  },
+  "gen_settledAmount": "مبلغ تصفیه شده",
+  "@gen_settledAmount": {
+    "description": "Settled amount label"
+  },
+  "gen_invoiceCount": "تعداد فاکتورها",
+  "@gen_invoiceCount": {
+    "description": "Invoice count label"
+  },
+  "jour_journal": "روزنامچه",
+  "@jour_journal": {
+    "description": "Journal label"
+  },
+  "jour_noEntries": "هیچ ثبتی در روزنامچه یافت نشد.",
+  "@jour_noEntries": {
+    "description": "No journal entries found"
+  },
+  "lang_english": "انگلیسی",
+  "@lang_english": {
+    "description": "English language name"
+  },
+  "lang_dari": "دری",
+  "@lang_dari": {
+    "description": "Dari language name"
+  },
+  "lang_pashto": "پشتو",
+  "@lang_pashto": {
+    "description": "Pashto language name"
+  },
+  "nav_bottomSale": "فروش",
+  "@nav_bottomSale": {
+    "description": "Sale tab label"
+  },
+  "nav_bottomReceive": "دریافت",
+  "@nav_bottomReceive": {
+    "description": "Receive tab label"
+  },
+  "nav_bottomPurchase": "خرید",
+  "@nav_bottomPurchase": {
+    "description": "Purchase tab label"
+  },
+  "nav_bottomExpense": "مصرف",
+  "@nav_bottomExpense": {
+    "description": "Expense tab label"
+  },
+  "nav_bottomPos": "نقطه فروش",
+  "@nav_bottomPos": {
+    "description": "Point of sale tab label"
+  },
+  "not_pageNotFound": "صفحه یافت نشد",
+  "@not_pageNotFound": {
+    "description": "Page not found title"
+  },
+  "not_pageNotFoundDescription": "صفحه‌ای که به دنبال آن هستید وجود ندارد.",
+  "@not_pageNotFoundDescription": {
+    "description": "Page not found description"
+  },
+  "not_goHome": "رفتن به صفحه اصلی",
+  "@not_goHome": {
+    "description": "Go to home button"
+  },
+  "pay_payments": "پرداختی‌ها",
+  "@pay_payments": {
+    "description": "Payments label"
+  },
+  "pay_newPayment": "پرداخت جدید",
+  "@pay_newPayment": {
+    "description": "New payment button"
+  },
+  "pay_editPayment": "ویرایش پرداخت",
+  "@pay_editPayment": {
+    "description": "Edit payment button"
+  },
+  "pay_deletePayment": "حذف پرداخت",
+  "@pay_deletePayment": {
+    "description": "Delete payment button"
+  },
+  "pay_type_current": "جاری",
+  "@pay_type_current": {
+    "description": "Payment type: Current"
+  },
+  "pay_type_previous": "قبلی",
+  "@pay_type_previous": {
+    "description": "Payment type: Previous"
+  },
+  "pro_products": "محصولات",
+  "@pro_products": {
+    "description": "Products label"
+  },
+  "pro_product": "محصول",
+  "@pro_product": {
+    "description": "Product label"
+  },
+  "pro_productName": "نام محصول",
+  "@pro_productName": {
+    "description": "Product name label"
+  },
+  "pro_productSlug": "شناسه محصول (Slug)",
+  "@pro_productSlug": {
+    "description": "Product slug label"
+  },
+  "pro_barcode": "بارکد",
+  "@pro_barcode": {
+    "description": "Barcode label"
+  },
+  "pro_productType": "نوعیت محصول",
+  "@pro_productType": {
+    "description": "Product type label"
+  },
+  "pro_productStatus": "وضعیت",
+  "@pro_productStatus": {
+    "description": "Product status label"
+  },
+  "pro_price": "قیمت فروش",
+  "@pro_price": {
+    "description": "Price label"
+  },
+  "pro_cost": "قیمت خرید",
+  "@pro_cost": {
+    "description": "Cost label"
+  },
+  "pro_openingStock": "موجودی اولیه",
+  "@pro_openingStock": {
+    "description": "Opening stock label"
+  },
+  "pro_lowStockAlert": "هشدار کمبود موجودی",
+  "@pro_lowStockAlert": {
+    "description": "Low stock alert label"
+  },
+  "pro_country": "کشور",
+  "@pro_country": {
+    "description": "Country label"
+  },
+  "pro_expireDate": "تاریخ انقضا",
+  "@pro_expireDate": {
+    "description": "Expire date label"
+  },
+  "pro_asset": "دارایی",
+  "@pro_asset": {
+    "description": "Asset product type"
+  },
+  "pro_purchasedItems": "اقلام خریداری شده",
+  "@pro_purchasedItems": {
+    "description": "Purchased items label"
+  },
+  "pro_soldItems": "اقلام فروخته شده",
+  "@pro_soldItems": {
+    "description": "Sold items label"
+  },
+  "pro_lowStock": "کمبود موجودی",
+  "@pro_lowStock": {
+    "description": "Low stock label"
+  },
+  "pro_selectProduct": "انتخاب محصول",
+  "@pro_selectProduct": {
+    "description": "Select product placeholder"
+  },
+  "pro_addItem": "افزودن جنس",
+  "@pro_addItem": {
+    "description": "Add item button"
+  },
+  "pro_editItem": "ویرایش جنس",
+  "@pro_editItem": {
+    "description": "Edit item button"
+  },
+  "pro_removeItem": "حذف جنس",
+  "@pro_removeItem": {
+    "description": "Remove item button"
+  },
+  "pro_unit": "واحد",
+  "@pro_unit": {
+    "description": "Unit label"
+  },
+  "pro_unitName": "نام واحد",
+  "@pro_unitName": {
+    "description": "Unit name label"
+  },
+  "pro_unknown": "محصول نامعلوم",
+  "@pro_unknown": {
+    "description": "Unknown product label"
+  },
+  "pro_stock": "موجودی",
+  "@pro_stock": {
+    "description": "Stock label"
+  },
+  "pro_expired": "تاریخ گذشته",
+  "@pro_expired": {
+    "description": "Expired label"
+  },
+  "pro_expiredSoon": "در حال انقضا",
+  "@pro_expiredSoon": {
+    "description": "Expiring soon label"
+  },
+  "pro_normal": "نورمال",
+  "@pro_normal": {
+    "description": "Normal label"
+  },
+  "pro_outOfStock": "موجودی تمام شده",
+  "@pro_outOfStock": {
+    "description": "Out of stock label"
+  },
+  "pro_threshold": "حد هشدار",
+  "@pro_threshold": {
+    "description": "Alert threshold label"
+  },
+  "pro_summary": "خلاصه",
+  "@pro_summary": {
+    "description": "Summary label"
+  },
+  "pro_history": "سوابق",
+  "@pro_history": {
+    "description": "History label"
+  },
+  "pro_totalRevenue": "مجموع عواید",
+  "@pro_totalRevenue": {
+    "description": "Total revenue label"
+  },
+  "pro_totalProfit": "مجموع مفاد",
+  "@pro_totalProfit": {
+    "description": "Total profit label"
+  },
+  "pro_transactionCount": "تعداد تراکنش‌ها",
+  "@pro_transactionCount": {
+    "description": "Transaction count label"
+  },
+  "pro_lastSold": "آخرین فروش",
+  "@pro_lastSold": {
+    "description": "Last sold label"
+  },
+  "prof_profile": "پروفایل",
+  "@prof_profile": {
+    "description": "Profile label"
+  },
+  "prof_companyName": "نام شرکت",
+  "@prof_companyName": {
+    "description": "Company name field label"
+  },
+  "prof_ownerName": "نام مالک",
+  "@prof_ownerName": {
+    "description": "Owner name field label"
+  },
+  "prof_phoneNumber": "شماره تماس",
+  "@prof_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "prof_address": "آدرس",
+  "@prof_address": {
+    "description": "Address field label"
+  },
+  "prof_language": "زبان",
+  "@prof_language": {
+    "description": "Language field label"
+  },
+  "prof_direction": "جهت متن",
+  "@prof_direction": {
+    "description": "Direction field label"
+  },
+  "prof_dateType": "نوعیت تاریخ",
+  "@prof_dateType": {
+    "description": "Date type field label"
+  },
+  "prof_save": "ذخیره",
+  "@prof_save": {
+    "description": "Save button"
+  },
+  "prof_cancel": "لغو",
+  "@prof_cancel": {
+    "description": "Cancel button"
+  },
+  "prof_updatedSuccessfully": "با موفقیت بروزرسانی شد",
+  "@prof_updatedSuccessfully": {
+    "description": "Profile updated message"
+  },
+  "prof_invalidPhone": "یک شماره تماس معتبر وارد کنید.",
+  "@prof_invalidPhone": {
+    "description": "Invalid phone number message"
+  },
+  "pur_purchase": "خرید",
+  "@pur_purchase": {
+    "description": "Purchase label"
+  },
+  "pur_purchases": "خریدی‌ها",
+  "@pur_purchases": {
+    "description": "Purchases label"
+  },
+  "pur_purchaseInvoices": "فاکتورهای خرید",
+  "@pur_purchaseInvoices": {
+    "description": "Purchase invoices label"
+  },
+  "pur_newPurchaseInvoice": "فاکتور خرید جدید",
+  "@pur_newPurchaseInvoice": {
+    "description": "New purchase invoice button"
+  },
+  "pur_editPurchaseInvoice": "ویرایش فاکتور خرید",
+  "@pur_editPurchaseInvoice": {
+    "description": "Edit purchase invoice button"
+  },
+  "pur_deletePurchaseInvoice": "حذف فاکتور خرید",
+  "@pur_deletePurchaseInvoice": {
+    "description": "Delete purchase invoice button"
+  },
+  "rec_receive": "دریافت",
+  "@rec_receive": {
+    "description": "Receive label"
+  },
+  "rec_received": "دریافت شده",
+  "@rec_received": {
+    "description": "Received label"
+  },
+  "rec_newReceive": "دریافت جدید",
+  "@rec_newReceive": {
+    "description": "New receive button"
+  },
+  "rec_editReceive": "ویرایش دریافت",
+  "@rec_editReceive": {
+    "description": "Edit receive button"
+  },
+  "rec_deleteReceive": "حذف دریافت",
+  "@rec_deleteReceive": {
+    "description": "Delete receive button"
+  },
+  "rec_receivedAmount": "مبلغ دریافت شده",
+  "@rec_receivedAmount": {
+    "description": "Received amount label"
+  },
+  "sale_sale": "فروش",
+  "@sale_sale": {
+    "description": "Sale label"
+  },
+  "sale_sales": "فروشات",
+  "@sale_sales": {
+    "description": "Sales label"
+  },
+  "sale_salesInvoices": "فاکتورهای فروش",
+  "@sale_salesInvoices": {
+    "description": "Sales invoices label"
+  },
+  "sale_newSaleInvoice": "فاکتور فروش جدید",
+  "@sale_newSaleInvoice": {
+    "description": "New sale invoice button"
+  },
+  "sale_editSaleInvoice": "ویرایش فاکتور فروش",
+  "@sale_editSaleInvoice": {
+    "description": "Edit sale invoice button"
+  },
+  "sale_deleteSaleInvoice": "حذف فاکتور فروش",
+  "@sale_deleteSaleInvoice": {
+    "description": "Delete sale invoice button"
+  },
+  "unit_unit": "واحد",
+  "@unit_unit": {
+    "description": "Unit label"
+  },
+  "unit_unitName": "واحد",
+  "@unit_unitName": {
+    "description": "Unit name label"
+  },
+  "unit_units": "واحدات",
+  "@unit_units": {
+    "description": "Units label"
+  },
+  "user_user": "کاربر",
+  "@user_user": {
+    "description": "User label"
+  },
+  "user_users": "کاربران",
+  "@user_users": {
+    "description": "Users label"
+  },
+  "user_userName": "نام کاربری",
+  "@user_userName": {
+    "description": "Username label"
+  },
+  "user_name": "نام",
+  "@user_name": {
+    "description": "Name label"
+  },
+  "user_email": "ایمیل",
+  "@user_email": {
+    "description": "Email label"
+  },
+  "user_password": "رمز عبور",
+  "@user_password": {
+    "description": "Password label"
+  },
+  "user_role": "نقش (صلاحیت)",
+  "@user_role": {
+    "description": "Role label"
+  },
+  "user_status": "وضعیت",
+  "@user_status": {
+    "description": "Status label"
+  },
+  "user_admin": "ادمین",
+  "@user_admin": {
+    "description": "Admin role"
+  },
+  "user_manager": "مدیر",
+  "@user_manager": {
+    "description": "Manager role"
+  },
+  "user_cashier": "صندوق‌دار",
+  "@user_cashier": {
+    "description": "Cashier role"
+  },
+  "user_accountant": "حسابدار",
+  "@user_accountant": {
+    "description": "Accountant role"
+  },
+  "user_active": "فعال",
+  "@user_active": {
+    "description": "Active status"
+  },
+  "user_inactive": "غیرفعال",
+  "@user_inactive": {
+    "description": "Inactive status"
+  },
+  "user_suspended": "تعلیق شده",
+  "@user_suspended": {
+    "description": "Suspended status"
+  },
+  "user_edit": "ویرایش کاربر",
+  "@user_edit": {
+    "description": "Edit user button"
+  },
+  "user_delete": "حذف کاربر",
+  "@user_delete": {
+    "description": "Delete user button"
+  },
+  "user_add": "افزودن کاربر",
+  "@user_add": {
+    "description": "Add user button"
+  },
+  "user_noUsers": "هیچ کاربری یافت نشد",
+  "@user_noUsers": {
+    "description": "No users found"
+  },
+  "user_createdAt": "تاریخ ایجاد",
+  "@user_createdAt": {
+    "description": "Creation date label"
+  },
+  "user_syncStatus": "وضعیت همگام‌سازی",
+  "@user_syncStatus": {
+    "description": "Sync status label"
+  },
+  "user_pending": "در انتظار",
+  "@user_pending": {
+    "description": "Pending sync status"
+  },
+  "user_synced": "همگام شده",
+  "@user_synced": {
+    "description": "Synced status"
+  },
+  "user_conflict": "تداخل",
+  "@user_conflict": {
+    "description": "Conflict status"
+  },
+  "user_details": "جزئیات کاربر",
+  "@user_details": {
+    "description": "User details label"
+  },
+  "val_required": "این فیلد الزامی است.",
+  "@val_required": {
+    "description": "Required field validation message"
+  },
+  "val_invalidEmail": "یک آدرس ایمیل معتبر وارد کنید.",
+  "@val_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "val_passwordTooShort": "رمز عبور باید حداقل ۶ حرف باشد.",
+  "@val_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "val_passwordsDoNotMatch": "رمزهای عبور مطابقت ندارند.",
+  "@val_passwordsDoNotMatch": {
+    "description": "Passwords do not match validation message"
+  },
+  "val_invalidPhone": "یک شماره تماس معتبر وارد کنید.",
+  "@val_invalidPhone": {
+    "description": "Invalid phone number validation message"
+  },
+  "val_mustBeNumber": "این فیلد باید یک عدد باشد.",
+  "@val_mustBeNumber": {
+    "description": "Must be a number validation message"
+  },
+  "val_minLength": "باید حداقل {min} حرف باشد.",
+  "@val_minLength": {
+    "description": "Minimum length validation message",
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "val_maxLength": "باید حداکثر {max} حرف باشد.",
+  "@val_maxLength": {
+    "description": "Maximum length validation message",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "sub_subscriptionPlans": "پلن‌های اشتراک",
+  "@sub_subscriptionPlans": {
+    "description": "Subscription plans page title"
+  },
+  "sub_chooseRightPlan": "پلن مناسب برای تجارت خود را انتخاب کنید",
+  "@sub_chooseRightPlan": {
+    "description": "Subtitle for subscription plans page"
+  },
+  "sub_upgradeDowngrade": "هر زمان که بخواهید ارتقا یا کاهش دهید",
+  "@sub_upgradeDowngrade": {
+    "description": "Description about plan flexibility"
+  },
+  "sub_monthly": "ماهانه",
+  "@sub_monthly": {
+    "description": "Monthly billing cycle label"
+  },
+  "sub_annual": "سالانه",
+  "@sub_annual": {
+    "description": "Annual billing cycle label"
+  },
+  "sub_save": "صرفه‌جویی",
+  "@sub_save": {
+    "description": "Save badge for annual billing"
+  },
+  "sub_popular": "محبوب",
+  "@sub_popular": {
+    "description": "Popular plan badge"
+  },
+  "sub_current": "فعال",
+  "@sub_current": {
+    "description": "Current plan badge"
+  },
+  "sub_selectPlan": "انتخاب پلن",
+  "@sub_selectPlan": {
+    "description": "Select plan button"
+  },
+  "sub_currentPlan": "پلن فعلی",
+  "@sub_currentPlan": {
+    "description": "Current plan button label"
+  },
+  "sub_customPricing": "قیمت سفارشی",
+  "@sub_customPricing": {
+    "description": "Custom pricing label for enterprise"
+  },
+  "sub_recommendedFor": "مناسب برای:",
+  "@sub_recommendedFor": {
+    "description": "Recommended for section label"
+  },
+  "sub_featureComparison": "مقایسه ویژگی‌ها",
+  "@sub_featureComparison": {
+    "description": "Feature comparison table title"
+  },
+  "sub_feature": "ویژگی",
+  "@sub_feature": {
+    "description": "Feature column header in comparison table"
+  },
+  "sub_comparePlans": "مقایسه همه پلن‌ها",
+  "@sub_comparePlans": {
+    "description": "Compare plans button label"
+  },
+  "sub_hideComparison": "پنهان کردن مقایسه",
+  "@sub_hideComparison": {
+    "description": "Hide comparison button label"
+  },
+  "sub_paymentInitiated": "پرداخت آغاز شد",
+  "@sub_paymentInitiated": {
+    "description": "Payment dialog title"
+  },
+  "sub_plan": "پلن",
+  "@sub_plan": {
+    "description": "Plan label in payment dialog"
+  },
+  "sub_billing": "صورت‌حساب",
+  "@sub_billing": {
+    "description": "Billing label in payment dialog"
+  },
+  "sub_price": "قیمت",
+  "@sub_price": {
+    "description": "Price label in payment dialog"
+  },
+  "sub_paymentUrlMessage": "لینک پرداخت در محیط تولیدی باز خواهد شد.",
+  "@sub_paymentUrlMessage": {
+    "description": "Payment URL message in dialog"
+  },
+  "sub_close": "بستن",
+  "@sub_close": {
+    "description": "Close button"
+  },
+  "sub_enterpriseContact": "برای پلن‌های سازمانی، لطفاً با تیم فروش ما تماس بگیرید برای قیمت‌گذاری سفارشی و پیاده‌سازی.",
+  "@sub_enterpriseContact": {
+    "description": "Enterprise contact dialog message"
+  },
+  "sub_planFree": "رایگان",
+  "@sub_planFree": {
+    "description": "Free plan name"
+  },
+  "sub_planBasic": "پایه",
+  "@sub_planBasic": {
+    "description": "Basic plan name"
+  },
+  "sub_planPro": "حرفه‌ای",
+  "@sub_planPro": {
+    "description": "Pro plan name"
+  },
+  "sub_planBusiness": "تجاری",
+  "@sub_planBusiness": {
+    "description": "Business plan name"
+  },
+  "sub_planEnterprise": "سازمانی",
+  "@sub_planEnterprise": {
+    "description": "Enterprise plan name"
+  },
+  "sub_alreadyActivePlan": "شما قبلاً اشتراک فعال برای این پلن دارید",
+  "@sub_alreadyActivePlan": {
+    "description": "Message when user tries to buy their current active plan"
+  },
+ 
+  "sub_paymentFailed": "پرداخت ناموفق بود",
+  "@sub_paymentFailed": {
+    "description": "Payment failed message"
+  },
+  "sub_paymentCancelled": "پرداخت لغو شد یا ناموفق بود",
+  "@sub_paymentCancelled": {
+    "description": "Payment cancelled message"
+  },
+  "sub_confirmPlanTitle": "تایید پلن شما",
+  "@sub_confirmPlanTitle": {
+    "description": "Confirmation dialog title when selecting a plan"
+  },
+  "sub_confirmPlanMessagePart1": "شما پلن",
+  "@sub_confirmPlanMessagePart1": {
+    "description": "First part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart2": "را با قیمت",
+  "@sub_confirmPlanMessagePart2": {
+    "description": "Second part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart3": "انتخاب کرده‌اید. آیا می‌خواهید به پرداخت ادامه دهید؟",
+  "@sub_confirmPlanMessagePart3": {
+    "description": "Third part of confirmation message"
+  },
+  "sub_proceed": "ادامه به پرداخت",
+  "@sub_proceed": {
+    "description": "Proceed to payment button in confirmation dialog"
+  },
+  "sub_processing": "در حال پردازش...",
+  "@sub_processing": {
+    "description": "Processing text shown during payment session creation"
+  },
+  "sub_discountPercentage": "{percent}% تخفیف",
+  "@sub_discountPercentage": {
+    "description": "Discount percentage label",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_savePerYear": "صرفه‌جویی {amount} در سال",
+  "@sub_savePerYear": {
+    "description": "Annual savings message with amount placeholder",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_perMonth": "/ماه",
+  "@sub_perMonth": {
+    "description": "Per month price suffix"
+  },
+  "sub_perYear": "/سال",
+  "@sub_perYear": {
+    "description": "Per year price suffix"
+  },
+  "sub_featureCustomerManagement": "مدیریت مشتریان",
+  "@sub_featureCustomerManagement": {
+    "description": "Feature: Customer Management"
+  },
+  "sub_featureSupplierManagement": "مدیریت تأمین‌کنندگان",
+  "@sub_featureSupplierManagement": {
+    "description": "Feature: Supplier Management"
+  },
+  "sub_featureProductManagement": "مدیریت محصولات",
+  "@sub_featureProductManagement": {
+    "description": "Feature: Product Management"
+  },
+  "sub_featureInventory": "موجودی",
+  "@sub_featureInventory": {
+    "description": "Feature: Inventory"
+  },
+  "sub_featureSales": "فروشات",
+  "@sub_featureSales": {
+    "description": "Feature: Sales"
+  },
+  "sub_featurePurchases": "خریدی‌ها",
+  "@sub_featurePurchases": {
+    "description": "Feature: Purchases"
+  },
+  "sub_featurePayments": "پرداخت‌ها",
+  "@sub_featurePayments": {
+    "description": "Feature: Payments"
+  },
+  "sub_featureReceives": "دریافت‌ها",
+  "@sub_featureReceives": {
+    "description": "Feature: Receives"
+  },
+  "sub_featureExpenses": "مصارف",
+  "@sub_featureExpenses": {
+    "description": "Feature: Expenses"
+  },
+  "sub_featureCustomerLedger": "دفتر مشتری",
+  "@sub_featureCustomerLedger": {
+    "description": "Feature: Customer Ledger"
+  },
+  "sub_featureSupplierLedger": "دفتر تأمین‌کننده",
+  "@sub_featureSupplierLedger": {
+    "description": "Feature: Supplier Ledger"
+  },
+  "sub_featureDebtors": "قرضداران",
+  "@sub_featureDebtors": {
+    "description": "Feature: Debtors"
+  },
+  "sub_featureCreditors": "طلبکاران",
+  "@sub_featureCreditors": {
+    "description": "Feature: Creditors"
+  },
+  "sub_featureMultiCurrency": "چند ارزی",
+  "@sub_featureMultiCurrency": {
+    "description": "Feature: Multi-Currency"
+  },
+  "sub_featureBarcode": "بارکد",
+  "@sub_featureBarcode": {
+    "description": "Feature: Barcode"
+  },
+  "sub_featureAdvancedReports": "گزارشات پیشرفته",
+  "@sub_featureAdvancedReports": {
+    "description": "Feature: Advanced Reports"
+  },
+  "sub_featureMobileApplication": "اپلیکیشن موبایل",
+  "@sub_featureMobileApplication": {
+    "description": "Feature: Mobile Application"
+  },
+  "sub_featureSynchronization": "همگام‌سازی",
+  "@sub_featureSynchronization": {
+    "description": "Feature: Synchronization"
+  },
+  "sub_featureMultipleUsers": "چند کاربره",
+  "@sub_featureMultipleUsers": {
+    "description": "Feature: Multiple Users"
+  },
+  "sub_featureRolesPermissions": "نقش‌ها و صلاحیت‌ها",
+  "@sub_featureRolesPermissions": {
+    "description": "Feature: Roles & Permissions"
+  },
+  "sub_featureMultipleBranches": "چند شعبه‌ای",
+  "@sub_featureMultipleBranches": {
+    "description": "Feature: Multiple Branches"
+  },
+  "sub_featureAutomatedBackup": "پشتیبان خودکار",
+  "@sub_featureAutomatedBackup": {
+    "description": "Feature: Automated Backup"
+  },
+  "sub_featureApiIntegration": "یکپارچه‌سازی API",
+  "@sub_featureApiIntegration": {
+    "description": "Feature: API Integration"
+  },
+  "sub_featureCustomDevelopment": "توسعه سفارشی",
+  "@sub_featureCustomDevelopment": {
+    "description": "Feature: Custom Development"
+  },
+  "sub_featurePrioritySupport": "پشتیبانی اولویت‌دار",
+  "@sub_featurePrioritySupport": {
+    "description": "Feature: Priority Support"
+  },
+  "sub_featureDedicatedSupport": "پشتیبانی اختصاصی",
+  "@sub_featureDedicatedSupport": {
+    "description": "Feature: Dedicated Support"
+  },
+  "sub_valueBasic": "پایه",
+  "@sub_valueBasic": {
+    "description": "Feature value: Basic"
+  },
+  "sub_valueAdvanced": "پیشرفته",
+  "@sub_valueAdvanced": {
+    "description": "Feature value: Advanced"
+  },
+  "sub_valueCustom": "سفارشی",
+  "@sub_valueCustom": {
+    "description": "Feature value: Custom"
+  },
+  "sub_valueLimited": "محدود",
+  "@sub_valueLimited": {
+    "description": "Feature value: Limited"
+  },
+    "common_items": "مورد",
+  "@common_items": {
+    "description": "برچسب عمومی برای 'مورد' (جمع) در شمارش‌ها."
+  },
+  "common_noItemsFound": "هیچ موردی یافت نشد",
+  "@common_noItemsFound": {
+    "description": "پیام وقتی لیست خالی است."
+  },
+  "common_searchHint": "جستجو بر اساس نام یا شماره تماس…",
+  "@common_searchHint": {
+    "description": "متن راهنما در فیلدهای جستجو."
+  },
+  "common_loading": "در حال بارگذاری…",
+  "@common_loading": {
+    "description": "نشان‌دهنده در حال بارگذاری داده‌ها."
+  },
+  "common_invoice": "فاکتور",
+  "@common_invoice": {
+    "description": "برچسب عمومی برای یک سند فاکتور."
+  },
+  "bal_totalDebt": "مجموع بدهی",
+  "@bal_totalDebt": {
+    "description": "سربرگ برای مبلغ کل بدهی در گزارش‌های ترازنامه."
+  },
+  "bal_customerCount": "تعداد مشتریان",
+  "@bal_customerCount": {
+    "description": "برچسب برای معیار تعداد مشتریان."
+  },
+  "bal_highestDebt": "بیشترین بدهی",
+  "@bal_highestDebt": {
+    "description": "برچسب برای بیشترین مبلغ بدهی فردی."
+  },
+  "bal_balanceSummaryByCurrency": "خلاصه حساب به تفکیک ارز",
+  "@bal_balanceSummaryByCurrency": {
+    "description": "عنوان برای تفکیک مانده‌ها بر اساس ارز."
+  },
+  "bal_highest": "بیشترین",
+  "@bal_highest": {
+    "description": "برچسب کوتاه برای بیشترین مقدار در خلاصه."
+  },
+  "bal_totalByCurrency": "جمع کل به تفکیک ارز",
+  "@bal_totalByCurrency": {
+    "description": "عنوان برای مجموع مبالغ گروه‌بندی شده بر اساس ارز."
+  },
+  "common_noCreditorsFound": "هیچ بستانگاری یافت نشد",
+  "@common_noCreditorsFound": {
+    "description": "پیام حالت خالی برای لیست بستانگاران."
+  },
+  "creditors_emptySub": "مشتریانی که طلبکار هستند اینجا نمایش داده می‌شوند.",
+  "@creditors_emptySub": {
+    "description": "زیرنویس توضیح‌دهنده لیست بستانگاران."
+  },
+  "common_noDebtorsFound": "هیچ بدهکاری یافت نشد",
+  "@common_noDebtorsFound": {
+    "description": "پیام حالت خالی برای لیست بدهکاران."
+  },
+  "debtors_emptySub": "مشتریانی که بدهی دارند اینجا نمایش داده می‌شوند.",
+  "@debtors_emptySub": {
+    "description": "زیرنویس توضیح‌دهنده لیست بدهکاران."
+  },
+  "cus_searchInvoices": "جستجو در فاکتورها…",
+  "@cus_searchInvoices": {
+    "description": "متن راهنما برای جستجوی فاکتورها در صفحه جزئیات مشتری."
+  },
+
+  "common_fillRequiredFields": "لطفاً تمام فیلدهای الزامی را پر کنید.",
+"@common_fillRequiredFields": {
+  "description": "پیام عمومی وقتی اعتبارسنجی فرم ناموفق است."
+},
+"exp_dateRequired": "لطفاً یک تاریخ انتخاب کنید.",
+"@exp_dateRequired": {
+  "description": "خطای اعتبارسنجی برای انتخاب تاریخ."
+},
+"exp_deleteConfirmation": "آیا فاکتور هزینه #{invoice} حذف شود؟",
+"@exp_deleteConfirmation": {
+  "description": "دیالوگ تأیید حذف با شماره فاکتور به عنوان جایگزین.",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"exp_filterByEmployee": "فیلتر بر اساس کارمند",
+"@exp_filterByEmployee": {
+  "description": "متن راهنما برای فیلتر کارمند."
+},
+"exp_filterByCurrency": "فیلتر بر اساس ارز",
+"@exp_filterByCurrency": {
+  "description": "متن راهنما برای فیلتر ارز."
+},
+"jour_currencyLabel": "ارز:",
+"@jour_currencyLabel": {
+  "description": "برچسب برای کشویی ارز در کارت خلاصه روزنامه."
+},
+"jour_allCurrencies": "همه ارزها",
+"@jour_allCurrencies": {
+  "description": "گزینه نمایش همه ارزها."
+},
+"jour_totalInvoices": "مجموع فاکتورها",
+"@jour_totalInvoices": {
+  "description": "برچسب خلاصه برای کل فاکتورها."
+},
+"jour_count": "تعداد",
+"@jour_count": {
+  "description": "خلاصه برای تعداد موارد."
+},
+"jour_emptyReceive": "دریافتی وجود ندارد",
+"@jour_emptyReceive": {
+  "description": "عنوان حالت خالی برای برگه دریافت."
+},
+"jour_emptyReceiveSub": "تراکنش‌های دریافت اینجا نمایش داده می‌شوند.",
+"@jour_emptyReceiveSub": {
+  "description": "زیرنویس حالت خالی برای برگه دریافت."
+},
+"jour_emptyPayment": "پرداختی وجود ندارد",
+"@jour_emptyPayment": {
+  "description": "عنوان حالت خالی برای برگه پرداخت."
+},
+"jour_emptyPaymentSub": "تراکنش‌های پرداخت اینجا نمایش داده می‌شوند.",
+"@jour_emptyPaymentSub": {
+  "description": "زیرنویس حالت خالی برای برگه پرداخت."
+},
+"jour_emptySale": "فروشی وجود ندارد",
+"@jour_emptySale": {
+  "description": "عنوان حالت خالی برای برگه فروش."
+},
+"jour_emptySaleSub": "تراکنش‌های فروش اینجا نمایش داده می‌شوند.",
+"@jour_emptySaleSub": {
+  "description": "زیرنویس حالت خالی برای برگه فروش."
+},
+"jour_emptyPurchase": "خریدی وجود ندارد",
+"@jour_emptyPurchase": {
+  "description": "عنوان حالت خالی برای برگه خرید."
+},
+"jour_emptyPurchaseSub": "تراکنش‌های خرید اینجا نمایش داده می‌شوند.",
+"@jour_emptyPurchaseSub": {
+  "description": "زیرنویس حالت خالی برای برگه خرید."
+},
+"jour_emptyExpense": "هزینه‌ای وجود ندارد",
+"@jour_emptyExpense": {
+  "description": "عنوان حالت خالی برای برگه هزینه."
+},
+"jour_emptyExpenseSub": "تراکنش‌های هزینه اینجا نمایش داده می‌شوند.",
+"@jour_emptyExpenseSub": {
+  "description": "زیرنویس حالت خالی برای برگه هزینه."
+},
+"jour_emptyDefault": "هنوز تراکنشی وجود ندارد",
+"@jour_emptyDefault": {
+  "description": "عنوان حالت خالی پیش‌فرض."
+},
+"jour_emptyDefaultSub": "تمام فعالیت‌ها اینجا نمایش داده می‌شوند.",
+"@jour_emptyDefaultSub": {
+  "description": "زیرنویس حالت خالی پیش‌فرض."
+},
+"jour_filterByCurrency": "فیلتر بر اساس ارز",
+"@jour_filterByCurrency": {
+  "description": "متن راهنما برای فیلتر ارز."
+},
+"unit_selectUnitTitle": "انتخاب واحد",
+"@unit_selectUnitTitle": {
+  "description": "Title for unit selection dialog"
+},
+"unit_changeUnitTitle": "تغییر واحد محصول",
+"@unit_changeUnitTitle": {
+  "description": "Title for unit change confirmation"
+},
+"unit_changeUnitConfirmation": "آیا مطمئن هستید که می‌خواهید واحد محصول را از",
+"@unit_changeUnitConfirmation": {
+  "description": "Unit change confirmation text"
+},
+"inv_changeUnitPriceTitle": "تغییر قیمت واحد",
+"@inv_changeUnitPriceTitle": {
+  "description": "Title for price change confirmation"
+},
+"inv_changeUnitPriceConfirmation": "آیا مطمئن هستید که می‌خواهید قیمت واحد را تغییر دهید؟",
+"@inv_changeUnitPriceConfirmation": {
+  "description": "Price change confirmation text"
+},
+"common_yes": "بله",
+"@common_yes": {
+  "description": "Affirmative button"
+},
+"common_no": "خیر",
+"@common_no": {
+  "description": "Negative button"
+},
+"common_none": "هیچ",
+"@common_none": {
+  "description": "Option for no selection"
+},
+"common_optional": "اختیاری",
+"@common_optional": {
+  "description": "Indicates optional field"
+},
+"jour_deleteInvoice": "حذف فاکتور",
+"@jour_deleteInvoice": {
+  "description": "Delete dialog title"
+},
+"jour_deleteConfirmation": "آیا مطمئن هستید که می‌خواهید فاکتور #{invoice} را حذف کنید؟ این عمل قابل بازگشت نیست.",
+"@jour_deleteConfirmation": {
+  "description": "Delete confirmation message with invoice number placeholder",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"jour_editJournalEntry": "ویرایش ورودی روزنامه",
+"@jour_editJournalEntry": {
+  "description": "Form title for editing"
+},
+"jour_newJournalEntry": "ورودی جدید روزنامه",
+"@jour_newJournalEntry": {
+  "description": "Form title for creating"
+},
+"jour_invoiceType": "نوع فاکتور",
+"@jour_invoiceType": {
+  "description": "Dropdown label"
+},
+"jour_transactionType": "نوع تراکنش",
+"@jour_transactionType": {
+  "description": "Dropdown label"
+},
+"jour_receiverType": "نوع دریافت‌کننده",
+"@jour_receiverType": {
+  "description": "Dropdown label"
+},
+"jour_previousBalance": "موجودی قبلی",
+"@jour_previousBalance": {
+  "description": "Input field label"
+},
+"pro_profit": "سود",
+"@pro_profit": {
+  "description": "Profit label"
+},
+"pro_currencyNotice": "قیمت‌گذاری محصول: {productCurr} | فاکتور: {invoiceCurr}",
+"@pro_currencyNotice": {
+  "description": "Cross-currency notice with placeholders",
+  "placeholders": {
+    "productCurr": {
+      "type": "String"
+    },
+    "invoiceCurr": {
+      "type": "String"
+    }
+  }
+},
+"jour_currencyOfInvoice": "ارز این فاکتور: {currCode}",
+"@jour_currencyOfInvoice": {
+  "description": "برچسب نشان‌دهنده ارز فاکتور (غیر پایه)",
+  "placeholders": {
+    "currCode": {
+      "type": "String"
+    }
+  }
+},
+"jour_currencyOfInvoiceBase": "ارز این فاکتور: {currCode} (ارز پایه)",
+"@jour_currencyOfInvoiceBase": {
+  "description": "برچسب نشان‌دهنده ارز فاکتور وقتی ارز پایه است",
+  "placeholders": {
+    "currCode": {
+      "type": "String"
+    }
+  }
+},
+"jour_loadingProducts": "در حال بارگذاری محصولات...",
+"@jour_loadingProducts": {
+  "description": "متن بارگذاری لیست محصولات"
+},
+"jour_products": "محصولات",
+"@jour_products": {
+  "description": "عنوان لیست محصولات"
+},
+"jour_noProductsFound": "محصولی یافت نشد",
+"@jour_noProductsFound": {
+  "description": "حالت خالی لیست محصولات"
+},
+"jour_quickActions": "عملیات سریع",
+"@jour_quickActions": {
+  "description": "عنوان بخش دکمه‌های عملیات سریع"
+},
+"gen_from": "از تاریخ",
+"@gen_from": {
+  "description": "برچسب تاریخ از"
+},
+"gen_to": "تا تاریخ",
+"@gen_to": {
+  "description": "برچسب تاریخ تا"
+},
+"gen_periodReport": "گزارش دوره",
+"@gen_periodReport": {
+  "description": "عنوان بخش گزارش دوره"
+},
+"gen_period": "بازه",
+"@gen_period": {
+  "description": "برچسب بازه"
+},
+"gen_separateCurrencyReport": "گزارش جداگانه برای هر ارز",
+"@gen_separateCurrencyReport": {
+  "description": "زیرنویس نشان‌دهنده تفکیک ارز"
+},
+"gen_netCash": "پول نقد خالص",
+"@gen_netCash": {
+  "description": "برچسب مانده نقدی خالص"
+},
+"gen_receivables": "قرض بالای مردم",
+"@gen_receivables": {
+  "description": "برچسب مطالبات"
+},
+"gen_currentInventory": "موجودی فعلی",
+"@gen_currentInventory": {
+  "description": "برچسب ارزش موجودی فعلی"
+},
+"gen_fixedAssets": "اجناس ثابت",
+"@gen_fixedAssets": {
+  "description": "برچسب دارایی‌های ثابت"
+},
+"gen_totalAssets": "جمع دارایی",
+"@gen_totalAssets": {
+  "description": "برچسب جمع دارایی‌ها"
+},
+"gen_claimsFromPeople": "طلبات مردم",
+"@gen_claimsFromPeople": {
+  "description": "برچسب طلبات مردم"
+},
+"gen_totalLiabilities": "جمع قرض‌ها",
+"@gen_totalLiabilities": {
+  "description": "برچسب جمع قرض‌ها"
+},
+"gen_remainingAfterLiabilities": "باقی‌مانده پس از کسر قرض‌ها",
+"@gen_remainingAfterLiabilities": {
+  "description": "برچسب مانده پس از کسر بدهی‌ها"
+},
+"gen_timePeriod": "بازه زمانی",
+"@gen_timePeriod": {
+  "description": "عنوان بخش فیلتر بازه زمانی"
+},
+"gen_orCustomDate": "یا تاریخ دلخواه",
+"@gen_orCustomDate": {
+  "description": "برچسب گزینه تاریخ دلخواه"
+},
+"gen_currencyType": "نوع ارز",
+"@gen_currencyType": {
+  "description": "عنوان بخش فیلتر نوع ارز"
+},
+"gen_netProfitPeriod": "سود خالص دوره",
+"@gen_netProfitPeriod": {
+  "description": "برچسب بنر سود خالص"
+},
+"gen_netLossPeriod": "ضرر خالص دوره",
+"@gen_netLossPeriod": {
+  "description": "برچسب بنر ضرر خالص"
+},
+"gen_receivableBalance": "مانده دریافتنی",
+"@gen_receivableBalance": {
+  "description": "برچسب KPI مانده دریافتنی"
+},
+"gen_payableBalance": "مانده پرداختنی",
+"@gen_payableBalance": {
+  "description": "برچسب KPI مانده پرداختنی"
+},
+"gen_noDataForSelection": "برای بازه زمانی و ارز انتخاب‌شده داده‌ای یافت نشد.",
+"@gen_noDataForSelection": {
+  "description": "پیام حالت خالی زمانی که داده‌ای با فیلترها مطابقت ندارد"
+},
+"pay_selectCustomer": "انتخاب مشتری",
+"@pay_selectCustomer": {
+  "description": "متن راهنما برای کشویی مشتری در فرم پرداخت"
+},
+"pay_customerSelected": "مشتری (انتخاب شده)",
+"@pay_customerSelected": {
+  "description": "برچسب زمانی که مشتری قفل/انتخاب شده است در فرم پرداخت"
+},
+"pay_deleteConfirmation": "آیا پرداخت #{invoice} حذف شود؟",
+"@pay_deleteConfirmation": {
+  "description": "پیام تأیید حذف با شماره فاکتور به عنوان جایگزین",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"pay_filterByCustomer": "فیلتر بر اساس مشتری",
+"@pay_filterByCustomer": {
+  "description": "متن راهنما برای فیلتر مشتری"
+},
+"pro_allProducts": "همه محصولات",
+"@pro_allProducts": {
+  "description": "برچسب گزینه فیلتر"
+},
+"pro_today": "امروز",
+"@pro_today": {
+  "description": "برچسب تاریخ انقضا برای امروز"
+},
+"pro_daysRemaining": "{days} روز",
+"@pro_daysRemaining": {
+  "description": "روزهای باقی‌مانده با جایگزین",
+  "placeholders": {
+    "days": {
+      "type": "int"
+    }
+  }
+},
+"pro_itemsCount": "{count} محصول",
+"@pro_itemsCount": {
+  "description": "تعداد نتایج",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"pro_noProductsFound": "محصولی یافت نشد",
+"@pro_noProductsFound": {
+  "description": "حالت خالی برای همه محصولات"
+},
+"pro_noExpiredProducts": "محصول منقضی وجود ندارد",
+"@pro_noExpiredProducts": {
+  "description": "حالت خالی برای منقضی"
+},
+"pro_noExpiringSoonProducts": "هیچ محصولی در حال انقضا نیست",
+"@pro_noExpiringSoonProducts": {
+  "description": "حالت خالی برای در حال انقضا"
+},
+"pro_allStockHealthy": "همه موجودی‌ها در وضعیت سالم هستند",
+"@pro_allStockHealthy": {
+  "description": "حالت خالی برای موجودی کم"
+},
+"pro_stockSummary": "خلاصه موجودی",
+"@pro_stockSummary": {
+  "description": "عنوان صفحه پایین تاریخچه"
+},
+"pro_netChange": "تغییر خالص",
+"@pro_netChange": {
+  "description": "برچسب ردیف خلاصه"
+},
+"pro_currentStock": "موجودی فعلی",
+"@pro_currentStock": {
+  "description": "برچسب موجودی"
+},
+"pro_productDetails": "جزئیات محصول",
+"@pro_productDetails": {
+  "description": "عنوان بخش"
+},
+"pro_noCategory": "بدون دسته‌بندی",
+"@pro_noCategory": {
+  "description": "وقتی دسته‌بندی وجود ندارد"
+},
+"pro_loadingHistoryFailed": "بارگذاری تاریخچه ممکن نشد",
+"@pro_loadingHistoryFailed": {
+  "description": "پیام خطا"
+},
+"pro_stockFormulaNote": "موجودی = موجودی اولیه + خریدها − فروش‌ها.",
+"@pro_stockFormulaNote": {
+  "description": "یادداشت اطلاعاتی"
+},
+"pro_statusActive": "فعال",
+"@pro_statusActive": {
+  "description": "برچسب وضعیت"
+},
+"pro_statusInactive": "غیرفعال",
+"@pro_statusInactive": {
+  "description": "برچسب وضعیت"
+},
+"pro_statusExpired": "منقضی",
+"@pro_statusExpired": {
+  "description": "برچسب وضعیت"
+},
+"pro_addProduct": "افزودن محصول",
+"@pro_addProduct": {
+  "description": "عنوان فرم افزودن"
+},
+"pro_editProduct": "ویرایش محصول",
+"@pro_editProduct": {
+  "description": "عنوان فرم ویرایش"
+},
+"pro_basicInformation": "اطلاعات پایه",
+"@pro_basicInformation": {
+  "description": "سربرگ بخش"
+},
+"pro_pricingStock": "قیمت‌گذاری و موجودی",
+"@pro_pricingStock": {
+  "description": "سربرگ بخش"
+},
+"pro_additionalInformation": "اطلاعات تکمیلی",
+"@pro_additionalInformation": {
+  "description": "سربرگ بخش"
+},
+"pro_slug": "شناسه (Slug)",
+"@pro_slug": {
+  "description": "برچسب فیلد"
+},
+
+"pro_salePrice": "قیمت فروش",
+"@pro_salePrice": {
+  "description": "برچسب جزئیات"
+},
+"pro_purchasePrice": "قیمت خرید",
+"@pro_purchasePrice": {
+  "description": "برچسب جزئیات"
+},
+"pro_priceLabel": "قیمت:",
+"@pro_priceLabel": {
+  "description": "برچسب کارت"
+},
+"pro_expireDateLabel": "انقضا:",
+"@pro_expireDateLabel": {
+  "description": "برچسب کارت"
+},
+"pro_createdAt": "تاریخ ثبت",
+"@pro_createdAt": {
+  "description": "برچسب جزئیات"
+},
+"pro_updatedAt": "آخرین بروزرسانی",
+"@pro_updatedAt": {
+  "description": "برچسب جزئیات"
+},
+"pur_purchasedItems": "اقلام خریداری شده",
+"@pur_purchasedItems": {
+  "description": "عنوان نوار ابزار"
+},
+"pur_summaryTab": "خلاصه",
+"@pur_summaryTab": {
+  "description": "برچسب برگه"
+},
+"pur_historyTab": "تاریخچه",
+"@pur_historyTab": {
+  "description": "برچسب برگه"
+},
+"pur_currencyLabel": "ارز:",
+"@pur_currencyLabel": {
+  "description": "برچسب کشویی ارز"
+},
+"pur_searchHint": "جستجوی محصول یا شماره فاکتور…",
+"@pur_searchHint": {
+  "description": "متن راهنما در جستجو"
+},
+"pur_selectCurrencyHint": "برای مشاهده جمع کل یک ارز انتخاب کنید",
+"@pur_selectCurrencyHint": {
+  "description": "راهنما وقتی ارزی انتخاب نشده"
+},
+"pur_totalSpend": "کل هزینه",
+"@pur_totalSpend": {
+  "description": "برچسب KPI"
+},
+"pur_inventoryValue": "ارزش موجودی",
+"@pur_inventoryValue": {
+  "description": "برچسب KPI"
+},
+"pur_totalSpendShort": "هزینه",
+"@pur_totalSpendShort": {
+  "description": "برچسب کوتاه نشان"
+},
+"pur_inventoryValueShort": "موجودی",
+"@pur_inventoryValueShort": {
+  "description": "برچسب کوتاه نشان"
+},
+"pur_sortBy": "مرتب‌سازی:",
+"@pur_sortBy": {
+  "description": "برچسب مرتب‌سازی"
+},
+"pur_sortName": "نام",
+"@pur_sortName": {
+  "description": "فیلد مرتب‌سازی"
+},
+"pur_sortQty": "تعداد",
+"@pur_sortQty": {
+  "description": "فیلد مرتب‌سازی"
+},
+"pur_sortSpend": "هزینه",
+"@pur_sortSpend": {
+  "description": "فیلد مرتب‌سازی"
+},
+"pur_transactionCount": "{count} خرید",
+"@pur_transactionCount": {
+  "description": "نشان کوچک با جایگزین",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"pur_transactionsShort": "تراکنش‌ها",
+"@pur_transactionsShort": {
+  "description": "برچسب کوتاه آمار"
+},
+"pur_totalPurchased": "تعداد خریداری",
+"@pur_totalPurchased": {
+  "description": "برچسب آمار"
+},
+"pur_noPurchasesYet": "هنوز محصولی خریداری نشده است",
+"@pur_noPurchasesYet": {
+  "description": "حالت خالی"
+},
+"pur_noPurchaseHistory": "هیچ سابقه خریدی یافت نشد",
+"@pur_noPurchaseHistory": {
+  "description": "حالت خالی"
+},
+"pur_noHistoryForProduct": "هیچ سابقه خریدی برای این محصول وجود ندارد",
+"@pur_noHistoryForProduct": {
+  "description": "حالت خالی"
+},
+"pur_invoiceLabel": "فاکتور {id}",
+"@pur_invoiceLabel": {
+  "description": "برچسب فاکتور با جایگزین",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"pur_purchaseHistory": "تاریخچه خرید",
+"@pur_purchaseHistory": {
+  "description": "عنوان صفحه پایین"
+},
+"pur_loadingFailed": "بارگذاری ممکن نشد",
+"@pur_loadingFailed": {
+  "description": "پیام خطا"
+},
+"sale_soldItems": "اقلام فروخته شده",
+"@sale_soldItems": {
+  "description": "عنوان نوار ابزار"
+},
+"sale_summaryTab": "خلاصه",
+"@sale_summaryTab": {
+  "description": "برچسب برگه"
+},
+"sale_historyTab": "تاریخچه",
+"@sale_historyTab": {
+  "description": "برچسب برگه"
+},
+"sale_currencyLabel": "ارز:",
+"@sale_currencyLabel": {
+  "description": "برچسب کشویی ارز"
+},
+"sale_searchHint": "جستجوی محصول یا شماره فاکتور…",
+"@sale_searchHint": {
+  "description": "متن راهنما در جستجو"
+},
+"sale_selectCurrencyHint": "برای مشاهده جمع کل یک ارز انتخاب کنید",
+"@sale_selectCurrencyHint": {
+  "description": "راهنما وقتی ارزی انتخاب نشده"
+},
+"sale_totalRevenue": "کل درآمد",
+"@sale_totalRevenue": {
+  "description": "برچسب KPI"
+},
+"sale_totalProfit": "کل سود",
+"@sale_totalProfit": {
+  "description": "برچسب KPI"
+},
+"sale_revenueShort": "درآمد",
+"@sale_revenueShort": {
+  "description": "برچسب کوتاه نشان"
+},
+"sale_profitShort": "سود",
+"@sale_profitShort": {
+  "description": "برچسب کوتاه نشان"
+},
+"sale_sortBy": "مرتب‌سازی:",
+"@sale_sortBy": {
+  "description": "برچسب مرتب‌سازی"
+},
+"sale_sortName": "نام",
+"@sale_sortName": {
+  "description": "فیلد مرتب‌سازی"
+},
+"sale_sortQty": "تعداد",
+"@sale_sortQty": {
+  "description": "فیلد مرتب‌سازی"
+},
+"sale_sortRevenue": "درآمد",
+"@sale_sortRevenue": {
+  "description": "فیلد مرتب‌سازی"
+},
+"sale_sortProfit": "سود",
+"@sale_sortProfit": {
+  "description": "فیلد مرتب‌سازی"
+},
+"sale_transactionCount": "{count} فروش",
+"@sale_transactionCount": {
+  "description": "نشان کوچک با جایگزین",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"sale_transactionsShort": "تراکنش‌ها",
+"@sale_transactionsShort": {
+  "description": "برچسب کوتاه آمار"
+},
+"sale_totalSold": "تعداد فروخته",
+"@sale_totalSold": {
+  "description": "برچسب آمار"
+},
+"sale_noSalesYet": "هنوز محصولی فروخته نشده است",
+"@sale_noSalesYet": {
+  "description": "حالت خالی"
+},
+"sale_noSaleHistory": "هیچ سابقه فروشی یافت نشد",
+"@sale_noSaleHistory": {
+  "description": "حالت خالی"
+},
+"sale_noHistoryForProduct": "هیچ سابقه فروشی برای این محصول وجود ندارد",
+"@sale_noHistoryForProduct": {
+  "description": "حالت خالی"
+},
+"sale_invoiceLabel": "فاکتور {id}",
+"@sale_invoiceLabel": {
+  "description": "برچسب فاکتور با جایگزین",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"sale_salesHistory": "تاریخچه فروش",
+"@sale_salesHistory": {
+  "description": "عنوان صفحه پایین"
+},
+"sale_loadingFailed": "بارگذاری ممکن نشد",
+"@sale_loadingFailed": {
+  "description": "پیام خطا"
+},
+"prof_tenantNotFound": "مشتری یافت نشد",
+"@prof_tenantNotFound": {
+  "description": "پیام زمانی که اطلاعات مشتری وجود ندارد"
+},
+"pur_selectCustomer": "انتخاب مشتری",
+"@pur_selectCustomer": {
+  "description": "متن راهنما برای کشویی مشتری"
+},
+"pur_selectCurrency": "انتخاب ارز",
+"@pur_selectCurrency": {
+  "description": "متن راهنما برای کشویی ارز"
+},
+"pur_quantityRequired": "تعداد آیتم باید بیشتر از صفر باشد.",
+"@pur_quantityRequired": {
+  "description": "خطای اعتبارسنجی برای تعداد"
+},
+"pur_deleteItemTitle": "حذف آیتم؟",
+"@pur_deleteItemTitle": {
+  "description": "عنوان دیالوگ حذف آیتم"
+},
+"pur_deleteItemContent": "\"{productName}\" از فاکتور حذف خواهد شد.",
+"@pur_deleteItemContent": {
+  "description": "متن دیالوگ با نام محصول به عنوان جایگزین",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},
+"pur_noItemsAdded": "هنوز آیتمی اضافه نشده است",
+"@pur_noItemsAdded": {
+  "description": "پیام حالت خالی"
+},
+"pur_addedSuccessfully": "با موفقیت اضافه شد",
+"@pur_addedSuccessfully": {
+  "description": "پیام توست برای ایجاد"
+},
+"pur_updatedSuccessfully": "با موفقیت به‌روزرسانی شد",
+"@pur_updatedSuccessfully": {
+  "description": "پیام توست برای به‌روزرسانی"
+},
+"pur_editPurchaseItem": "ویرایش آیتم خرید",
+"@pur_editPurchaseItem": {
+  "description": "عنوان نوار ابزار برای ویرایش"
+},
+"pur_selectProductRequired": "لطفاً یک محصول انتخاب کنید.",
+"@pur_selectProductRequired": {
+  "description": "پیام اسنک‌بار وقتی محصول انتخاب نشده"
+},
+"pur_productRequired": "انتخاب محصول الزامی است",
+"@pur_productRequired": {
+  "description": "پیام اعتبارسنجی برای کشویی محصول"
+},
+"pur_invalidQuantity": "تعداد نامعتبر",
+"@pur_invalidQuantity": {
+  "description": "پیام اعتبارسنجی برای تعداد"
+},
+"pur_unitCost": "هزینه واحد",
+"@pur_unitCost": {
+  "description": "برچسب جایگزین برای فیلد هزینه"
+},
+"pur_lineTotal": "جمع این آیتم",
+"@pur_lineTotal": {
+  "description": "برچسب برای جمع آیتم"
+},
+"pur_saveChanges": "ذخیره تغییرات",
+"@pur_saveChanges": {
+  "description": "متن دکمه برای ویرایش"
+},
+"pur_deleteItemConfirmation": "این آیتم از فاکتور حذف خواهد شد. آیا مطمئن هستید؟",
+"@pur_deleteItemConfirmation": {
+  "description": "متن دیالوگ تأیید حذف"
+},
+"pur_filterByCustomer": "فیلتر بر اساس مشتری",
+"@pur_filterByCustomer": {
+  "description": "متن راهنما برای فیلتر مشتری"
+},
+"rec_selectCustomer": "انتخاب مشتری",
+"@rec_selectCustomer": {
+  "description": "متن راهنما برای کشویی مشتری در فرم دریافت"
+},
+"rec_customerSelected": "مشتری (انتخاب شده)",
+"@rec_customerSelected": {
+  "description": "برچسب زمانی که مشتری قفل/انتخاب شده است"
+},
+"rec_amountRequired": "مبلغ باید بیشتر از صفر باشد",
+"@rec_amountRequired": {
+  "description": "خطای اعتبارسنجی برای مبلغ"
+},
+"rec_saveReceived": "ثبت دریافتی",
+"@rec_saveReceived": {
+  "description": "متن دکمه برای ایجاد"
+},
+"rec_filterByCustomer": "فیلتر بر اساس مشتری",
+"@rec_filterByCustomer": {
+  "description": "متن راهنما برای فیلتر مشتری در لیست"
+},
+"rec_filterByCurrency": "فیلتر بر اساس ارز",
+"@rec_filterByCurrency": {
+  "description": "متن راهنما برای فیلتر ارز در لیست"
+},
+"rec_deleteConfirmation": "آیا دریافت #{invoice} حذف شود؟",
+"@rec_deleteConfirmation": {
+  "description": "تأیید حذف با شماره فاکتور به عنوان جایگزین",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"user_role_user": "کاربر",
+"@user_role_user": {
+  "description": "برچسب نمایش برای نقش 'user'"
+},
+"user_newPasswordOptional": "رمز عبور جدید (اختیاری)",
+"@user_newPasswordOptional": {
+  "description": "راهنمای فیلد رمز عبور در حالت ویرایش"
+},
+"user_passwordRequired": "رمز عبور الزامی است",
+"@user_passwordRequired": {
+  "description": "خطا هنگام ایجاد کاربر بدون رمز عبور"
+},
+"user_operationSuccess": "عملیات با موفقیت انجام شد",
+"@user_operationSuccess": {
+  "description": "پیام توست برای عملیات کاربران"
+},
+"unit_operationSuccess": "عملیات با موفقیت انجام شد",
+"@unit_operationSuccess": {
+  "description": "پیام توست برای عملیات واحدها"
+},
+"inv_selectProductRequired": "لطفاً یک محصول انتخاب کنید.",
+"@inv_selectProductRequired": {
+  "description": "پیام اسنک‌بار وقتی محصول انتخاب نشده"
+},
+"inv_quantityRequired": "تعداد باید بزرگتر از صفر باشد.",
+"@inv_quantityRequired": {
+  "description": "پیام اسنک‌بار برای تعداد نامعتبر"
+},
+"inv_deleteItemTitle": "حذف آیتم؟",
+"@inv_deleteItemTitle": {
+  "description": "عنوان دیالوگ حذف"
+},
+"inv_deleteItemContent": "این آیتم از فاکتور حذف خواهد شد. آیا مطمئن هستید؟",
+"@inv_deleteItemContent": {
+  "description": "متن دیالوگ حذف"
+},
+"inv_editItem": "ویرایش آیتم",
+"@inv_editItem": {
+  "description": "عنوان نوار ابزار برای ویرایش"
+},
+"inv_productRequired": "انتخاب محصول الزامی است",
+"@inv_productRequired": {
+  "description": "پیام اعتبارسنجی"
+},
+"inv_invalidQuantity": "تعداد نامعتبر",
+"@inv_invalidQuantity": {
+  "description": "پیام اعتبارسنجی"
+},
+"inv_lineTotalLabel": "جمع این آیتم",
+"@inv_lineTotalLabel": {
+  "description": "برچسب نمایش جمع آیتم"
+},
+"inv_saveChanges": "ذخیره تغییرات",
+"@inv_saveChanges": {
+  "description": "متن دکمه برای ویرایش"
+},
+"inv_updateProductPriceTitle": "به‌روزرسانی قیمت محصول؟",
+"@inv_updateProductPriceTitle": {
+  "description": "عنوان دیالوگ تغییر قیمت"
+},
+"inv_priceChangedNotice": "قیمت واحد این آیتم تغییر کرد.",
+"@inv_priceChangedNotice": {
+  "description": "متن اطلاع‌دهی دیالوگ تغییر قیمت"
+},
+"inv_oldPriceLabel": "قبلاً",
+"@inv_oldPriceLabel": {
+  "description": "برچسب قیمت قدیمی"
+},
+"inv_newPriceLabel": "جدید",
+"@inv_newPriceLabel": {
+  "description": "برچسب قیمت جدید"
+},
+"inv_updateBasePriceQuestion": "آیا قیمت پایه محصول هم به‌روز شود؟",
+"@inv_updateBasePriceQuestion": {
+  "description": "سوال در دیالوگ"
+},
+"inv_yesUpdate": "بله، به‌روز کن",
+"@inv_yesUpdate": {
+  "description": "دکمه تأیید"
+},
+
+
+"sale_addedSuccessfully": "با موفقیت اضافه شد",
+"@sale_addedSuccessfully": {
+  "description": "پیام توست برای ایجاد"
+},
+"sale_updatedSuccessfully": "با موفقیت به‌روزرسانی شد",
+"@sale_updatedSuccessfully": {
+  "description": "پیام توست برای به‌روزرسانی"
+},
+"sale_deleteItemContent": "\"{productName}\" از فاکتور حذف خواهد شد.",
+"@sale_deleteItemContent": {
+  "description": "تأیید حذف با نام محصول به عنوان جایگزین",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},
+"common_employees": "کارمندان",
+"@common_employees": {
+  "description": "برچسب لیست کارمندان"
+},
+"common_customers": "مشتریان",
+"@common_customers": {
+  "description": "برچسب لیست مشتریان"
+},
+"dash_customers": "مشتریان",
+"@dash_customers": {
+  "description": "برچسب ناوبری برای بخش مشتریان"
+},
+  "dash_reports": "گزارشات",
+  "@dash_reports": {
+    "description": "گزارشات برچسپ"
+  },
+"common_theme": "تم",
+"@common_theme": {
+  "description": "برچسب برای انتخاب تم یا تنظیمات تم"
+},
+
+"flt_selectDate": "انتخاب تاریخ",
+"@flt_selectDate": {
+  "description": "متن جایگزین انتخاب تاریخ"
+},
+"sync_inProgress": "در حال همگام‌سازی...",
+"@sync_inProgress": {
+  "description": "عنوان دیالوگ وقتی همگام‌سازی در حال انجام است"
+},
+"sync_success": "همگام‌سازی موفق",
+"@sync_success": {
+  "description": "عنوان دیالوگ وقتی همگام‌سازی موفق است"
+},
+"sync_failure": "همگام‌سازی ناموفق",
+"@sync_failure": {
+  "description": "عنوان دیالوگ وقتی همگام‌سازی ناموفق است"
+},
+"sync_status": "وضعیت همگام‌سازی",
+"@sync_status": {
+  "description": "عنوان دیالوگ برای حالت پیش‌فرض"
+},
+"sync_retry": "تلاش مجدد",
+"@sync_retry": {
+  "description": "برچسب دکمه تلاش مجدد همگام‌سازی"
+},
+"sync_close": "بستن",
+"@sync_close": {
+  "description": "برچسب دکمه بستن دیالوگ"
+},
+"sync_inProgressMessage": "در حال همگام‌سازی...",
+"@sync_inProgressMessage": {
+  "description": "پیام وضعیت در حین همگام‌سازی"
+},
+"sync_lastSync": "آخرین همگام‌سازی",
+"@sync_lastSync": {
+  "description": "برچسب زمان آخرین همگام‌سازی"
+},
+"sync_failureMessage": "همگام‌سازی ناموفق بود",
+"@sync_failureMessage": {
+  "description": "پیام نمایش داده شده در خطای همگام‌سازی"
+},
+"sync_justNow": "همین لحظه",
+"@sync_justNow": {
+  "description": "برچسب زمان نسبی"
+},
+"sync_minutesAgo": "{minutes} دقیقه پیش",
+"@sync_minutesAgo": {
+  "description": "زمان نسبی با جایگزین",
+  "placeholders": {
+    "minutes": {
+      "type": "String"
+    }
+  }
+},
+"sync_hoursAgo": "{hours} ساعت پیش",
+"@sync_hoursAgo": {
+  "description": "زمان نسبی با جایگزین",
+  "placeholders": {
+    "hours": {
+      "type": "String"
+    }
+  }
+},
+"sync_daysAgo": "{days} روز پیش",
+"@sync_daysAgo": {
+  "description": "زمان نسبی با جایگزین",
+  "placeholders": {
+    "days": {
+      "type": "String"
+    }
+  }
+},
+"sync_pending": "در انتظار",
+"@sync_pending": {
+  "description": "برچسب موارد در انتظار"
+},
+"sync_pleaseWait": "لطفاً صبر کنید",
+"@sync_pleaseWait": {
+  "description": "زیرنویس در حین همگام‌سازی"
+},
+"sync_ready": "آماده همگام‌سازی",
+"@sync_ready": {
+  "description": "وضعیت وقتی آماده است"
+},
+
+"not_404": "۴۰۴",
+"@not_404": {
+  "description": "کد وضعیت ۴۰۴ (کد خطای HTTP)"
+},
+"not_pageNotFoundTitle": "صفحه مورد نظر یافت نشد!",
+"@not_pageNotFoundTitle": {
+  "description": "عنوان اصلی در صفحه ۴۰۴"
+},
+"not_pageNotFoundExtended": "متاسفیم، صفحه‌ای که به دنبال آن هستید وجود ندارد.\nممکن است صفحه حذف شده باشد یا آدرس اشتباه وارد شده است.",
+"@not_pageNotFoundExtended": {
+  "description": "توضیحات تکمیلی در صفحه ۴۰۴"
+},
+
+
+
+
+
+
+  "welcome_welcome": "خوش آمدید 👋",
+  "@welcome_welcome": { "description": "متن خوش‌آمدگویی روی کارت داشبورد" },
+  "welcome_planType": "نوع اشتراک :",
+  "@welcome_planType": { "description": "برچسب قبل از نام پلن" },
+  "welcome_freePlan": "طرح رایگان",
+  "@welcome_freePlan": { "description": "وقتی پلنی تعیین نشده باشد" },
+  "welcome_expireDate": "تاریخ ختم ",
+  "@welcome_expireDate": { "description": "برچسب قبل از تاریخ انقضا" },
+  "welcome_start": "شروع",
+  "@welcome_start": { "description": "برچسب پیش‌فرض برای شروع پلن" },
+  "welcome_expiry": "انقضا",
+  "@welcome_expiry": { "description": "برچسب پیش‌فرض برای پایان پلن" },
+  "welcome_noExpiryDate": "بدون تاریخ انقضا",
+  "@welcome_noExpiryDate": { "description": "وقتی تاریخ انقضایی ثبت نشده باشد" },
+  "welcome_planExpired": "پلن منقضی شده است",
+  "@welcome_planExpired": { "description": "وقتی پلن منقضی شده باشد" },
+  "welcome_endsToday": "امروز پلن تمام می‌شود",
+  "@welcome_endsToday": { "description": "وقتی پلن امروز تمام می‌شود" },
+  "welcome_daysLeft": "{days} روز باقی‌مانده",
+  "@welcome_daysLeft": {
+    "description": "تعداد روزهای باقی‌مانده از پلن",
+    "placeholders": {
+      "days": { "type": "String" }
+    }
+  }
+,
+
+
+
+  "welcome_expiredDialogTitle": "اشتراک منقضی شده است",
+  "welcome_expiredDialogMessage": "اشتراک شما منقضی شده است. برنامه باید بسته شود.",
+  "welcome_expiredDialogQuit": "خروج",
+
+  "welcome_expiringDialogTitle": "انقضای اشتراک نزدیک است",
+  "welcome_expiringDialogMessage": "اشتراک شما در {daysLeft} روز دیگر منقضی می‌شود. لطفاً تمدید کنید.",
+  "@welcome_expiringDialogMessage": {
+    "placeholders": {
+      "daysLeft": {
+        "type": "String"
+      }
+    }
+  },
+  "welcome_expiringDialogDismiss": "نادیده گرفتن"
+,
+
+  "signOut_title": "خروج از حساب",
+  "signOut_subtitle": "لطفاً روش خروج را انتخاب کنید.",
+  "signOut_cancel": "انصراف",
+  "signOut_retry": "تلاش مجدد",
+
+  "signOut_pendingWarning": "داده‌های همگام‌نشده دارید. پیشنهاد می‌شود قبل از خروج همگام‌سازی کنید.",
+
+  "signOut_option_syncTitle": "همگام‌سازی و خروج",
+  "signOut_option_syncSubtitle": "ابتدا داده‌ها همگام‌سازی و پشتیبان‌گیری می‌شوند، سپس خروج انجام می‌شود. (توصیه‌شده)",
+
+  "signOut_option_skipTitle": "خروج بدون همگام‌سازی",
+  "signOut_option_skipSubtitle": "داده‌های محلی پشتیبان‌گیری می‌شوند اما تغییرات همگام‌نشده از دست می‌روند.",
+
+  "signOut_syncingMessage": "در حال همگام‌سازی داده‌ها…",
+  "signOut_syncingSubMessage": "این عملیات ممکن است تا ۳۰ ثانیه طول بکشد.",
+
+  "signOut_backingUpMessage": "در حال ایجاد پشتیبان…",
+  "signOut_backingUpSubMessage": "داده‌های شما قبل از خروج ذخیره می‌شوند.",
+
+  "signOut_clearingMessage": "در حال پاک‌سازی داده‌های محلی…",
+  "signOut_clearingSubMessage": "تقریباً تمام شد!",
+
+  "signOut_doneMessage": "خروج با موفقیت انجام شد.",
+
+  "signOut_noInternetTitle": "اتصال اینترنت وجود ندارد",
+  "signOut_noInternetMessage": "برای خروج از حساب به اتصال اینترنت نیاز است. لطفاً اتصال خود را بررسی کرده و دوباره تلاش کنید.",
+
+  "signOut_errorTitle": "مشکلی پیش آمد",
+
+  "bal_displayCurrency": "نمایش ارز:",
+  "@bal_displayCurrency": {
+    "description": "برچسب قبل از منوی کشویی ارز در داشبورد ترازنامه"
+  },
+  "bal_currencyCount": "{count} ارز",
+  "@bal_currencyCount": {
+    "description": "نشان‌دهنده تعداد ارزهای موجود، مانند '3 ارز'",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bal_receivablesSubtitle": "مطالبات از مشتریان",
+  "@bal_receivablesSubtitle": {
+    "description": "زیرنویس برای ردیف دریافتنی‌ها"
+  },
+  "bal_payablesSubtitle": "بدهی به تأمین‌کنندگان",
+  "@bal_payablesSubtitle": {
+    "description": "زیرنویس برای ردیف پرداختنی‌ها"
+  },
+  "bal_cashIn": "نقد ورودی",
+  "@bal_cashIn": {
+    "description": "برچسب برای شاخص ورود نقد"
+  },
+  "bal_cashInSubtitle": "مجموع دریافت‌های نقدی",
+  "@bal_cashInSubtitle": {
+    "description": "زیرنویس برای ردیف ورود نقد"
+  },
+  "bal_cashOut": "نقد خروجی",
+  "@bal_cashOut": {
+    "description": "برچسب برای شاخص خروج نقد"
+  },
+  "bal_cashOutSubtitle": "مجموع پرداخت‌های نقدی",
+  "@bal_cashOutSubtitle": {
+    "description": "زیرنویس برای ردیف خروج نقد"
+  },
+  "bal_netCash": "خالص نقد",
+  "@bal_netCash": {
+    "description": "برچسب برای تراز نقد خالص (ورود نقد - خروج نقد)"
+  },
+  "bal_netEquity": "خالص حقوق",
+  "@bal_netEquity": {
+    "description": "برچسب برای ارزش خالص حقوق صاحبان سهام"
+  },
+  "bal_noBalanceSheetDataDescription": "پس از ثبت اولین تراکنش، ترازنامه به تفکیک ارز اینجا نمایش داده می‌شود.",
+  "@bal_noBalanceSheetDataDescription": {
+    "description": "زیرنویس نمایش داده شده وقتی داده‌ای برای ترازنامه وجود ندارد"
+  }
+
+
+
+,
+"sync_offline": "آفلاین",
+"sync_offlineMessage": "اتصال به اینترنت وجود ندارد. تغییرات پس از اتصال مجدد همگام‌سازی خواهند شد.",
+"sync_tapToRetry": "برای تلاش مجدد ضربه بزنید",
+"sync_progressMessage": "همگام‌سازی {current} از {total}",
+"@sync_progressMessage": {
+  "placeholders": {
+    "current": { "type": "int" },
+    "total":   { "type": "int" }
+  }
+},
+"sync_successWithFailures": "{count} مورد ناموفق",
+"@sync_successWithFailures": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_itemsStillFailing": "{count} مورد نیاز به بررسی دارد",
+"@sync_itemsStillFailing": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_viewQueue": "مشاهده صف",
+"sync_queueTitle": "صف همگام‌سازی",
+"sync_queueEmpty": "همه چیز همگام‌سازی شده",
+"sync_queueEmptySubtitle": "هیچ موردی در انتظار یا ناموفق وجود ندارد."
+
+,
+"cus_createdAt": "ایجاد",
+"@cus_createdAt": {
+  "description": "برچسب تاریخ ایجاد مشتری"
+},
+"cus_salaryPayment": "پرداخت معاش",
+"@cus_salaryPayment": {
+  "description": "برچسب اقدام پرداخت معاش در دکمه شناور برای کارمندان"
+},
+"cus_missingRatesWarning": "برخی نرخ‌ها وجود ندارند",
+"@cus_missingRatesWarning": {
+  "description": "هشدار زمانی که برخی نرخ‌های تبادل در دسترس نیستند"
+},
+"cus_noCurrencyAvailable": "هیچ ارزی برای انتخاب وجود ندارد",
+"@cus_noCurrencyAvailable": {
+  "description": "پیام خطا زمانی که هیچ ارزی در سیستم وجود ندارد"
+},
+"curr_currencyLabel": "ارز:",
+"@curr_currencyLabel": {
+  "description": "برچسب کشویی ارز در کارت خلاصه روزنامه"
+},"curr_currencyHasJournalEntries": "این ارز در ورودی‌های روزنامه موجود استفاده شده است و قابل حذف نیست.",
+"@curr_currencyHasJournalEntries": {
+  "description": "پیام خطا هنگام تلاش برای حذف ارزی که در ورودی‌های روزنامه استفاده شده است"
+}
+
+
+
+
+,
+
+  "sync_dashboard_title": "داشبورد همگام‌سازی",
+  "sync_overview": "نمای کلی",
+  "sync_queue": "صف",
+  "sync_units": "واحدها",
+  "sync_currencies": "ارزها",
+  "sync_categories": "دسته‌بندی‌ها",
+  "sync_customerTypes": "نوع مشتری",
+  "sync_users": "کاربران",
+  "sync_customers": "مشتریان",
+  "sync_products": "محصولات",
+  "sync_sales": "فروش",
+  "sync_purchases": "خرید",
+  "sync_receives": "دریافتی‌ها",
+  "sync_payments": "پرداخت‌ها",
+  "sync_expenses": "هزینه‌ها",
+  "sync_entity_breakdown": "تفکیک موجودیت‌ها",
+ 
+  "sync_failed": "ناموفق",
+  "sync_conflict": "تضاد",
+  "sync_synced": "همگام شد",
+  "sync_in_queue": "در صف",
+  "sync_retry_all": "تلاش مجدد همه",
+  "sync_clear_failed": "پاک کردن ناموفق‌ها",
+  "sync_export_json": "خروجی JSON",
+  "sync_queue_empty": "صف خالی است",
+  "sync_queue_filter_all": "همه",
+  "sync_queue_filter_pending": "در انتظار",
+  "sync_queue_filter_failed": "ناموفق",
+  "sync_retries": "تلاش مجدد",
+  "sync_remove": "حذف",
+  
+  "sync_info": "اطلاعات",
+  "sync_payload": "محتوا (Payload)",
+  "sync_actions": "عملیات",
+  "sync_copy": "کپی",
+  "sync_force_mark_synced": "علامت‌گذاری اجباری همگام",
+  "sync_copy_uuid": "کپی UUID",
+  "sync_remove_from_queue": "حذف از صف",
+  "sync_reset_retry": "بازنشانی و تلاش مجدد",
+ 
+  "sync_idle": "همگام‌سازی بیکار",
+  "sync_syncing": "در حال همگام‌سازی",
+ 
+  "sync_error": "خطای همگام‌سازی",
+  "sync_last_sync": "آخرین همگام‌سازی",
+  "sync_retry_all_failed": "تلاش مجدد برای {count} آیتم ناموفق…",
+  "sync_clear_all_failed_confirm": "همه آیتم‌های ناموفق دائمی را از صف پاک کنیم؟",
+  "sync_cleared_failed": "{count} آیتم ناموفق پاک شد.",
+  "sync_queue_json_copied": "JSON صف در کلیپ‌برد کپی شد.",
+  "sync_sync_started": "همگام‌سازی آغاز شد…",
+  "sync_no_items": "چیزی برای نمایش نیست",
+  "sync_error_loading": "خطایی رخ داد",
+  "sync_refresh": "بازآوری",
+  "sync_start_sync": "شروع همگام‌سازی",
+  "sync_confirm_title": "تأیید",
+  "sync_confirm": "تأیید",
+  "sync_cancel": "لغو",
+  "sync_status_pending": "در انتظار",
+  "sync_status_failed": "ناموفق",
+  "sync_status_conflict": "تضاد",
+  "sync_status_synced": "همگام شد",
+  "sync_status_deleted": "حذف شده",
+  "sync_entity": "موجودیت",
+  "sync_uuid": "UUID",
+  "sync_local_id": "شناسه محلی",
+  "sync_server_id": "شناسه سرور",
+  "sync_sync_action": "عملیات همگام",
+  "sync_updated_at": "بروزرسانی در",
+  "sync_deleted_at": "حذف در",
+  "sync_queue_entry": "ورودی صف",
+  "sync_queue_id": "شناسه صف",
+  "sync_queue_status": "وضعیت صف",
+  "sync_operation": "عملیات",
+  "sync_retry_count": "تعداد تلاش مجدد",
+  "sync_last_attempt": "آخرین تلاش",
+  "sync_created_at": "ایجاد در",
+  "sync_error_message": "پیام خطا",
+  "sync_entity_type": "نوع موجودیت",
+  "sync_id": "شناسه",
+  "sync_payload_copied": "محتوا کپی شد",
+  "sync_json_copied": "JSON کامل آیتم کپی شد",
+  "sync_copy_json": "کپی JSON",
+  "sync_uuid_copied": "UUID کپی شد",
+  "sync_soft_deleted": "حذف نرم"
+
+
+
+,
+  "sync_activity": "فعالیت",
+  "sync_diagnostics": "تشخیص",
+  "sync_performance": "عملکرد",
+  "sync_storage": "فضای ذخیره",
+  "sync_settings": "تنظیمات"
+
+
+
+,
+    "pro_pleaseSelectCategory": "لطفاً یک دسته‌بندی انتخاب کنید",
+    "pro_pleaseSelectUnit": "لطفاً یک واحد انتخاب کنید",
+    "pro_pleaseSelectCurrency": "لطفاً یک ارز انتخاب کنید"
+
+
+
+
+,
+
+"val_cannotDeleteProductSale": "محصول قابل حذف نیست: \"{productName}\" در {count} فاکتور فروش فعال استفاده شده است.",
+"@val_cannotDeleteProductSale": {
+  "description": "خطا هنگام حذف محصولی که در فاکتورهای فروش استفاده شده است",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteProductPurchase": "محصول قابل حذف نیست: \"{productName}\" در {count} فاکتور خرید فعال استفاده شده است.",
+"@val_cannotDeleteProductPurchase": {
+  "description": "خطا هنگام حذف محصولی که در فاکتورهای خرید استفاده شده است",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCategory": "\"{categoryName}\" دارای {count} محصول اختصاص‌یافته است. ابتدا آن‌ها را حذف یا جابجا کنید.",
+"@val_cannotDeleteCategory": {
+  "description": "خطا هنگام حذف دسته‌بندی که محصولاتی به آن اختصاص داده شده است",
+  "placeholders": {
+    "categoryName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUnit": "\"{unitName}\" به {count} محصول اختصاص داده شده است و قابل حذف نیست.",
+"@val_cannotDeleteUnit": {
+  "description": "خطا هنگام حذف واحدی که به محصولات اختصاص داده شده است",
+  "placeholders": {
+    "unitName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyProduct": "\"{currencyCode}\" توسط {count} محصول استفاده شده است. ابتدا ارز آن‌ها را تغییر دهید.",
+"@val_cannotDeleteCurrencyProduct": {
+  "description": "خطا هنگام حذف ارزی که توسط محصولات استفاده شده است",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyJournal": "\"{currencyCode}\" در {count} فاکتور استفاده شده است و قابل حذف نیست.",
+"@val_cannotDeleteCurrencyJournal": {
+  "description": "خطا هنگام حذف ارزی که در ورودی‌های روزنامه استفاده شده است",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyExchange": "\"{currencyCode}\" در رکوردهای نرخ تبادل استفاده شده است و قابل حذف نیست.",
+"@val_cannotDeleteCurrencyExchange": {
+  "description": "خطا هنگام حذف ارزی که دارای نرخ تبادل است",
+  "placeholders": {
+    "currencyCode": { "type": "String" }
+  }
+},
+"val_cannotDeleteCustomer": "\"{customerName}\" دارای {count} فاکتور است و قابل حذف نیست.",
+"@val_cannotDeleteCustomer": {
+  "description": "خطا هنگام حذف مشتری دارای فاکتور",
+  "placeholders": {
+    "customerName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedSale": "فاکتور \"{invoiceNumber}\" دارای {count} آیتم فروش همگام‌سازی شده است. برای ابطال این فاکتور با مدیر تماس بگیرید.",
+"@val_cannotDeleteJournalSyncedSale": {
+  "description": "خطا هنگام حذف فاکتور فروش دارای آیتم‌های همگام‌سازی شده",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedPurchase": "فاکتور \"{invoiceNumber}\" دارای {count} آیتم خرید همگام‌سازی شده است. برای ابطال این فاکتور با مدیر تماس بگیرید.",
+"@val_cannotDeleteJournalSyncedPurchase": {
+  "description": "خطا هنگام حذف فاکتور خرید دارای آیتم‌های همگام‌سازی شده",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUserInvoices": "\"{userName}\" {count} فاکتور ایجاد کرده است و قابل حذف نیست.",
+"@val_cannotDeleteUserInvoices": {
+  "description": "خطا هنگام حذف کاربری که فاکتور ایجاد کرده است",
+  "placeholders": {
+    "userName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteOnlyUser": "تنها کاربر باقی‌مانده قابل حذف نیست.",
+"@val_cannotDeleteOnlyUser": {
+  "description": "خطا هنگام تلاش برای حذف آخرین کاربر فعال"
+},
+"common_type_deal":"نوعیت معامله",
+"val_cannotDeleteAdminUser": "کاربران مدیر قابل حذف نیستند.",
+"@val_cannotDeleteAdminUser": {
+  "description": "خطا هنگام تلاش برای حذف کاربر مدیر"
+},
+"val_cannotDeleteTenant": "\"{tenantName}\" دارای داده‌های فعال است و قابل حذف نیست. ابتدا همه رکوردها را حذف کنید.",
+"@val_cannotDeleteTenant": {
+  "description": "خطا هنگام حذف مشتری دارای داده‌های فعال",
+  "placeholders": {
+    "tenantName": { "type": "String" }
+  }
+},
+
+  "pro_resolvedCost": "بهای محاسبه‌شده",
+  "@pro_resolvedCost": {
+    "description": "Label for the calculated inventory cost of a product based on the store's costing method (FIFO, Average, or Last Cost). Shown alongside the costing method name, e.g. 'Resolved Cost (FIFO)'."
+  }
+,
+  "pur_paidAmountExceedsTotal": "مبلغ پرداختی نمی‌تواند بیشتر از مبلغ کل باشد",
+  "@pur_paidAmountExceedsTotal": {
+    "description": "خطایی که هنگام بیشتر بودن مبلغ پرداختی از مبلغ کل فاکتور (فروش یا خرید) نمایش داده می‌شود"
+  }
+
+
+
+
+
+
+
+
+
+
+,
+
+  "upd_appBarTitle": "به‌روزرسانی برنامه",
+  "@upd_appBarTitle": {"description": "App bar title on the update screen (optional update)"},
+
+  "upd_appBarTitleForced": "به‌روزرسانی اجباری",
+  "@upd_appBarTitleForced": {"description": "App bar title on the update screen and force-update dialog header, when the update is mandatory"},
+
+  "upd_checking": "در حال بررسی به‌روزرسانی…",
+  "@upd_checking": {"description": "Shown while the app is checking for updates"},
+
+  "upd_checkFailedTitle": "بررسی به‌روزرسانی ناموفق بود",
+  "@upd_checkFailedTitle": {"description": "Title shown when the update check request fails"},
+
+  "upd_retry": "تلاش مجدد",
+  "@upd_retry": {"description": "Retry button label"},
+
+  "upd_upToDate": "برنامه به‌روز است",
+  "@upd_upToDate": {"description": "Shown when the app is already on the latest version"},
+
+  "upd_noApkForArch": "هیچ فایل APK برای معماری دستگاه شما موجود نیست.",
+  "@upd_noApkForArch": {"description": "Snackbar shown when no APK artifact matches the device architecture"},
+
+  "upd_versionCurrent": "نسخه {code}",
+  "@upd_versionCurrent": {
+    "description": "Current version number, e.g. 'Version 12'",
+    "placeholders": {"code": {"type": "int"}}
+  },
+
+  "upd_versionTarget": "نسخه {name} ({code})",
+  "@upd_versionTarget": {
+    "description": "Target version name + code, e.g. 'Version 2.4.0 (14)'",
+    "placeholders": {
+      "name": {"type": "String"},
+      "code": {"type": "int"}
+    }
+  },
+
+  "upd_badgeForced": "اجباری",
+  "@upd_badgeForced": {"description": "Badge label: mandatory update"},
+
+  "upd_badgeStable": "پایدار",
+  "@upd_badgeStable": {"description": "Badge label: stable release"},
+
+  "upd_badgeOptional": "اختیاری",
+  "@upd_badgeOptional": {"description": "Badge label: optional update"},
+
+  "upd_updateNowButton": "اکنون به‌روزرسانی کن",
+  "@upd_updateNowButton": {"description": "Primary button on the force-update dialog"},
+
+  "upd_forceFooterNote": "بدون به‌روزرسانی نمی‌توانید از برنامه استفاده کنید.",
+  "@upd_forceFooterNote": {"description": "Footer note on the force-update dialog"},
+
+  "upd_forceSubtitle": "نسخه {version} برای ادامه ضروری است.",
+  "@upd_forceSubtitle": {
+    "description": "Subtitle under the force-update dialog header",
+    "placeholders": {"version": {"type": "String"}}
+  },
+
+  "upd_moreChanges": "+ {count} تغییر دیگر",
+  "@upd_moreChanges": {
+    "description": "Shown under the changelog preview when there are more items than shown",
+    "placeholders": {"count": {"type": "int"}}
+  },
+
+  "upd_optionalSubtitle": "نسخه {version} در دسترس است",
+  "@upd_optionalSubtitle": {
+    "description": "Subtitle under the optional-update dialog header",
+    "placeholders": {"version": {"type": "String"}}
+  },
+
+  "upd_labelCurrent": "فعلی",
+  "@upd_labelCurrent": {"description": "Version badge label: current version"},
+
+  "upd_labelNew": "جدید",
+  "@upd_labelNew": {"description": "Version badge label: new version"},
+
+  "upd_whatsNew": "تازه‌ها",
+  "@upd_whatsNew": {"description": "Changelog section heading"},
+
+  "upd_viewAllChanges": "مشاهده همه {count} تغییر →",
+  "@upd_viewAllChanges": {
+    "description": "Link to view the full changelog when truncated",
+    "placeholders": {"count": {"type": "int"}}
+  },
+
+  "upd_later": "بعداً",
+  "@upd_later": {"description": "Dismiss button on the optional-update dialog"},
+
+  "upd_updateButton": "به‌روزرسانی",
+  "@upd_updateButton": {"description": "Primary button on the optional-update dialog"},
+
+  "upd_catFix": "رفع اشکال",
+  "@upd_catFix": {"description": "Changelog category: bug fix"},
+
+  "upd_catImprovement": "بهبود",
+  "@upd_catImprovement": {"description": "Changelog category: improvement"},
+
+  "upd_catSecurity": "امنیتی",
+  "@upd_catSecurity": {"description": "Changelog category: security"},
+
+  "upd_catBreaking": "تغییر اساسی",
+  "@upd_catBreaking": {"description": "Changelog category: breaking change"},
+
+  "upd_catFeature": "ویژگی",
+  "@upd_catFeature": {"description": "Changelog category: feature (default)"},
+
+  "upd_translating": "در حال ترجمه…",
+  "@upd_translating": {"description": "Small inline indicator shown while server-provided update text is being auto-translated"}
+
+
+
+
+,
+
+  "dailyProfitTitle": "گزارش سود و ضرر روزانه",
+  "@dailyProfitTitle": { "description": "عنوان صفحه" },
+  "summaryLabel": "خلاصه",
+  "@summaryLabel": {},
+  "transactionsLabel": "تراکنش‌ها",
+  "@transactionsLabel": {},
+  "profitLabel": "سود",
+  "@profitLabel": {},
+  "lossLabel": "ضرر",
+  "@lossLabel": {},
+  "profitableLabel": "سودمند",
+  "@profitableLabel": {},
+  "netProfitLabel": "سود خالص",
+  "@netProfitLabel": {},
+  "saleProfitLabel": "سود فروش",
+  "@saleProfitLabel": {},
+  "dailyExpenseLabel": "مصرف روزانه",
+  "@dailyExpenseLabel": {},
+  "fixedExpenseLabel": "مصرف ثابت",
+  "@fixedExpenseLabel": {},
+  "totalNetLabel": "مجموع خالص",
+  "@totalNetLabel": {},
+  "profitableDaysLabel": "روزهای سودمند",
+  "@profitableDaysLabel": {},
+  "lossDaysLabel": "روزهای ضرر",
+  "@lossDaysLabel": {},
+  "daysUnit": "روز",
+  "@daysUnit": {},
+  "refreshTooltip": "تازه‌سازی",
+  "@refreshTooltip": {},
+  "retryButton": "دوباره تلاش",
+  "@retryButton": {},
+  "errorTitle": "خطایی رخ داده است",
+  "@errorTitle": {},
+  "noDataMessage": "معلوماتی موجود نیست",
+  "@noDataMessage": {}
+
+
+
+
+
+
+
+
+,
+
+
+  "@@last_modified": "2026-08-28",
+
+  "scannerTitle": "اسکنر هوشمند",
+  "scannerBarcodeModeLabel": "بارکد",
+  "scannerOcrModeLabel": "متن",
+  "scannerSmartModeLabel": "هوشمند",
+
+  "scannerTorchOnTooltip": "روشن کردن فلش",
+  "scannerTorchOffTooltip": "خاموش کردن فلش",
+  "scannerFlipCameraTooltip": "تغییر دوربین",
+  "scannerHistoryTooltip": "تاریخچه اسکن",
+  "scannerCloseTooltip": "بستن اسکنر",
+
+  "scannerGalleryLabel": "گالری",
+  "scannerOcrCaptureLabel": "عکس بگیر",
+
+  "scannerHintBarcode": "دوربین را روی بارکد یا کد QR بگیرید",
+  "scannerHintOcr": "برای شناسایی متن، دکمه عکس را بزنید",
+  "scannerHintSmart": "بارکد و متن را به‌طور خودکار شناسایی می‌کند",
+
+  "scannerZoomLabel": "بزرگ‌نمایی",
+  "scannerProcessingLabel": "در حال پردازش…",
+
+  "scannerResultTitle": "نتیجه اسکن",
+  "scannerResultTypeLabel": "نوع",
+  "scannerResultValueLabel": "مقدار",
+  "scannerResultOcrLabel": "متن شناسایی‌شده",
+
+  "scannerCopyLabel": "کپی",
+  "scannerShareLabel": "اشتراک‌گذاری",
+  "scannerOpenLabel": "باز کردن",
+  "scannerCopiedMessage": "در کلیپ‌بورد کپی شد",
+
+  "scannerSearchProductTitle": "جستجوی محصول",
+  "scannerSearchProductSubtitle": "جستجو در حافظه محلی و اینترنت",
+  "scannerSearchLabel": "جستجو",
+  "scannerScanAgainLabel": "دوباره اسکن کن",
+
+  "scannerHistoryTitle": "تاریخچه اسکن",
+  "scannerHistoryFilterAll": "همه",
+  "scannerHistoryFilterBarcodes": "بارکدها",
+  "scannerHistoryFilterText": "متن (OCR)",
+  "scannerHistoryFilterFavorites": "موردعلاقه‌ها",
+
+  "scannerHistoryEmptyTitle": "هنوز اسکنی نداشته‌اید",
+  "scannerHistoryClearTooltip": "پاک کردن تاریخچه",
+  "scannerHistoryClearDialogTitle": "تاریخچه پاک شود؟",
+  "scannerHistoryClearDialogBody": "تمام سوابق اسکن برای همیشه حذف می‌شوند.",
+  "scannerHistoryClearConfirm": "پاک کن",
+  "scannerHistoryCancelLabel": "انصراف",
+
+  "scannerHistoryJustNow": "همین الان",
+  "scannerHistoryMinutesAgo": "{n} دقیقه پیش",
+  "scannerHistoryHoursAgo": "{n} ساعت پیش",
+
+  "scannerGalleryLabel2": "گالری",
+
+  "scannerPermissionDeniedMessage": "دسترسی به دوربین لازم است. لطفاً در تنظیمات مجوز بدهید.",
+  "scannerOpenSettingsLabel": "تنظیمات",
+
+  "scannerNoTextFound": "در تصویر متنی شناسایی نشد.",
+  "scannerNoBarcodeFound": "در تصویر بارکدی شناسایی نشد.",
+  "scannerNothingDetected": "چیزی شناسایی نشد. تصویر یا حالت دیگری را امتحان کنید.",
+  "scannerRetryLabel": "دوباره تلاش کن",
+
+  "scannerFormatLabel": "فرمت",
+  "scannerDateLabel": "زمان اسکن"
+
+,
+
+
+  "invoice_fac_invoice_screen_title": "صورتحساب",
+  "@invoice_fac_invoice_screen_title": {
+    "description": "Title for the invoice screen"
+  },
+
+  "invoice_fac_preview_title": "پیش‌نمایش فاکتور",
+  "@invoice_fac_preview_title": {
+    "description": "Title for the invoice preview widget"
+  },
+
+  "invoice_fac_settings_title": "تنظیمات فاکتور",
+  "@invoice_fac_settings_title": {
+    "description": "Title for the invoice settings sheet"
+  },
+
+  "invoice_fac_debt_your_history": "طلب سابقه شما",
+  "@invoice_fac_debt_your_history": {
+    "description": "Label: your historical debt"
+  },
+
+  "invoice_fac_remaining_your_history": "باقیات سابقه شما",
+  "@invoice_fac_remaining_your_history": {
+    "description": "Label: your historical remaining balance"
+  },
+
+  "invoice_fac_current_debt": "طلب فعلی",
+  "@invoice_fac_current_debt": {
+    "description": "Label: current debt"
+  },
+
+  "invoice_fac_current_remaining": "باقیات فعلی",
+  "@invoice_fac_current_remaining": {
+    "description": "Label: current remaining balance"
+  },
+
+
+  "invoice_fac_tab_sections": "بخش‌ها",
+  "@invoice_fac_tab_sections": {
+    "description": "Tab label for sections reordering"
+  },
+
+  "invoice_fac_tab_paper": "کاغذ",
+  "@invoice_fac_tab_paper": {
+    "description": "Tab label for paper size settings"
+  },
+
+  "invoice_fac_tab_number": "شماره",
+  "@invoice_fac_tab_number": {
+    "description": "Tab label for invoice number format settings"
+  },
+
+  "invoice_fac_drag_to_reorder_hint": "نگه دارید و بکشید تا ترتیب تغییر کند",
+  "@invoice_fac_drag_to_reorder_hint": {
+    "description": "Hint text above the reorderable section list"
+  },
+
+  "invoice_fac_section_header": "سربرگ",
+  "@invoice_fac_section_header": {
+    "description": "Display name of the header section"
+  },
+
+  "invoice_fac_section_meta": "اطلاعات",
+  "@invoice_fac_section_meta": {
+    "description": "Display name of the meta (invoice info) section"
+  },
+
+  "invoice_fac_section_items_table": "جدول کالاها",
+  "@invoice_fac_section_items_table": {
+    "description": "Display name of the items table section"
+  },
+
+  "invoice_fac_section_totals": "جمع‌بندی",
+  "@invoice_fac_section_totals": {
+    "description": "Display name of the totals section"
+  },
+
+  "invoice_fac_section_footer": "پاورقی",
+  "@invoice_fac_section_footer": {
+    "description": "Display name of the footer section"
+  },
+
+  "invoice_fac_visibility_shown": "نمایش داده می‌شود",
+  "@invoice_fac_visibility_shown": {
+    "description": "Status label when a section is visible"
+  },
+
+  "invoice_fac_visibility_hidden": "پنهان",
+  "@invoice_fac_visibility_hidden": {
+    "description": "Status label when a section is hidden"
+  },
+
+  "invoice_fac_paper_58mm_label": "58mm — جیبی / سیار (2 اینچ)",
+  "@invoice_fac_paper_58mm_label": {
+    "description": "Label for 58mm paper width option"
+  },
+
+  "invoice_fac_paper_80mm_label": "80mm — استاندارد فروشگاهی (3 اینچ)",
+  "@invoice_fac_paper_80mm_label": {
+    "description": "Label for 80mm paper width option"
+  },
+
+  "invoice_fac_paper_custom_label": "عرض سفارشی",
+  "@invoice_fac_paper_custom_label": {
+    "description": "Label for custom paper width option"
+  },
+
+  "invoice_fac_paper_preferred_label": "ترجیحی",
+  "@invoice_fac_paper_preferred_label": {
+    "description": "Subtitle hint for preferred paper size (80mm)"
+  },
+
+  "invoice_fac_paper_width_mm_label": "عرض (mm)",
+  "@invoice_fac_paper_width_mm_label": {
+    "description": "Label for the custom width text field"
+  },
+
+  "invoice_fac_paper_selected_size_label": "سایز انتخابی",
+  "@invoice_fac_paper_selected_size_label": {
+    "description": "Info card label for selected paper size"
+  },
+
+  "invoice_fac_paper_display_width_label": "عرض نمایش",
+  "@invoice_fac_paper_display_width_label": {
+    "description": "Info card label for display width in pixels"
+  },
+
+  "invoice_fac_paper_actual_width_label": "عرض واقعی کاغذ",
+  "@invoice_fac_paper_actual_width_label": {
+    "description": "Info card label for actual paper width in mm"
+  },
+
+  "invoice_fac_number_preview_title": "پیش‌نمایش شماره فاکتور",
+  "@invoice_fac_number_preview_title": {
+    "description": "Title above the live invoice number preview"
+  },
+
+  "invoice_fac_device_id_label": "ID دستگاه:",
+  "@invoice_fac_device_id_label": {
+    "description": "Label for device ID displayed in number format tab"
+  },
+
+  "invoice_fac_loading_device_id": "در حال بارگذاری ID دستگاه...",
+  "@invoice_fac_loading_device_id": {
+    "description": "Message shown while device ID is being fetched"
+  },
+
+  "invoice_fac_prefix_label": "پیشوند — Prefix",
+  "@invoice_fac_prefix_label": {
+    "description": "Label for the prefix text field"
+  },
+
+  "invoice_fac_separator_label": "جداکننده",
+  "@invoice_fac_separator_label": {
+    "description": "Label for the separator text field"
+  },
+
+  "invoice_fac_pad_length_label": "طول شماره (صفر اضافه)",
+  "@invoice_fac_pad_length_label": {
+    "description": "Label for the number padding length dropdown"
+  },
+
+  "invoice_fac_device_id_suffix_toggle": "ID یونیک دستگاه به عنوان پسوند",
+  "@invoice_fac_device_id_suffix_toggle": {
+    "description": "Toggle label for using device ID as suffix"
+  },
+
+  "invoice_fac_receiving_device_id": "در حال دریافت...",
+  "@invoice_fac_receiving_device_id": {
+    "description": "Message shown while device ID is being received"
+  },
+
+  "invoice_fac_custom_suffix_label": "پسوند سفارشی — Custom Suffix",
+  "@invoice_fac_custom_suffix_label": {
+    "description": "Label for custom suffix text field"
+  },
+
+  "invoice_fac_sample_format_label": "فرمت نمونه",
+  "@invoice_fac_sample_format_label": {
+    "description": "Info card label for sample number format"
+  },
+
+  "invoice_fac_suffix_label": "پسوند",
+  "@invoice_fac_suffix_label": {
+    "description": "Info card label for the suffix part"
+  },
+
+  "invoice_fac_no_suffix": "(بدون پسوند)",
+  "@invoice_fac_no_suffix": {
+    "description": "Placeholder shown when no suffix is configured"
+  },
+
+  "invoice_fac_tooltip_58mm": "۵۸mm جیبی",
+  "@invoice_fac_tooltip_58mm": {
+    "description": "Tooltip for quick switch to 58mm paper"
+  },
+
+  "invoice_fac_tooltip_80mm": "۸۰mm استاندارد",
+  "@invoice_fac_tooltip_80mm": {
+    "description": "Tooltip for quick switch to 80mm paper"
+  },
+
+  "invoice_fac_print": "چاپ",
+  "@invoice_fac_print": {
+    "description": "Label for the print button"
+  },
+
+  "invoice_fac_settings": "تنظیمات",
+  "@invoice_fac_settings": {
+    "description": "Label for the settings button"
+  },
+
+  "invoice_fac_customize_fab": "سفارشی‌سازی",
+  "@invoice_fac_customize_fab": {
+    "description": "Label on the floating action button to open settings"
+  },
+
+  "invoice_fac_print_preparing": "در حال آماده‌سازی...",
+  "@invoice_fac_print_preparing": {
+    "description": "Status message shown while print job is being prepared"
+  },
+
+  "invoice_fac_print_success_template": "فاکتور با موفقیت به {printer} ارسال شد ✓",
+  "@invoice_fac_print_success_template": {
+    "description": "Snackbar message on successful print, {printer} is replaced by the printer name"
+  },
+
+  "invoice_fac_retry": "تلاش مجدد",
+  "@invoice_fac_retry": {
+    "description": "Label for retry action in error snackbar"
+  },
+
+  "invoice_fac_bill_number_label": "بل :",
+  "@invoice_fac_bill_number_label": {
+    "description": "Label preceding the invoice number in the meta section"
+  },
+
+  "invoice_fac_operator_label": "کاربر:",
+  "@invoice_fac_operator_label": {
+    "description": "Label preceding the operator name in the meta section"
+  },
+
+  "invoice_fac_customer_label": "مشتری",
+  "@invoice_fac_customer_label": {
+    "description": "Label for customer name in the meta section"
+  },
+
+  "invoice_fac_phone_label": "تیلیفون",
+  "@invoice_fac_phone_label": {
+    "description": "Label for customer phone in the meta section"
+  },
+
+  "invoice_fac_items_table_product": "محصول",
+  "@invoice_fac_items_table_product": {
+    "description": "Column header for product name in items table"
+  },
+
+  "invoice_fac_items_table_quantity": "مقدار",
+  "@invoice_fac_items_table_quantity": {
+    "description": "Column header for quantity in items table"
+  },
+
+  "invoice_fac_items_table_total": "مجموعه",
+  "@invoice_fac_items_table_total": {
+    "description": "Column header for line total in items table"
+  },
+
+  "invoice_fac_subtotal_label": "مجموعه",
+  "@invoice_fac_subtotal_label": {
+    "description": "Label for subtotal in totals section"
+  },
+
+  "invoice_fac_received_label": "رسیده",
+  "@invoice_fac_received_label": {
+    "description": "Label for received amount in totals section"
+  },
+
+  "invoice_fac_previous_balance_label": "حساب سابقه",
+  "@invoice_fac_previous_balance_label": {
+    "description": "Label for previous balance in totals section"
+  },
+
+  "invoice_fac_balance_label": "باقیات",
+  "@invoice_fac_balance_label": {
+    "description": "Label for final balance in totals section"
+  },
+  "nav_cargo": "مدیریت بار",
+  "nav_people_vehicles": "اشخاص و وسایط",
+  "nav_documents_tracking": "اسناد و پیگیری",
+  "nav_finance": "حسابداری و امور مالی",
+  "nav_people": "اشخاص",
+  "nav_vehicles": "موترها",
+  "nav_drivers": "رانندگان",
+  "nav_assignments": "تخصیص موتر",
+  "nav_shipments": "بارها",
+  "nav_cargo_items": "جنس‌های بار",
+  "nav_trips": "سفرها",
+  "nav_loading": "بارگیری",
+  "nav_workers": "کارگران بارگیری",
+  "nav_documents": "اسناد باربری",
+  "nav_statuses": "وضعیت بارها",
+  "nav_history": "تاریخچه وضعیت‌ها",
+  "nav_accounts": "حساب‌ها",
+  "nav_currencies": "اسعار",
+  "nav_exchange_rates": "نرخ‌های تبدیل",
+  "nav_payments": "پرداخت‌ها",
+  "nav_receipts": "دریافتی‌ها",
+  "nav_expenses": "مصارف",
+  "profile_title": "مشخصات مجموعه",
+  "profile_open": "مشاهده و ویرایش مشخصات",
+  "profile_identity": "مشخصات و تماس",
+  "profile_name": "نام مجموعه",
+  "profile_owner": "مالک / مسئول",
+  "profile_phone": "شماره تماس",
+  "profile_email": "ایمیل",
+  "profile_address": "آدرس",
+  "profile_settings": "تنظیمات برنامه",
+  "profile_language": "زبان",
+  "profile_dari": "دری (فارسی)",
+  "profile_pashto": "پشتو",
+  "profile_english": "انگلیسی",
+  "profile_calendar": "تقویم",
+  "profile_shamsi": "هجری شمسی",
+  "profile_gregorian": "میلادی",
+  "profile_lunar": "هجری قمری",
+  "profile_direction": "جهت نمایش",
+  "profile_direction_help": "جهت نمایش را می‌توانید مستقل از زبان انتخاب کنید.",
+  "profile_rtl": "راست به چپ",
+  "profile_ltr": "چپ به راست",
+  "profile_save": "ذخیره تغییرات",
+  "profile_cancel": "انصراف",
+  "profile_required": "نام مجموعه را وارد کنید.",
+  "profile_too_long": "این مقدار بیش از حد طولانی است.",
+  "profile_invalid_phone": "شماره تماس معتبر وارد کنید.",
+  "profile_invalid_email": "ایمیل معتبر وارد کنید.",
+  "profile_saved": "تغییرات در این دستگاه ذخیره شد؛ منتظر همگام‌سازی.",
+  "profile_synced": "همگام شده",
+  "profile_pending": "ذخیره در این دستگاه؛ منتظر همگام‌سازی",
+  "profile_sync_failed": "همگام‌سازی ناموفق بود. تغییرات در این دستگاه محفوظ است.",
+  "profile_save_failed": "تغییرات ذخیره نشد. معلومات را بررسی و دوباره تلاش کنید.",
+  "profile_network_error": "اتصال برقرار نیست. معلومات ذخیره‌شده همچنان در دسترس است.",
+  "profile_server_error": "سرور نتوانست مشخصات را به‌روز کند. تغییرات محلی محفوظ است.",
+  "profile_permission_error": "نشست شما اجازه این تغییر را نمی‌دهد. دوباره وارد شوید.",
+  "profile_unsaved_title": "تغییرات ذخیره‌نشده",
+  "profile_unsaved_message": "تغییرات مشخصات مجموعه کنار گذاشته شود؟",
+  "profile_continue": "ادامه ویرایش",
+  "profile_discard": "کنار گذاشتن تغییرات",
+  "profile_retry": "تلاش دوباره",
+  "profile_refresh": "تازه‌سازی مشخصات",
+  "drawer_close": "بستن منو",
+  "drawer_theme": "تغییر حالت نمایش",
+  "logout_title": "خروج از حساب",
+  "logout_message": "از حساب در این دستگاه خارج شوید؟ داده‌های آفلاین محفوظ می‌مانند.",
+  "logout_failed": "خروج از حساب انجام نشد. دوباره تلاش کنید.",
+  "vehicle_plate": "نمبرپلیت",
+  "vehicle_code": "کد ثبت",
+  "vehicle_owner": "مالک موتر",
+  "vehicle_type": "نوع موتر",
+  "vehicle_unknown": "موتر",
+  "vehicle_truck": "لاری باربری",
+  "vehicle_trailer": "تیلر",
+  "vehicle_tanker": "تانکر",
+  "vehicle_van": "ون باربری",
+  "vehicle_pickup": "پیکاپ",
+  "vehicle_tractor": "سر تیلر / کشنده",
+  "vehicle_container": "کانتینربر",
+  "vehicle_flatbed": "کفی",
+  "vehicle_other": "سایر",
+  "vehicle_search": "جستجوی نمبرپلیت، کد ثبت یا نوع موتر",
+  "vehicle_load_error": "موترها بارگذاری نشد. دوباره تلاش کنید.",
+  "vehicle_missing": "موتر ثبت‌شده",
+  "assignment_add_driver": "+ افزودن راننده",
+  "inspector_title": "وضعیت همگام‌سازی",
+  "inspector_access_title": "بررسی فنی توسعه‌دهنده",
+  "inspector_access_message": "برای بررسی جزئیات همگام‌سازی، رمز توسعه‌دهنده را وارد کنید.",
+  "inspector_password": "رمز توسعه‌دهنده",
+  "inspector_unlock": "بازکردن بررسی همگام‌سازی",
+  "inspector_wrong_password": "رمز نادرست است",
+  "inspector_relationships": "رکوردهای مرتبط",
+  "inspector_parent": "رکورد والد",
+  "inspector_children": "رکوردهای فرزند",
+  "inspector_ack": "تأیید این عملیات صف؛ رکوردهای مرتبط وضعیت همگام‌سازی مستقل دارند.",
+  "inspector_aggregate_ready": "تمام رکوردهای مرتبط پشتیبانی‌شده همگام شده‌اند.",
+  "inspector_aggregate_pending": "برخی رکوردهای مرتبط هنوز نیازمند همگام‌سازی یا بررسی‌اند.",
+  "inspector_missing": "رکورد مرتبط در این دستگاه یافت نشد",
+  "inspector_search": "جستجوی بخش، نام یا شناسه",
+  "inspector_remove_confirm": "این عملیات ناموفق از صف حذف شود؟ رکورد محلی محفوظ می‌ماند.",
+  "inspector_last_success": "آخرین اجرای موفق",
+  "inspector_live_unavailable": "بررسی زنده سرور انجام نشده است.",
+  "sessionDevicesTitle": "دستگاه‌ها و نشست‌های فعال",
+  "recoveryForgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+  "recoveryTitle": "بازیابی حساب",
+  "recoveryRequest": "رمز عبور را فراموش کرده‌اید؟",
+  "recoveryRequestHint": "ایمیل حساب خود را وارد کنید تا لینک بازیابی فرستاده شود.",
+  "recoveryEmail": "ایمیل حساب",
+  "recoveryInvalidEmail": "ایمیل معتبر وارد کنید.",
+  "recoverySend": "ارسال لینک بازیابی",
+  "recoverySent": "ایمیل خود را بررسی کنید",
+  "recoverySentHint": "اگر حساب واجد شرایط باشد، راهنمای بازیابی ارسال می‌شود. پوشهٔ هرزنامه را هم بررسی کنید.",
+  "recoveryNewPassword": "رمز عبور جدید بسازید",
+  "recoveryPasswordHint": "یک رمز طولانی و منحصربه‌فرد انتخاب کنید.",
+  "recoveryPassword": "رمز عبور جدید",
+  "recoveryConfirm": "تکرار رمز عبور",
+  "recoveryTooShort": "حداقل ۱۲ نویسه وارد کنید.",
+  "recoveryMismatch": "دو رمز باید یکسان باشند.",
+  "recoverySave": "ثبت رمز جدید",
+  "recoverySuccess": "رمز عبور تغییر کرد",
+  "recoverySuccessHint": "اکنون با رمز جدید وارد شوید.",
+  "recoveryExpired": "لینک نامعتبر یا منقضی شده است",
+  "recoveryExpiredHint": "برای ادامه لینک جدید درخواست کنید.",
+  "recoveryUnavailable": "ارسال ایمیل فعلاً ممکن نیست. کمی بعد دوباره تلاش کنید.",
+  "recoveryLimit": "در یک روز بیش از سه بار نمی‌توانید رمز را تغییر دهید.",
+  "recoveryFailed": "درخواست انجام نشد. دوباره تلاش کنید.",
+  "recoveryTryAgain": "درخواست لینک جدید",
+  "recoveryBack": "بازگشت به ورود",
+  "sessionCurrentDevice": "دستگاه فعلی",
+  "sessionLastActive": "آخرین فعالیت",
+  "sessionSignedIn": "زمان ورود",
+  "sessionTerminate": "خروج از این دستگاه",
+  "sessionTerminateOthers": "خروج از دستگاه‌های دیگر",
+  "sessionTerminateUser": "خروج کاربر از همهٔ دستگاه‌ها",
+  "sessionConfirmUser": "این کاربر از همهٔ دستگاه‌ها خارج شود؟",
+  "sessionConfirmTerminate": "از این دستگاه خارج شوید؟",
+  "sessionConfirmOthers": "از همهٔ دستگاه‌های دیگر خارج شوید؟",
+  "sessionNoDevices": "نشستی یافت نشد.",
+  "sessionLoadFailed": "نشست‌ها بارگذاری نشد.",
+  "sessionRetry": "دوباره تلاش کنید",
+  "sessionUnknownDevice": "دستگاه ناشناس",
+  "sessionAndroidDevice": "دستگاه اندروید",
+  "sessionWindowsComputer": "کمپیوتر ویندوز",
+  "sessionAppleDevice": "دستگاه اپل",
+  "sessionWebBrowser": "مرورگر وب",
+  "sessionActive": "فعال",
+  "sessionExpired": "منقضی",
+  "sessionRevoked": "خارج شده",
+  "sessionTenantTitle": "دستگاه‌های شرکت",
+  "sessionNoTenant": "نشستی در شرکت یافت نشد.",
+  "sessionMore": "نمایش بیشتر",
+  "sessionActionFailed": "خروج از این دستگاه ممکن نشد. دوباره تلاش کنید.",
+  "sessionCancel": "لغو",
+  "sessionConfirm": "خروج",
+  "sessionTerminateCompany": "خروج از همهٔ دستگاه‌های شرکت",
+  "sessionConfirmCompany": "همهٔ کاربران شرکت خارج شوند؟",
+  "sessionPassword": "رمز عبور شما",
+  "inviteTitle": "دعوت کاربران",
+  "inviteNew": "دعوت کاربر",
+  "inviteSend": "ارسال دعوت‌نامه",
+  "inviteEmpty": "هنوز دعوت‌نامه‌ای نیست.",
+  "inviteLoadFailed": "دعوت‌نامه‌ها بار نشد.",
+  "inviteActionFailed": "این کار انجام نشد. دوباره تلاش کنید.",
+  "invitePending": "در انتظار",
+  "inviteAccepted": "پذیرفته‌شده",
+  "inviteDeclined": "ردشده",
+  "inviteExpired": "منقضی‌شده",
+  "inviteCanceled": "لغوشده",
+  "inviteDate": "تاریخ دعوت",
+  "inviteDeliveryFailed": "ایمیل ارسال نشد. می‌توانید دعوت‌نامه را دوباره بفرستید.",
+  "inviteResend": "ارسال دوباره",
+  "inviteCancel": "لغو دعوت‌نامه",
+  "inviteConfirmCancel": "دعوت‌نامه لغو شود؟",
+  "inviteConfirmCancelHint": "پیوند دعوت دیگر کار نخواهد کرد.",
+  "inviteNameRequired": "نام را وارد کنید.",
+  "inviteRoleRequired": "نقش را انتخاب کنید.",
+  "inviteParty": "طرف حساب مرتبط (اختیاری)",
+  "inviteNoParty": "بدون طرف حساب مرتبط",
+  "passwordChangeTitle": "تغییر رمز عبور",
+  "passwordChangeHint": "رمز فعلی خود را تأیید کنید، سپس کد فرستاده‌شده به ایمیل را وارد کنید.",
+  "passwordCurrent": "رمز عبور فعلی",
+  "passwordCurrentRequired": "رمز فعلی را وارد کنید.",
+  "passwordSendCode": "ارسال کد تأیید",
+  "passwordCodeSent": "کد شش‌رقمی به ایمیل تأییدشدهٔ شما فرستاده شد.",
+  "passwordCode": "کد ایمیل",
+  "passwordCodeRequired": "کد شش‌رقمی را وارد کنید.",
+  "passwordCodeInvalid": "کد نامعتبر یا منقضی شده است.",
+  "passwordCurrentOrEmailInvalid": "رمز فعلی و تأیید ایمیل خود را بررسی کنید.",
+  "passwordWait": "لطفاً کمی صبر کنید و دوباره تلاش کنید.",
+  "verifyEmailTitle": "تأیید ایمیل",
+  "verifyEmailHint": "برای ادامه کد شش‌رقمی فرستاده‌شده به ایمیل خود را وارد کنید.",
+  "verifyEmailExpired": "زمان این تأیید گذشته است. برای دریافت کد تازه دوباره وارد شوید.",
+  "verifyEmailContinue": "تأیید و ادامه",
+  "verifyEmailResend": "ارسال دوبارهٔ کد",
+  "authGoogleSignIn": "ورود با گوگل",
+  "authGoogleAccount": "حساب گوگل",
+  "authGoogleLinked": "حساب گوگل شما وصل است.",
+  "authGoogleUnlinked": "برای ورود سریع‌تر، حساب گوگل خود را وصل کنید.",
+  "authGoogleFailed": "اتصال حساب گوگل تغییر نکرد. دوباره تلاش کنید.",
+  "authGooglePasswordInvalid": "رمز عبور فعلی نادرست است. دوباره تلاش کنید.",
+  "authGoogleUnavailable": "اتصال حساب گوگل فعلاً در دسترس نیست. بعداً دوباره تلاش کنید.",
+  "authGoogleEmailUnavailable": "ایمیل امنیتی فرستاده نشد. بعداً دوباره تلاش کنید.",
+  "authGoogleAccountDenied": "این حساب گوگل وصل نمی‌شود. بررسی کنید ایمیل آن با ایمیل تأییدشدهٔ حساب شما یکسان باشد.",
+  "authGoogleAlreadyLinked": "این حساب گوگل قبلاً به حساب دیگری وصل شده است.",
+  "authGoogleSignInFailed": "ورود با گوگل کامل نشد. دوباره تلاش کنید.",
+  "authGoogleNetworkFailed": "ارتباط با سرویس برقرار نشد. اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.",
+  "authGoogleConnect": "وصل کردن گوگل",
+  "authGoogleDisconnect": "قطع اتصال گوگل",
+  "designAiTitle": "طراحی با هوش مصنوعی",
+  "designAiBrief": "طرح دلخواه را شرح دهید",
+  "designAiBriefHint": "برای نمونه، سایه‌های ملایم و فاصلهٔ بیشتر میان کارت‌ها.",
+  "designAiPrivate": "تنها ظاهر را شرح دهید. توضیح به TypeSafe فرستاده می‌شود.",
+  "designAiGenerate": "ساخت طرح",
+  "designAiApproved": "طرح اصلی تأییدشده",
+  "designAiCandidate": "طرح پیشنهادی",
+  "designAiPreview": "پیش‌نمایش در برنامه",
+  "designAiPreviewing": "پیش‌نمایش طرح",
+  "designAiStop": "پایان پیش‌نمایش",
+  "designAiApply": "اعمال طرح",
+  "designAiApplyMessage": "پس از تازه‌سازی، همهٔ کاربران این شرکت طرح جدید را خواهند دید.",
+  "designAiRestore": "بازگردانی طرح",
+  "designAiRestoreMessage": "این طرح برای کل شرکت بازگردانده شود؟",
+  "designAiVersions": "نسخه‌های ذخیره‌شده",
+  "designAiCurrent": "طرح فعلی",
+  "designAiExport": "کپی تنظیمات طرح",
+  "designAiCopied": "تنظیمات طرح کپی شد",
+  "designAiDiscard": "کنار گذاشتن پیشنهاد",
+  "designAiProtected": "رنگ‌های عملیات مالی محفوظ‌اند.",
+  "designAiAdjusted": "بعضی تنظیمات برای خوانایی ورودی‌ها و کارت‌ها تعدیل شد.",
+  "designAiUncertain": "هر جا که جِو اطمینان نداشت، تنظیمات تأییدشده حفظ شد.",
+  "designAiUnavailable": "طراحی هوشمند در دسترس نیست. تازه کنید و دوباره تلاش کنید.",
+  "designAiBriefError": "توضیح کوتاهی دربارهٔ طرح وارد کنید.",
+  "designAiPrivateError": "اطلاعات تماس، شناسه یا رمز را از توضیح حذف کنید.",
+  "designAiUnclear": "رنگ، فاصله یا جزئیات ظاهری دلخواه را مشخص کنید.",
+  "designAiLimit": "حد ساخت طرح رسیده است. بعداً دوباره تلاش کنید.",
+  "designAiExpired": "این پیشنهاد دیگر معتبر نیست. تازه کنید و طرح تازه بسازید.",
+  "designAiDenied": "تنها مالک شرکت می‌تواند طرح را اعمال کند.",
+  "designAiSampleForm": "فرم نمونه",
+  "designAiSampleName": "نام",
+  "designAiSamplePhone": "تلفن",
+  "designAiSampleSave": "ذخیره",
+  "designAiSampleReceived": "پول دریافت‌شده",
+  "designAiSamplePaid": "پول پرداخت‌شده",
+  "designAiSampleExpense": "مصرف",
+  "reportFamilyOperations": "گزارش‌های عملیاتی",
+  "reportFamilyFinance": "گزارش‌های مالی",
+  "reportFamilyManagement": "مدیریت و تحلیل",
+  "reportFamilyWorkforce": "معاشات و مزد کارگران",
+  "reportFamilySpecialist": "حسابداری تخصصی",
+  "reportTitleCustody": "بارهای نزد شرکت و تفکیک صاحب‌بار",
+  "reportTitleShipment": "صورت وضعیت هر بار",
+  "reportTitleAgreements": "کرایه و توافق‌های بار",
+  "reportTitleCargoCosts": "مصارف هر بار",
+  "reportTitleDeliveries": "تسلیمی، ضایعات و آسیب بار",
+  "reportTitleTrip": "جزئیات سفر",
+  "reportTitleTripMoney": "عاید و مصرف سفرها",
+  "reportTitleSharedCosts": "مصارف مشترک سفر و بار",
+  "reportTitleMonthCash": "پول این ماه و موجودی فعلی",
+  "reportTitleTreasury": "صندوق‌ها و بانک‌ها",
+  "reportTitleIncome": "عاید و مصرف شرکت",
+  "reportTitleCategories": "عاید و مصرف بر اساس دسته‌بندی",
+  "reportTitlePositions": "طلب‌ها و بدهی‌ها",
+  "reportTitleExecutive": "گزارش کلی شرکت",
+  "reportTitleParties": "اشخاص و شرکت‌ها",
+  "reportTitleFleet": "رانندگان و موترها",
+  "reportTitleRoutes": "تحلیل مسیرها",
+  "reportTitleExceptions": "موارد نیازمند بررسی و مغایرت‌ها",
+  "reportTitleSalaries": "گزارش معاشات",
+  "reportTitleWorkers": "گزارش کارگران",
+  "reportTitleLedger": "دفتر روزنامه، دفتر کل و تراز آزمایشی",
+  "jevPersonalTitle": "توکن شخصی Jev / TypeSafe AI",
+  "jevMode": "روش ساخت طرح",
+  "jevServerMode": "سرور شرکت",
+  "jevPersonalMode": "توکن شخصی در این دستگاه",
+  "jevToken": "توکن شخصی",
+  "jevReplacement": "توکن جایگزین",
+  "jevShow": "نمایش توکن واردشده",
+  "jevHide": "پنهان کردن توکن واردشده",
+  "jevSave": "ذخیرهٔ توکن",
+  "jevTest": "آزمایش اتصال",
+  "jevDelete": "حذف توکن",
+  "jevMissing": "برای ادامه توکن شخصی را ذخیره کنید.",
+  "jevSaved": "توکن در این دستگاه ذخیره شد",
+  "jevConnected": "اتصال به TypeSafe AI تأیید شد",
+  "jevInvalidToken": "ساختار توکن معتبر نیست.",
+  "jevAuthentication": "TypeSafe AI توکن را نپذیرفت. آن را جایگزین کنید و دوباره تلاش کنید.",
+  "jevRateLimit": "سقف درخواست TypeSafe AI پُر شده است. بعداً تلاش کنید.",
+  "jevNetwork": "اتصال به TypeSafe AI برقرار نشد. اینترنت را بررسی کنید.",
+  "jevResponse": "پاسخ TypeSafe AI قابل استفاده نیست.",
+  "jevInvalidDesign": "طرح پیشنهادی شرایط معتبر را ندارد.",
+  "jevStorage": "دسترسی به فضای امن این دستگاه ممکن نشد.",
+  "jevApply": "اعمال در این دستگاه",
+  "jevApplyMessage": "طرح فقط در همین دستگاه اعمال شود؟",
+  "jevLocalActive": "طرح محلی در این دستگاه فعال است.",
+  "jevRestore": "بازیابی طرح قبلی دستگاه",
+  "jevReset": "بازنشانی تنظیمات شخصی Jev",
+  "jevResetMessage": "توکن شخصی و طرح‌های ذخیره‌شدهٔ دستگاه پاک شوند؟",
+  "fleetLiveLocations": "موقعیت زندهٔ موترها",
+  "fleetNoActiveTrips": "هنوز موتر فعال نیست",
+  "fleetLoadFailed": "موقعیت موترها تازه نشد.",
+  "fleetLastSeen": "آخرین موقعیت",
+  "fleetStale": "موقعیت قدیمی است",
+  "fleetOpenTrip": "باز کردن سفر",
+  "portalTripDetails": "جزئیات سفر",
+  "portalStatusHistory": "پیشرفت بار",
+  "portalReceipts": "رسیدها",
+  "portalReceipt": "رسید",
+  "partyImportedHistorySeparate": "نمایش در برگه جدا",
+  "partyShowDocumentCreator": "نمایش نام ثبت‌کننده",
+  "partyImportedPreferenceSaveFailed": "این تنظیم ذخیره نشد. دوباره تلاش کنید.",
+  "partyShareBalance": "همرسانی بیلانس",
+  "partyEditShareGreeting": "ویرایش متن همرسانی",
+  "partyShareDetails": "شریک‌سازی جزئیات",
+  "partyShareGreetingTitle": "متن همرسانی",
+  "partyShareGreetingLabel": "خطاب",
+  "partyShareGreetingSaveFailed": "متن همرسانی ذخیره نشد.",
+  "partyImportedAccountHistory": "سابقه واردشده حساب",
+  "partyBalanceTheyOwe": "بیلانس (طلب ما)",
+  "partyBalanceWeOwe": "بیلانس (بدهی ما)",
+  "partyTheyOweUs": "طلب ما",
+  "partyWeOweThem": "بدهی ما",
+  "partyShareDetailsLabel": "جزئیات",
+  "partyShareBalanceLabel": "بیلانس",
+  "partyShareDear": "محترم {name}",
+  "branchLabel": "شعبه",
+  "branchMain": "شعبهٔ اصلی",
+  "branchManagement": "مدیریت شعبات",
+  "branchCreate": "ایجاد شعبه",
+  "branchRename": "تغییر نام شعبه",
+  "branchArchive": "بایگانی شعبه",
+  "branchArchiveConfirm": "این شعبه بایگانی شود؟",
+  "branchInUse": "شعبه‌ای که کاربر، دعوت‌نامهٔ در انتظار یا اسناد مالی دارد بایگانی نمی‌شود.",
+  "branchName": "نام شعبه",
+  "branchSwitch": "تغییر شعبهٔ فعال",
+  "branchTransferUser": "انتقال به شعبه دیگر",
+  "branchTransferPrompt": "کاربر برای کار در شعبهٔ جدید دوباره وارد می‌شود.",
+  "branchCommandFailed": "درخواست انجام نشد. اتصال را بررسی کنید و دوباره تلاش کنید.",
+  "branchRemittances": "حواله‌های شعبات",
+  "branchSendRemittance": "ارسال حواله",
+  "branchReceiveRemittance": "تأیید دریافت",
+  "branchReturnRemittance": "تأیید برگشت پول",
+  "branchConfirmPhysicalReceipt": "تأیید کنید که پول به صندوق یا بانک انتخاب‌شده رسیده است.",
+  "branchConfirmPhysicalReturn": "تأیید کنید که پول به این شعبه برگشته است.",
+  "branchRemittancePending": "در انتظار دریافت",
+  "branchRemittanceReceived": "دریافت‌شده",
+  "branchRemittanceReturned": "برگشت‌شده",
+  "branchRemittanceEmpty": "حواله‌ای بین شعبات وجود ندارد",
+  "branchDestination": "شعبهٔ مقصد",
+  "treasuryCurrencyConversion": "تبدیل ارز",
+  "treasurySourceAmount": "مبلغ مبدأ",
+  "treasuryReceivedAmount": "مبلغ دریافتی",
+  "treasuryTransactionRate": "نرخ تبدیل",
+  "branchCompanyReports": "گزارش‌های مجموعی شرکت",
+  "branchView": "مشاهدهٔ شعبات",
+  "branchRemittanceView": "مشاهدهٔ حواله‌های شعبات",
+  "financeEditedLabel": "اصلاح‌شده",
+  "financeEditHistoryTitle": "تاریخچهٔ اصلاح",
+  "financeOriginalVersion": "اولیه",
+  "financeUpdatedVersion": "اصلاح‌شده",
+  "toastSuccessTitle": "انجام شد",
+  "toastErrorTitle": "مشکلی پیش آمد",
+  "toastInfoTitle": "اطلاع‌رسانی",
+  "toastWarningTitle": "نیاز به توجه شما",
+  "toastLoadingTitle": "در حال انجام…",
+  "documentOpenFailedToast": "باز کردن سند ممکن نشد",
+  "documentSaveFailedToast": "ذخیرهٔ سند ممکن نشد",
+  "documentSavedToast": "سند در فایل‌های برنامه ذخیره شد.",
+  "financeFullRefund": "برگشت پول",
+  "financeVoid": "ابطال سند",
+  "financeRefundTo": "برگشت پول به {name}",
+  "financeRefundFrom": "برگشت پول از {name}",
+  "financeActionReason": "توضیح / دلیل (اجباری)",
+  "financeActionReview": "بررسی تغییر مانده‌ها",
+  "financeActionConfirmation": "برای تأیید «تایید» را بنویسید",
+  "financeRefundSaved": "برگشت پول ثبت شد",
+  "financeVoidSaved": "سند باطل شد",
+  "financeVoidStatus": "باطل‌شده",
+  "financeActionTreasuryImpact": "مانده صندوق و بانک",
+  "financeActionPartyImpact": "مانده طرف حساب",
+  "financeActionNoBalanceChange": "مانده طرف حساب و صندوق تغییری نمی‌کند",
+  "desktopTitleBarSubtitle": "سیستم مدیریت ترانزیت و حسابداری",
+  "desktopWindowMinimize": "کوچک‌کردن",
+  "desktopWindowMaximize": "بزرگ‌کردن",
+  "desktopWindowRestore": "بازگرداندن",
+  "desktopWindowClose": "بستن",
+  "desktopShortcutsTitle": "میان‌برهای صفحه‌کلید",
+  "desktopShortcutsDescription": "این کلیدها با چیدمان دری و پشتو نیز کار می‌کنند.",
+  "desktopShortcutNewParty": "افزودن طرف حساب",
+  "desktopShortcutSearchParties": "جستجوی طرف حساب‌ها",
+  "desktopShortcutLeftPanel": "نمایش یا پنهان‌کردن پنل چپ",
+  "desktopShortcutRightPanel": "نمایش یا پنهان‌کردن پنل راست",
+  "desktopShortcutBottomPanel": "نمایش یا پنهان‌کردن پنل پایین",
+  "desktopShortcutZenMode": "حالت تمرکز",
+  "desktopShortcutResetLayout": "بازنشانی چیدمان صفحه",
+  "desktopShortcutSaveFailed": "تنظیمات میان‌بر ذخیره نشد. دوباره تلاش کنید.",
+  "desktopPartyOpenFullDetails": "بازکردن جزئیات کامل",
+  "accountsTreasuryBalance": "موجودی صندوق و بانک",
+  "accountsBalanceUnavailable": "موجودی در دسترس نیست",
+  "accountsOwesUs": "طلب ما",
+  "accountsWeOwe": "بدهی ما",
+  "accountsShowAll": "نمایش همه",
+  "accountsTreasuries": "صندوق‌ها و بانک‌ها",
+  "accountsCashBox": "صندوق نقدی",
+  "accountsTreasuryTotal": "جمع موجودی",
+  "accountsCounterparties": "طرف حساب‌ها",
+  "accountsLatestOperations": "آخرین عملیات",
+  "accountsActivityDenied": "اجازهٔ دیدن آخرین عملیات را ندارید.",
+  "accountsActivityLoading": "بارگذاری عملیات…",
+  "accountsMoneyReceived": "پول گرفتم",
+  "accountsMoneyPaid": "پول دادم",
+  "accountsMoneySpent": "مصرف کردم",
+  "accountsTransferTreasuries": "انتقال بین صندوق‌ها",
+  "accountsMoreActions": "عملیات بیشتر",
+  "accountsOpenFullAccount": "باز کردن حساب کامل",
+  "accountsPartyRole": "نقش",
+  "accountsCounterpartyDetails": "خلاصهٔ حساب",
+  "accountsReset": "بازنشانی",
+  "accountsSearchCounterparties": "جستجوی طرف حساب",
+  "accountsNoOutstandingBalances": "ماندهٔ باز وجود ندارد",
+  "accountsColumns": "ستون‌ها",
+  "accountsRows": "ردیف‌ها",
+  "accountsOf": "از",
+  "accountsSelected": "انتخاب شده",
+  "accountsNothingToShow": "موردی برای نمایش نیست",
+  "accountsChangeFilters": "جستجو یا فیلترها را تغییر دهید.",
+  "accountsCouldNotLoad": "این بخش بارگذاری نشد",
+  "accountsPossiblyOutdated": "ممکن است اطلاعات محلی قدیمی باشد",
+  "accountsMetadataUnavailable": "اطلاعات در دسترس نیست",
+  "accountsRowActions": "عملیات",
+  "accountsOpenDocument": "باز کردن سند",
+  "accountsOperationType": "نوع عملیات",
+  "accountsSubject": "طرف حساب یا موضوع",
+  "accountsDocumentAmount": "مبلغ سند",
+  "accountsPosted": "ثبت‌شده",
+  "accountsSynchronization": "وضعیت همگام‌سازی",
+  "accountsRecordedBy": "ثبت‌کننده",
+  "accountsDescription": "توضیحات",
+  "accountsDocumentDetails": "خلاصهٔ سند",
+  "accountsDateRange": "بازهٔ تاریخ",
+  "accountsCashOnly": "دارای حرکت نقدی",
+  "accountsSearchOperations": "جستجو در عملیات",
+  "accountsMatchingDocuments": "اسناد مطابق فیلتر",
+  "accountsCashReceived": "دریافتی نقدی",
+  "accountsCashPaid": "پرداختی نقدی",
+  "accountsPostedExpenses": "مصارف ثبت‌شده",
+  "accountsSourceTreasury": "از صندوق",
+  "accountsDestinationTreasury": "به صندوق",
+  "accountsNoCashMovement": "بدون گردش صندوق",
+  "freightSettingsTitle": "تنظیمات ثبت بار",
+  "freightSettingsDescription": "واحدهای بار، نرخ‌ها و معلومات قلم",
+  "freightDefaultMethod": "روش پیش‌فرض کرایه",
+  "freightMethodFixed": "مبلغ توافقی",
+  "freightMethodAuto": "مطابق واحد جنس",
+  "freightMethodTon": "فی‌تن",
+  "freightMethodKg": "فی‌کیلوگرام",
+  "freightMethodItem": "فی‌قلم",
+  "freightMethodVehicle": "کل موتر",
+  "freightMethodUnit": "فی‌واحد",
+  "freightSettingsUnits": "واحدهای دلخواه",
+  "freightSettingsRules": "قواعد کرایهٔ واحدها",
+  "freightSettingsFields": "معلومات قلم بار",
+  "freightDefinitionName": "نام",
+  "freightDefinitionType": "نوع",
+  "freightUnitLabel": "واحد جنس",
+  "freightUnitAliases": "نام‌های دیگر (هر سطر یک نام)",
+  "freightUnitLimit128": "تا ۱۲۸ واحد برای شرکت می‌توانید ذخیره کنید.",
+  "freightUnitConversionLocked": "معادل واحد ثبت‌شده ثابت می‌ماند. برای وزن دیگر واحد تازه بسازید.",
+  "freightDefaultRate": "نرخ پیش‌فرض (اختیاری)",
+  "freightTypeText": "متن",
+  "freightTypeNumber": "عدد",
+  "freightTypeDate": "تاریخ",
+  "freightTypeChoice": "انتخابی",
+  "freightDimensionCount": "تعداد",
+  "freightDimensionMass": "وزن",
+  "freightDimensionVolume": "حجم",
+  "freightDimensionLength": "طول",
+  "freightDimensionPackaging": "بسته‌بندی",
+  "freightChoiceOptions": "گزینه‌ها",
+  "freightDefinitionArchived": "آرشیف‌شده",
+  "freightArchiveDefinition": "آرشیف",
+  "freightRestoreDefinition": "دوباره فعال کنید",
+  "freightConfigUnavailable": "اتصال برقرار نشد. تنظیمات ذخیره‌شده محفوظ است.",
+  "freightConfigConflict": "تنظیمات در دستگاه دیگر تغییر کرده است. برای ویرایش، نسخهٔ تازه را باز کنید.",
+  "freightConfigInvalid": "معلومات، واحدها و نرخ‌ها را بررسی کنید.",
+  "freightConfigDenied": "اجازهٔ تغییر این تنظیمات را ندارید.",
+  "freightConfigLoadLatest": "باز کردن نسخهٔ تازه",
+  "freightFieldChassis": "نمبر شاسی",
+  "freightFieldModel": "مدل",
+  "freightFieldColor": "رنگ",
+  "freightFieldContainer": "نمبر کانتینر",
+  "freightFieldMoveUp": "بالا بردن",
+  "freightFieldMoveDown": "پایین بردن",
+  "upd_windowsUnavailable": "برای مدیریت به‌روزرسانی، ترانسیتی را از میان‌بر نصب‌شده باز کنید.",
+  "upd_windowsDownloading": "به‌روزرسانی در حال دریافت است…",
+  "upd_windowsVerifying": "به‌روزرسانی در حال بررسی است…",
+  "upd_windowsReady": "به‌روزرسانی آماده است.",
+  "upd_windowsDeferred": "بازکردن دوباره به تعویق افتاد. کارتان را تکمیل کنید و دوباره تلاش کنید.",
+  "upd_windowsRestarting": "آماده‌سازی برای بازکردن دوباره…",
+  "upd_windowsAutomatic": "دریافت خودکار به‌روزرسانی",
+  "upd_windowsCheckNow": "بررسی به‌روزرسانی",
+  "upd_windowsRestart": "بازکردن دوباره برای به‌روزرسانی",
+  "upd_windowsRestartConfirm": "ترانسیتی یک نسخهٔ بازیابی محلی می‌سازد و وقتی کارتان تمام باشد، دوباره باز می‌شود.",
+  "documentLayoutCanvasMode": "حالت طراحی",
+  "documentLayoutMove": "جابه‌جایی",
+  "documentLayoutResize": "تغییر اندازه",
+  "documentLayoutPan": "حرکت صفحه / زوم",
+  "documentLayoutUndo": "برگشت تغییر",
+  "documentLayoutRedo": "تکرار تغییر",
+  "documentLayoutSnap": "چینش دقیق",
+  "documentLayoutZoom": "بزرگ‌نمایی",
+  "documentLayoutZoomIn": "بزرگ‌تر",
+  "documentLayoutZoomOut": "کوچک‌تر",
+  "documentLayoutFitPage": "نمایش تمام صفحه",
+  "documentLayoutLayers": "لایه‌ها",
+  "documentLayoutLayerActions": "عملیات لایه",
+  "documentLayoutLayerEarlier": "یک مرحله عقب",
+  "documentLayoutLayerLater": "یک مرحله جلو",
+  "documentLayoutDuplicate": "تکثیر",
+  "documentLayoutUngroup": "باز کردن گروه",
+  "documentLayoutAutoFlow": "چینش خودکار",
+  "documentLayoutMoveRegion": "انتقال به بخش",
+  "documentLayoutGroupWith": "گروه‌بندی با…",
+  "documentLayoutCopy": "کپی المنت",
+  "documentLayoutPaste": "چسپاندن المنت",
+  "documentLayoutTemplates": "قالب‌ها",
+  "documentLayoutSessionOnly": "موقت · با بستن طراح از بین می‌رود",
+  "documentLayoutTemplateLibrary": "قالب‌های من",
+  "documentLayoutImportLayout": "وارد کردن",
+  "documentLayoutExportAi": "خروجی / هوش مصنوعی",
+  "documentLayoutWorkingDraft": "طرح فعلی",
+  "documentLayoutKeepTemplate": "نگهداری به‌عنوان قالب",
+  "documentLayoutNoTemplates": "هنوز قالب موقت ندارید.",
+  "documentLayoutTemplateName": "نام قالب",
+  "documentLayoutTemplateNameError": "نامی از ۱ تا ۶۰ حرف وارد کنید.",
+  "documentLayoutTemplateDuplicateName": "قالبی با این نام وجود دارد.",
+  "documentLayoutTemplateLimit": "حداکثر ۱۲ قالب موقت.",
+  "documentLayoutTemplateAssetLimit": "تصاویر قالب‌ها از حد ۱۰ مگابایت بیشتر است.",
+  "documentLayoutTemplateMissing": "این قالب دیگر موجود نیست.",
+  "documentLayoutTemplateActions": "عملیات قالب",
+  "documentLayoutOpenTemplate": "باز کردن قالب",
+  "documentLayoutOpenDefault": "باز کردن قالب پیش‌فرض",
+  "documentLayoutSessionDefault": "پیش‌فرض موقت",
+  "documentLayoutSetDefault": "انتخاب پیش‌فرض موقت",
+  "documentLayoutClearDefault": "برداشتن پیش‌فرض",
+  "documentLayoutRenameTemplate": "تغییر نام",
+  "documentLayoutReplaceTemplate": "جایگزینی با طرح فعلی",
+  "documentLayoutReplaceTemplateNote": "نسخه موقت قالب جایگزین می‌شود؛ طرح فعلی تغییر نمی‌کند.",
+  "documentLayoutRemoveTemplate": "حذف قالب",
+  "documentLayoutRemoveTemplateNote": "فقط این قالب موقت حذف می‌شود؛ طرح فعلی باقی می‌ماند.",
+  "documentLayoutReplaceWorkingNote": "طرح فعلی جایگزین می‌شود. اگر در تاریخچه باقی مانده باشد، با برگشت تغییر آن را بازیابید.",
+  "documentLayoutCancelAction": "لغو",
+  "documentLayoutImportNote": "یک JSON نسخه ۱، ۲ یا ۳ یا یک بلوک کد JSON را بچسپانید؛ پیش از اعمال، پیش‌نمایش را بررسی کنید.",
+  "documentLayoutPortableImportNote": "یک JSON قالب نسخهٔ ۴ یا یک بلوک کد JSON را بچسپانید؛ پیش از اعمال، پیش‌نمایش را بررسی کنید.",
+  "documentLayoutImportRejected": "قالب پذیرفته نشد",
+  "documentLayoutImportElement": "المنت",
+  "documentLayoutCopyRepairReport": "کپی گزارش اصلاح برای هوش مصنوعی",
+  "documentLayoutImportTooLargeRetry": "متن را اصلاح کنید یا پاسخ کوتاه‌تری بچسپانید و دوباره بررسی کنید.",
+  "documentLayoutImportPreviousSection": "بخش قبلی",
+  "documentLayoutImportNextSection": "بخش بعدی",
+  "documentLayoutImportSampleMissing": "مقدار نمونه موجود نیست",
+  "documentLayoutImportSampleEmpty": "فهرست نمونه خالی است",
+  "documentLayoutImportSampleTruncated": "نمایش اطلاعات نمونه محدود است",
+  "documentLayoutImportRule": "قاعده مجاز",
+  "documentLayoutJsonInput": "JSON قالب",
+  "documentLayoutPasteJson": "چسپاندن",
+  "documentLayoutCheckJson": "بررسی قالب",
+  "documentLayoutJsonMalformed": "JSON نامعتبر است؛ فقط یک ساختار کامل یا یک بلوک JSON بدون متن اضافه بچسپانید.",
+  "documentLayoutJsonTooLarge": "اندازه یا تعداد المنت‌های قالب بیش از حد مجاز است.",
+  "documentLayoutJsonVersion": "فقط نسخه‌های ۱، ۲ و ۳ ساختار پشتیبانی می‌شوند.",
+  "documentLayoutPortableJsonVersion": "این محیط فقط ساختار نسخهٔ ۴ را می‌پذیرد.",
+  "documentLayoutJsonUnknownField": "قالب دارای فیلد پشتیبانی‌نشده است.",
+  "documentLayoutJsonInvalid": "یکی از مقادیر قالب نامعتبر یا خارج از محدوده است.",
+  "documentLayoutJsonStructure": "شناسه‌ها، گروه‌ها و بخش‌های مجاز المنت‌ها را بررسی کنید.",
+  "documentLayoutJsonMissingAsset": "یکی از تصاویر ارجاع‌شده در طرح فعلی موجود نیست.",
+  "documentLayoutJsonStale": "طرح یا متن تغییر کرده است؛ دوباره بررسی کنید.",
+  "documentLayoutValidPreview": "قالب بررسی شد · پیش‌نمایش",
+  "documentLayoutPreviewNote": "پیش‌نمایش نمونه است؛ اندازه و بریده‌شدن محتوا را بررسی کنید.",
+  "documentLayoutApplyLayout": "اعمال قالب",
+  "documentLayoutCopiedText": "در حافظه کپی شد",
+  "documentLayoutClipboardError": "حافظه کپی در دسترس نیست؛ دوباره تلاش کنید.",
+  "documentLayoutClipboardEmpty": "حافظه کپی خالی است.",
+  "documentLayoutExportLayout": "خروجی طرح فعلی",
+  "documentLayoutExportNote": "JSON شامل طرح و متن‌های ثابت است، نه فایل تصاویر. پیش از اشتراک‌گذاری متن‌های خصوصی را بررسی کنید. تصاویر به منابع اصلی نیاز دارند.",
+  "documentLayoutCopyJson": "کپی JSON",
+  "documentLayoutAiTemplate": "طراحی با هوش مصنوعی",
+  "documentLayoutAiNote": "پرامپت امن از قالب‌های قبلی و داده‌های نمونه پشتیبانی می‌کند؛ طرح فعلی، اطلاعات شرکت و تصاویر در آن نیست.",
+  "documentLayoutAiSteps": "پرامپت را کپی کنید ← در هوش مصنوعی بچسپانید ← JSON پاسخ را اینجا وارد و بررسی کنید. اتصال خودکار وجود ندارد.",
+  "documentLayoutCopyAiPrompt": "کپی پرامپت هوش مصنوعی",
+  "documentLayoutBlankLayout": "طرح جدید خالی",
+  "documentLayoutGallery": "قالب‌های آماده",
+  "documentLayoutClassicManifest": "بارچلانی کلاسیک",
+  "documentLayoutModernManifest": "بارچلانی مدرن",
+  "documentLayoutTableReport": "گزارش جدولی",
+  "documentLayoutFormalReport": "گزارش رسمی",
+  "documentLayoutInventoryList": "فهرست اجناس و موجودی",
+  "documentLayoutMinimalDocument": "سند ساده",
+  "documentLayoutSampleCompany": "شرکت نمونه",
+  "documentLayoutSampleDriver": "راننده نمونه",
+  "documentLayoutSampleOrigin": "مبدأ نمونه",
+  "documentLayoutSampleDestination": "مقصد نمونه",
+  "documentLayoutSampleItemOne": "کارتن",
+  "documentLayoutSampleItemTwo": "بسته",
+  "documentLayoutSampleUnitOne": "دانه",
+  "documentLayoutSampleUnitTwo": "بکس",
+  "documentLayoutSampleDescription": "نمونه",
+  "documentLayoutSampleSubject": "موضوع / مرجع",
+  "documentLayoutSampleNotes": "یادداشت و توضیحات",
+  "documentLayoutAdvanced": "تنظیمات بیشتر",
+  "documentLayoutSpecimenPreview": "پیش‌نمایش قالب",
+  "documentLayoutSpecimenNote": "طرح جدید قابل ویرایش، فقط با اطلاعات نمونه.",
+  "documentLayoutHeightMode": "نوع ارتفاع",
+  "documentLayoutFixedHeight": "ارتفاع ثابت",
+  "documentLayoutMinimumHeight": "حداقل ارتفاع (میلی‌متر)",
+  "documentLayoutAutoHeight": "به اندازه محتوا",
+  "documentLayoutGap": "فاصله بین المنت‌ها (میلی‌متر)",
+  "documentLayoutCornerRadius": "گردی گوشه‌ها (میلی‌متر)",
+  "documentLayoutCrossAlignment": "تراز عمودی",
+  "documentLayoutMoveToGroup": "انتقال به گروه",
+  "documentLayoutRootLayer": "سطح اصلی بخش",
+  "documentLayoutTypedAuthoringNote": "قالب دارای داده نمونه؛ تنظیم کامل داده و استایل در مرحله بعدی طراح.",
+  "documentLayoutRepeatedSample": "گروه تکرارشونده نمونه",
+  "documentLayoutDataWarning": "داده نمونه ناقص، ناسازگار یا محدود است",
+  "documentLayoutDataSource": "منبع اطلاعات نمونه",
+  "documentLayoutSampleCargo": "اقلام بار",
+  "documentLayoutSampleTransactions": "معاملات نمونه",
+  "documentLayoutSampleSummaries": "خلاصه‌های نمونه",
+  "documentLayoutNoData": "محتوای اصلی",
+  "documentLayoutScalarFields": "اطلاعات سند",
+  "documentLayoutRowFields": "اطلاعات هر ردیف",
+  "documentLayoutAuthoringRejected": "این تغییر برای طرح فعلی معتبر نیست؛ تنظیمات گروه یا اطلاعات را بررسی کنید.",
+  "documentLayoutAddColumn": "افزودن ستون",
+  "documentLayoutFixedWidth": "عرض ثابت (میلی‌متر)",
+  "documentLayoutColumnHeading": "عنوان ستون",
+  "documentLayoutHeaderStyle": "ظاهر سرستون",
+  "documentLayoutBodyStyle": "ظاهر خانه‌های جدول",
+  "documentLayoutLineHeight": "فاصله سطرها",
+  "documentLayoutWrapText": "متن چندسطری",
+  "documentLayoutMaxLines": "حداکثر سطرها (۰ = خودکار)",
+  "documentLayoutOverflowClip": "قطع متن اضافی",
+  "documentLayoutOverflowEllipsis": "نمایش سه نقطه",
+  "documentLayoutInheritStyle": "بازگشت به ظاهر اصلی",
+  "documentLayoutPageFlow": "چینش صفحه‌ها",
+  "documentLayoutKeepTogether": "با هم نگه‌دار",
+  "documentLayoutBreakBefore": "صفحه جدید قبل از این",
+  "documentLayoutBreakAfter": "صفحه جدید بعد از این",
+  "documentLayoutChangeSource": "تغییر منبع نمونه",
+  "documentLayoutReplaceSourceNote": "تغییر منبع، ستون‌ها یا شرط‌ها را جایگزین می‌کند. با برگشت، تنظیمات قبلی برمی‌گردد.",
+  "documentLayoutRepeatColumnNote": "برای تکرار گروه، نخست چینش عمودی را انتخاب کنید.",
+  "documentLayoutApplyChange": "اعمال",
+  "documentLayoutInvalidValue": "مقدار معتبر وارد کنید",
+  "documentLayoutValueFormat": "نمایش مقدار",
+  "documentLayoutStandardFormat": "عادی",
+  "documentLayoutSignedFormat": "با علامت مثبت/منفی",
+  "documentLayoutCodeFormat": "کد وضعیت",
+  "documentLayoutFontFamily": "فونت: وزیر",
+  "documentLayoutStyleRules": "ظاهر شرطی",
+  "documentLayoutAddRule": "افزودن شرط",
+  "documentLayoutEditRule": "ویرایش شرط",
+  "documentLayoutEqualTo": "برابر با",
+  "documentLayoutLessThan": "کمتر از",
+  "documentLayoutGreaterThan": "بیشتر از",
+  "documentLayoutCompareValue": "مقایسه با",
+  "documentLayoutSampleMoneyValue": "مبلغ نمونه (مثلاً 125.50)",
+  "documentLayoutCurrencyCode": "کد ارز (مثلاً AFN)",
+  "documentLayoutSampleDateValue": "تاریخ نمونه (YYYY-MM-DD)",
+  "documentLayoutRulePriority": "اولین شرط مطابق اعمال می‌شود.",
+  "documentLayoutLayoutWarnings": "هشدارهای پیش‌نمایش",
+  "documentLayoutIncompatibleSample": "مقدار نمونه ناسازگار است",
+  "documentLayoutTableTooWide": "ستون‌ها در عرض جدول جا نمی‌شوند",
+  "documentLayoutUnmeasuredContent": "اندازه محتوا مشخص نشد",
+  "documentLayoutRebindFields": "انتخاب دوباره اطلاعات",
+  "documentLayoutRebindNote": "برای هر المنت، اطلاعات جایگزین را انتخاب کنید یا محتوای اصلی را برگردانید. اطلاعات و شرط‌های سازگار حفظ می‌شوند. همه تغییرات با هم اعمال می‌شوند.",
+  "documentLayoutRebindClear": "بازگشت به محتوای اصلی",
+  "documentLayoutRowRebind": "اطلاعات ردیف",
+  "documentLayoutCurrentField": "اطلاعات فعلی",
+  "documentLayoutTableHeightNote": "برای شرح‌های طولانی، ارتفاع به اندازه محتوا را انتخاب کنید.",
+  "documentLayoutGroupDrop": "انتقال به داخل این گروه",
+  "documentLayoutComplexStatement": "صورت‌حساب پیچیده نمونه",
+  "documentLayoutFlowPreviewNote": "نمایش شکست‌های صریح صفحه؛ محتوای طولانی خودکار تقسیم نمی‌شود. این خروجی چاپ نیست.",
+  "documentLayoutFlowSection": "بخش",
+  "documentLayoutAiOrientation": "جهت کاغذ",
+  "documentLayoutAiLanguage": "زبان قالب",
+  "documentLayoutAiBrief": "توضیح طرح (اختیاری)",
+  "documentLayoutAiBriefHint": "مثلاً سربرگ، جدول پنج‌ستونه و دو کارت خلاصه",
+  "documentLayoutAiBriefInvalid": "حداکثر ۱۲۰۰ کاراکتر توضیح ساده طرح وارد کنید.",
+  "documentLayoutAiPrivacy": "توضیح شما عیناً کپی می‌شود. نام، معلومات حساب یا سند واقعی وارد نکنید. در صورت نیاز تصویر مرجع بدون اطلاعات شخصی را جداگانه به هوش مصنوعی بدهید.",
+  "documentLayoutAiTenantUnavailable": "شرکت فعال نیست؛ طراح سند را دوباره باز کنید.",
+  "documentLayoutAiUnderstanding": "در حال بررسی خواسته شما…",
+  "documentLayoutAiBuilding": "در حال ساخت طرح…",
+  "documentLayoutAiChecking": "در حال بررسی طرح…",
+  "documentLayoutAiReviewTitle": "طرح پیشنهادی را بررسی کنید",
+  "documentLayoutAiLimited": "طرح بررسی شد؛ فرصت بهبود بیشتر به پایان رسید.",
+  "documentLayoutAiQualityNote": "پیش از اعمال، اندازه متن، خوانایی و فاصله‌ها را بررسی کنید.",
+  "documentLayoutAiUnableTitle": "طرح اعمال نشد",
+  "documentLayoutAiStale": "سند یا شرکت تغییر کرده است. با سند فعلی دوباره شروع کنید.",
+  "documentLayoutAiNoBudget": "در فرصت موجود طرح معتبری آماده نشد؛ خواسته ساده‌تری بنویسید.",
+  "documentLayoutAiNeedsReview": "این خواسته به توضیح بیشتر یا اتصال هوش مصنوعی نیاز دارد؛ واضح‌تر بنویسید یا طرح پیش‌فرض بسازید.",
+  "documentLayoutAiFailed": "طرح معتبری آماده نشد؛ سند شما بدون تغییر مانده است.",
+  "documentLayoutAiNewDesign": "طرح جدید",
+  "documentLayoutAiImproveDesign": "بهبود طرح فعلی",
+  "documentLayoutAiLocalNote": "برای طرح ساده، توضیح را خالی بگذارید. طراحی اولیه بدون انترنت کار می‌کند؛ خواسته‌های پیشرفته ممکن است به اتصال نیاز داشته باشند.",
+  "documentLayoutAiEditNote": "تغییر مشخصی را بنویسید. طرح فعلی تا تأیید شما دست‌نخورده می‌ماند.",
+  "documentLayoutAiEditHint": "مثلاً کاغذ A5 افقی شود، لوگو حذف شود",
+  "documentLayoutAiLocalHint": "مثلاً A5 افقی، طرح ساده، بدون لوگو و جدول",
+  "documentLayoutAiSettings": "تنظیمات طرح",
+  "documentLayoutAiDocumentType": "نوع سند",
+  "documentLayoutAiGeneric": "سند عمومی",
+  "documentLayoutAiInvoice": "فاکتور کرایه",
+  "documentLayoutAiReport": "گزارش",
+  "documentLayoutAiAuto": "خودکار",
+  "documentLayoutAiGenerate": "ساخت طرح",
+  "documentLayoutAiRetry": "تلاش مجدد",
+  "documentLayoutAiDefaultDesign": "ساخت طرح ساده پیش‌فرض",
+  "documentLayoutUnifiedTitle": "پیش‌نمایش سند",
+  "documentLayoutUnifiedSampleNote": "فقط نمونه؛ اطلاعات واقعی شرکت نیست. پیش‌نمایش ۹۶ و PDF آزمایشی ۳۰۰ DPI.",
+  "documentLayoutUnifiedClose": "بستن",
+  "documentLayoutUnifiedError": "پیش‌نمایش باز نشد",
+  "documentLayoutUnifiedThumbnails": "صفحات",
+  "documentLayoutUnifiedJump": "رفتن به صفحه",
+  "documentLayoutUnifiedFitWidth": "نمایش به عرض کاغذ",
+  "documentLayoutUnifiedInvalidPage": "شماره صفحه معتبر وارد کنید",
+  "documentLayoutUnifiedPdfWorking": "ساخت PDF آزمایشی",
+  "documentLayoutUnifiedPdfDone": "PDF آزمایشی بررسی و فایل موقت پاک شد. چیزی ذخیره یا شریک نشد.",
+  "documentLayoutUnifiedPdf": "PDF آزمایشی",
+  "documentLayoutUnifiedActions": "کارهای خروجی",
+  "documentLayoutUnifiedSave": "ذخیره",
+  "documentLayoutUnifiedShare": "شریک‌سازی",
+  "documentLayoutUnifiedPrint": "چاپ",
+  "documentLayoutUnifiedUnavailable": "هنوز آماده نیست",
+  "documentLayoutUnifiedOpen": "مشاهده سند",
+  "documentLayoutOutputCenter": "چاپ و اسناد",
+  "documentLayoutOutputTemplates": "قالب‌های سند",
+  "documentLayoutOutputTemplateNote": "کتابخانه فعلی قالب‌های شرکت را باز کنید. ذخیره قالب‌ها تغییر نمی‌کند.",
+  "documentLayoutOutputPdfSettings": "تنظیمات PDF",
+  "documentLayoutOutputPrinterSettings": "تنظیمات چاپگر",
+  "documentLayoutOutputQualityNote": "DPI بیشتر جزئیات تصویر را بهتر می‌کند و ممکن است حجم فایل و مصرف حافظه را افزایش دهد. اندازه کاغذ ثابت می‌ماند.",
+  "documentLayoutOutputGeneral": "پیش‌فرض عمومی",
+  "documentLayoutOutputPdfQuality": "کیفیت PDF",
+  "documentLayoutOutputPreviewQuality": "کیفیت پیش‌نمایش",
+  "documentLayoutOutputInherit": "استفاده از پیش‌فرض",
+  "documentLayoutOutputEffective": "کیفیت فعلی",
+  "documentLayoutOutputReset": "بازگشت این بخش به پیش‌فرض",
+  "documentLayoutOutputLoadFailed": "تنظیمات خوانده یا ذخیره نشد. دوباره تلاش کنید.",
+  "documentLayoutOutputPrinterNote": "انتخاب چاپگر مخصوص همین دستگاه و حساب است. چاپ از اینجا فعال نیست.",
+  "documentLayoutOutputPrinterFailed": "جستجوی چاپگر ناموفق بود.",
+  "documentLayoutOutputSystemPrinter": "این دستگاه از پنجره چاپ سیستم استفاده می‌کند؛ انتخاب مستقیم در دسترس نیست.",
+  "documentLayoutOutputNoPrinters": "سیستم هیچ چاپگری گزارش نکرد.",
+  "documentLayoutOutputSavedUnavailable": "چاپگر ذخیره‌شده در دسترس نیست. چاپگر دیگر انتخاب کنید یا آن را پاک کنید.",
+  "documentLayoutOutputSystemDefault": "پیش‌فرض سیستم",
+  "documentLayoutOutputClearPrinter": "پاک‌کردن چاپگر ذخیره‌شده",
+  "documentLayoutOutputRefreshPrinters": "تازه‌کردن چاپگرها",
+  "documentLayoutOutputDriverNote": "API فعلی تعداد نسخه، تنظیمات درایور حرارتی و DPI سخت‌افزاری را ارائه نمی‌کند. DPI فایل PDF با DPI چاپگر فرق دارد.",
+  "documentLayoutOutputBusinessPrinting": "تنظیمات فعلی لوگو و بارنامه",
+  "documentLayoutOutputReceipt": "دریافت",
+  "documentLayoutOutputPayment": "پرداخت",
+  "documentLayoutOutputExpense": "مصرف",
+  "documentLayoutOutputWaybill": "بارنامه",
+  "documentLayoutOutputInvoice": "فاکتور کرایه",
+  "documentLayoutOutputStatement": "صورت حساب شخص",
+  "documentLayoutOutputReport": "گزارش",
+  "documentLayoutOutputTrip": "سفر",
+  "documentLayoutOutputOther": "سند عمومی",
+  "documentLayoutOutputSampleOnly": "فقط نمونه؛ اطلاعات واقعی شرکت نیست.",
+  "wnHealthTitle": "وضعیت اعلانات ویندوز",
+  "wnHealthIntro": "بررسی تنظیمات ویندوز؛ هیچ تنظیمی خودکار تغییر نمی‌کند.",
+  "wnHealthApp": "اعلانات ترانزیتی",
+  "wnHealthAudio": "صدا و بلندی صدا",
+  "wnHealthFocus": "تمرکز و مزاحمت",
+  "wnHealthNotifications": "اجازه نمایش اعلان",
+  "wnHealthBanners": "نمایش اعلان روی صفحه",
+  "wnHealthCenter": "مرکز اعلانات",
+  "wnHealthSound": "صدای اعلان",
+  "wnHealthPriority": "اولویت",
+  "wnHealthCount": "تعداد اعلانات قابل نمایش",
+  "wnHealthFocusAssist": "حالت تمرکز (Focus Assist)",
+  "wnHealthDnd": "مزاحم نشوید",
+  "wnHealthPriorityList": "برنامه‌های مجاز در حالت تمرکز",
+  "wnHealthMute": "قطع صدای عمومی",
+  "wnHealthVolume": "بلندی صدای عمومی",
+  "wnHealthSystemSoundsMute": "قطع صدای اعلان‌های سیستم",
+  "wnHealthSystemSoundsVolume": "بلندی صدای سیستم",
+  "wnHealthAppMute": "قطع صدای برنامه در میکسر",
+  "wnHealthAppVolume": "بلندی صدای برنامه در میکسر",
+  "wnHealthUnknown": "نامشخص",
+  "wnHealthManual": "بررسی در ویندوز",
+  "wnHealthUnsupported": "پشتیبانی نمی‌شود",
+  "wnHealthBlocked": "محدود به پالیسی ویندوز",
+  "wnHealthDenied": "دسترسی رد شد",
+  "wnHealthError": "بررسی ناموفق",
+  "wnHealthEnabled": "فعال",
+  "wnHealthDisabled": "غیرفعال",
+  "wnHealthMuted": "قطع است",
+  "wnHealthUnmuted": "قطع نیست",
+  "wnHealthRefresh": "بررسی دوباره",
+  "wnHealthGuide": "راهنمای تنظیمات",
+  "wnHealthOpenNotifications": "تنظیمات اعلانات ویندوز",
+  "wnHealthOpenMixer": "میکسر صدا",
+  "wnHealthOpenFocus": "تنظیمات تمرکز",
+  "wnHealthTest": "اعلان آزمایشی",
+  "wnHealthCopy": "کپی معلومات تشخیصی",
+  "wnHealthCopied": "معلومات کپی شد",
+  "wnHealthOpenQuestion": "تنظیمات ویندوز باز شود؟",
+  "wnHealthOpenMessage": "فقط تنظیمات باز می‌شود. اگر خواستید خودتان گزینه‌ها را تغییر دهید؛ ترانزیتی هیچ تنظیمی را تغییر نمی‌دهد.",
+  "wnHealthOpen": "باز کردن تنظیمات",
+  "wnHealthCancel": "لغو",
+  "wnHealthClose": "بستن",
+  "wnHealthTestSent": "به ویندوز فرستاده شد؛ نمایش، صدا و مرکز اعلانات را خودتان بررسی کنید.",
+  "wnHealthTestFailed": "اعلان آزمایشی فرستاده نشد.",
+  "wnHealthLaunchFailed": "تنظیمات باز نشد؛ آن را از خود ویندوز باز کنید.",
+  "wnHealthAudioNote": "فقط دستگاه صدای پیش‌فرض بررسی می‌شود. صدای میکسر برنامه با صدای اعلان یکسان نیست.",
+  "wnHealthGuideApp": "در تنظیمات ویندوز، System سپس Notifications را باز کنید و Transity را انتخاب کنید. نمایش روی صفحه، مرکز اعلانات و صدا را در صورت موجود بودن فعال کنید. High و ۲۰ را فقط اگر در فهرست ویندوز موجود باشند انتخاب کنید.",
+  "wnHealthGuide10": "ویندوز ۱۰: در Focus Assist حالت Priority only و فهرست برنامه‌های مجاز را بررسی کنید. اگر امکان داشت و خواستید، ترانزیتی را اضافه کنید. حالت Alarms only ممکن است اعلان را خاموش کند.",
+  "wnHealthGuide11": "ویندوز ۱۱: در Notifications گزینه Do Not Disturb و Set priority notifications را بررسی کنید. اگر امکان داشت و خواستید، ترانزیتی را اضافه کنید. اولویت High به تنهایی حالت مزاحم نشوید را دور نمی‌زند.",
+  "wnHealthNoUndo": "تغییر خودکار یا بازگردانی وجود ندارد؛ تغییراتی که در ویندوز انجام می‌دهید همان‌جا برگردانید.",
+  "wnHealthChecking": "در حال بررسی ویندوز…",
+  "wnHealthHigh": "High، اگر موجود باشد",
+  "wnHealthCount20": "۲۰، اگر موجود باشد",
+  "wnHealthNoSession": "جلسه صوتی مربوط پیدا نشد",
+  "wnHealthNoDevice": "دستگاه صدای پیش‌فرض موجود نیست",
+  "wnHealthUserDisabled": "برای کاربر ویندوز غیرفعال است",
+  "wnHealthAppDisabled": "برای ترانزیتی غیرفعال است",
+  "wnHealthSenderNotReady": "ارسال‌کننده اعلان آماده نیست",
+  "officialTemplateLibrarySyntheticPreview": "پیش‌نمایش آزمایشی",
+  "officialTemplateLibraryClose": "بستن",
+  "officialTemplateLibraryPartyStatement": "صورت حساب مشتری",
+  "officialTemplateLibraryWaybill": "بارنامه",
+  "officialTemplateLibraryFreightInvoice": "فاکتور کرایه حمل",
+  "officialTemplateLibraryReceipt": "دریافت",
+  "officialTemplateLibraryPayment": "پرداخت",
+  "officialTemplateLibraryExpense": "مصرف",
+  "officialTemplateLibraryCompanyReport": "گزارش شرکت",
+  "officialTemplateLibraryLedgerReport": "گزارش حساب‌ها",
+  "officialTemplateLibraryOperationalReport": "گزارش عملیاتی",
+  "officialTemplateLibraryAnalysisReport": "گزارش تحلیلی",
+  "officialTemplateLibraryOverviewReport": "گزارش عمومی",
+  "officialTemplateLibraryUnavailable": "در دسترس نیست",
+  "officialTemplateLibraryTemplate": "قالب",
+  "officialTemplateLibraryPublished": "منتشر شده",
+  "officialTemplateLibraryRetired": "بازنشسته",
+  "officialTemplateLibrarySafetyWithdrawn": "لغو امنیتی",
+  "officialTemplateLibraryBeta": "آزمایشی",
+  "officialTemplateLibraryStable": "پایدار",
+  "officialTemplateLibraryNotAvailableForUse": "قابل استفاده نیست",
+  "officialTemplateLibraryPreview": "پیش‌نمایش",
+  "officialTemplateLibraryInstalled": "نصب شده",
+  "officialTemplateLibraryUpdate": "بروزرسانی",
+  "officialTemplateLibraryDownload": "دانلود",
+  "officialTemplateLibraryTemplates": "قالب‌ها",
+  "officialTemplateLibraryRefresh": "تازه‌سازی",
+  "officialTemplateLibraryOfficial": "قالب‌های رسمی",
+  "officialTemplateLibraryInstalled2": "نصب‌شده",
+  "officialTemplateLibrarySearchTemplates": "جستجوی قالب",
+  "officialTemplateLibraryAllCategories": "همه دسته‌ها",
+  "officialTemplateLibraryAllChannels": "همه کانال‌ها",
+  "officialTemplateLibraryOfflineLastObservedCatalog": "آفلاین: فهرست آخرین اتصال",
+  "officialTemplateLibraryCouldNotCompleteTheRequest": "درخواست تکمیل نشد.",
+  "officialTemplateLibraryRetry": "تلاش دوباره",
+  "officialTemplateLibraryDownloadingTemplate": "در حال دانلود قالب",
+  "officialTemplateLibraryCancel": "لغو",
+  "officialTemplateLibraryNoTemplates": "قالب موجود نیست",
+  "officialTemplateLibraryTryAnotherDocumentTypeOrRefresh": "نوع سند دیگری انتخاب کنید یا تازه‌سازی کنید.",
+  "officialTemplateLibraryMoreTemplates": "قالب‌های بیشتر",
+  "officialTemplateLibraryInstallTheNewVersion": "نسخه جدید نصب شود؟",
+  "officialTemplateLibraryConfirm": "تأیید",
+  "officialTemplateLibraryLocalName": "نام محلی",
+  "officialTemplateLibraryName": "نام",
+  "officialTemplateLibrarySave": "ذخیره",
+  "officialTemplateLibraryRestoreThePreviousVersion": "نسخه قبلی برگردانده شود؟",
+  "officialTemplateLibraryRemoveThisTemplateFromThisDevice": "قالب از این دستگاه حذف شود؟",
+  "officialTemplateLibraryIncompatible": "ناسازگار",
+  "officialTemplateLibraryDefault": "پیش‌فرض",
+  "officialTemplateLibraryUpdateAvailable": "بروزرسانی موجود است",
+  "officialTemplateLibraryCurrentSelection": "قالب انتخاب‌شده",
+  "officialTemplateLibraryUseTemplate": "استفاده از قالب",
+  "officialTemplateLibraryActions": "عملیات",
+  "officialTemplateLibraryTemplateDetails": "مشخصات قالب",
+  "officialTemplateLibraryUseAsDefault": "انتخاب به‌عنوان پیش‌فرض",
+  "officialTemplateLibraryRenameLocally": "تغییر نام محلی",
+  "officialTemplateLibraryRestoreOriginalName": "بازگرداندن نام اصلی",
+  "officialTemplateLibraryClearDefault": "پاک‌کردن پیش‌فرض",
+  "officialTemplateLibraryRestorePreviousVersion": "بازگشت به نسخه قبلی",
+  "officialTemplateLibraryRemoveFromDevice": "حذف از دستگاه",
+  "officialTemplateLibraryDownloadSize": "حجم دانلود",
+  "officialTemplateLibraryPreviousVersion": "نسخه قبلی",
+  "officialTemplateLibraryLatestAvailableVersion": "آخرین نسخه موجود",
+  "officialTemplateLibraryLatestVersionNotChecked": "آخرین نسخه بررسی نشده",
+  "officialTemplateLibraryNoNewerCompatibleVersionObserved": "نسخه جدید سازگار دیده نشد",
+  "officialTemplateLibraryThisTemplateIsNotAvailable": "این قالب در دسترس نیست.",
+  "officialTemplateLibraryBrowseTemplates": "دیدن قالب‌ها",
+  "officialTemplateLibraryDownloadCancelled": "دانلود لغو شد",
+  "officialTemplateLibraryBrowseOfficialTemplates": "دیدن قالب‌های رسمی",
+  "eduTitle": "مرکز آموزش ترانزیتی",
+  "eduComingSoon": "در حال ایجاد آموزش‌ها هستیم؛ به‌زودی آماده می‌شوند.",
+  "eduSearch": "جست‌وجوی آموزش",
+  "eduAll": "همه",
+  "eduNoResults": "آموزشی یافت نشد.",
+  "eduUnavailable": "برای مشاهده آموزش‌ها به اینترنت وصل شوید یا دوباره تلاش کنید.",
+  "eduRetry": "تلاش دوباره",
+  "eduRefresh": "تازه‌سازی",
+  "eduMenu": "بازکردن منو",
+  "eduPlaybackError": "ویدیو پخش نشد. اینترنت یا پخش‌کننده را بررسی کنید و دوباره تلاش کنید."
+}

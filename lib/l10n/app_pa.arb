@@ -1,0 +1,4731 @@
+{
+  "documentLayoutRelativeWidth": "نسبي پلنوالی",
+  "documentLayoutGroup": "ډله",
+  "documentLayoutInspectorLayout": "ترتیب",
+  "documentLayoutWidthMode": "د پلنوالي ډول",
+  "documentLayoutColorCurrent": "اوسنی رنګ",
+  "documentLayoutColorNew": "نوی رنګ",
+  "documentLayoutColorSpectrum": "د رنګ طیف",
+  "documentLayoutColorHue": "د رنګ ډول",
+  "documentLayoutColorSaturation": "د رنګ شدت",
+  "documentLayoutColorBrightness": "د رنګ روښانتیا",
+  "documentLayoutAppearance": "بڼه",
+  "documentLayoutContent": "منځپانګه",
+  "documentLayoutRegionSettings": "د برخې امستنې",
+  "documentLayoutExtent": "د برخې اندازه (ملي متر)",
+  "documentLayoutFont": "د لیک اندازه",
+  "documentLayoutBold": "پنډ",
+  "documentLayoutItalic": "کوږ",
+  "documentLayoutInk": "د متن رنګ",
+  "documentLayoutFill": "شالید",
+  "documentLayoutBorderColor": "د چوکاټ رنګ",
+  "documentLayoutBorder": "څنډې (ملي متر)",
+  "documentLayoutPadding": "دنننی واټن (ملي متر)",
+  "documentLayoutMargin": "بهرنی واټن (ملي متر)",
+  "documentLayoutHeight": "لوړوالی (ملي متر)",
+  "documentLayoutWidth": "پلنوالی (سلنه)",
+  "documentLayoutOpacity": "روڼتیا (سلنه)",
+  "documentLayoutAlign": "برابرول",
+  "documentLayoutStart": "پیل",
+  "documentLayoutCenter": "منځ",
+  "documentLayoutEnd": "پای",
+  "documentLayoutLiteral": "ثابت متن",
+  "documentLayoutBinding": "د معلوماتو ډګر",
+  "documentLayoutPageNumber": "د مخ شمېره",
+  "documentLayoutTextValue": "متن",
+  "documentLayoutManifestNumber": "د بار پاڼې شمېره",
+  "documentLayoutDriverName": "د چلوونکي نوم",
+  "documentLayoutVehicleNumber": "د موټر شمېره",
+  "documentLayoutCargoOrigin": "د پیل ځای",
+  "documentLayoutCargoDestination": "منزل",
+  "documentLayoutCompanyLogo": "د شرکت نښان (نمونه)",
+  "documentLayoutLocalImage": "خپل انځور",
+  "documentLayoutImageFit": "د انځور برابرول",
+  "documentLayoutContain": "تناسب ساتل",
+  "documentLayoutCover": "ډکول او پرې کول",
+  "documentLayoutStretch": "غځول",
+  "documentLayoutPickImage": "انځور ټاکل",
+  "documentLayoutImageError": "انځور د کار وړ نه دی یا له حد څخه زیات دی (۲ مېګابایټه هر انځور؛ ۱۰ ټول).",
+  "documentLayoutImageMissing": "انځور نه دی ټاکل شوی",
+  "documentLayoutClearImage": "انځور لرې کول",
+  "documentLayoutHorizontal": "افقي",
+  "documentLayoutVertical": "عمودي",
+  "documentLayoutAddChild": "ډلې ته زیاتول",
+  "documentLayoutColumns": "ستنې",
+  "documentLayoutUnit": "واحد",
+  "documentLayoutDescription": "تشریح",
+  "documentLayoutHeaderColor": "د ستنو سرلیک رنګ",
+  "documentLayoutStriped": "یو په بل پسې کتارونه",
+  "documentLayoutGridLines": "د جدول کرښې",
+  "documentLayoutRepeatTableHeader": "د جدول سرلیک تکرار",
+  "documentLayoutTop": "پورته",
+  "documentLayoutRight": "ښي",
+  "documentLayoutBottom": "لاندې",
+  "documentLayoutLeft": "کیڼ",
+  "documentLayoutTransparent": "بې رنګه",
+  "documentLayoutCustomColor": "خپل رنګ (RRGGBB)",
+  "documentLayoutInvalidColor": "شپږ هګزاډېسېمل عددونه ولیکئ",
+  "documentLayoutApply": "پلي کول",
+  "documentLayoutClipped": "منځپانګه له ځای څخه زیاته ده",
+  "documentLayoutNone": "هیڅ",
+  "documentLayoutBlack": "تور",
+  "documentLayoutWhite": "سپین",
+  "documentLayoutEmerald": "زمردي",
+  "documentLayoutNavy": "تیاره آبي",
+  "documentLayoutGray": "خړ",
+  "documentLayoutRed": "سور",
+  "documentLayoutRepeatNote": "تکرار د مخونو له وېش سره پلي کېږي.",
+  "documentLayoutTitle": "د سندونو بڼې",
+  "documentLayoutDraft": "ازمایښتي طرحه · نه ده خوندي",
+  "documentLayoutElements": "توکي",
+  "documentLayoutProperties": "امستنې",
+  "documentLayoutPaper": "کاغذ",
+  "documentLayoutPortrait": "عمودي",
+  "documentLayoutLandscape": "افقي",
+  "documentLayoutRegions": "د سند برخې",
+  "documentLayoutAdd": "توکی زیاتول",
+  "documentLayoutSelectedRegion": "ټاکل شوې برخه",
+  "documentLayoutEmpty": "دا برخه تشه ده",
+  "documentLayoutRepeat": "په مخونو کې تکرار",
+  "documentLayoutRemove": "توکی لرې کول",
+  "documentLayoutSample": "نمونوي معلومات",
+  "documentLayoutMenu": "غورنۍ پرانیستل",
+  "documentLayoutLimit": "د طرحې د توکو حد پوره شو",
+  "documentLayoutCompany": "د شرکت نوم",
+  "documentLayoutManifest": "د بار لېږد پاڼه",
+  "documentLayoutFieldSample": "شمېره · نمونه",
+  "documentLayoutItem": "د بار توکی",
+  "documentLayoutQty": "مقدار",
+  "documentLayoutSignature": "لاسلیک / مهر",
+  "documentLayoutRegionHeader": "سرلیک",
+  "documentLayoutRegionBody": "منځپانګه",
+  "documentLayoutRegionFooter": "پایلیک",
+  "documentLayoutRegionTopEdge": "پورتنۍ څنډه",
+  "documentLayoutRegionBottomEdge": "لاندنۍ څنډه",
+  "documentLayoutRegionLeftEdge": "کیڼه څنډه",
+  "documentLayoutRegionRightEdge": "ښۍ څنډه",
+  "documentLayoutElementKindText": "متن",
+  "documentLayoutElementKindField": "د معلوماتو ډګر",
+  "documentLayoutElementKindImage": "انځور / نښان",
+  "documentLayoutElementKindTable": "جدول",
+  "documentLayoutElementKindLine": "کرښه",
+  "documentLayoutElementKindBox": "چوکاټ",
+  "documentLayoutElementKindSpacer": "واټن",
+  "documentLayoutRepeatFirstPage": "لومړی مخ",
+  "documentLayoutRepeatEveryPage": "ټول مخونه",
+  "documentLayoutRepeatLastPage": "وروستی مخ",
+  "@@locale": "pa",
+  "portalTrackingTitle": "د ترانزیتي سفر څارنه",
+  "portalTrackingText": "ستاسې د روان سفر موقعیت له شرکت سره شریکېږي.",
+  "portalFollowVehicle": "موټر تعقیبول",
+  "portalStopFollowing": "تعقیب بندول",
+  "portalStaleLocation": "موقعیت زوړ دی",
+  "portalLiveLocation": "موقعیت تازه دی",
+  "portalCurrentSpeed": "اوسنی سرعت",
+  "portalLastLocationTime": "وروستی موقعیت",
+  "portalMapUnavailable": "نقشه په اندروید او آی‌او‌اېس کې شته.",
+  "portalSpeedUnit": "کیلومتر/ساعت",
+  "portalReceivable": "پر شرکت ستاسې طلب",
+  "portalPayable": "شرکت ته ستاسې پور",
+  "portalNoBalance": "پاتې حساب نشته",
+  "portalHome": "کور",
+  "portalProfile": "پروفایل",
+  "portalDriver": "چلوونکی",
+  "portalMerchant": "سوداګر",
+  "portalUsername": "کارن نوم",
+  "portalUsernameAvailable": "دا کارن نوم شته او کارېدلی شي.",
+  "portalUsernameTaken": "دا کارن نوم مخکې کارول شوی. بل نوم وټاکئ.",
+  "portalUsernameInvalid": "له ۳ تر ۵۰ انګلیسي تورو، شمېرو، ټکو، کرښو یا لاندې کرښو څخه کار واخلئ.",
+  "portalUsernameCheckFailed": "کارن نوم ونه کتل شو. اړیکه وګورئ او بیا هڅه وکړئ.",
+  "portalUsernameRetry": "بیا کتل",
+  "portalAccountEmailTaken": "دا برېښنالیک مخکې کارول شوی. بل برېښنالیک وټاکئ.",
+  "portalTrackingActive": "د GPS څارنه فعاله ده",
+  "portalTrackingStopped": "د GPS څارنه بنده ده",
+  "portalActiveTrip": "روان سفر",
+  "portalActiveShipments": "روان بارونه",
+  "portalNoActiveTrip": "تاسې ته روان سفر نه دی ټاکل شوی.",
+  "portalNoActiveShipments": "روان بارونه نشته.",
+  "portalVehicle": "موټر",
+  "portalExpectedArrival": "د رسېدو وخت",
+  "portalAverageSpeed": "اټکلی منځنی سرعت",
+  "portalCargo": "بار",
+  "portalTripLegs": "د سفر برخې",
+  "portalVehicleLocation": "د موټر موقعیت",
+  "adminResetSend": "د پټنوم بیا ټاکلو لینک ولېږئ",
+  "adminResetSent": "د بیا ټاکلو لینک د دې کارن برېښنالیک ته ولېږل شو.",
+  "adminResetFailed": "د بیا ټاکلو لینک ونه لېږل شو. بیا هڅه وکړئ.",
+  "abt_appName": "کارساز",
+  "@abt_appName": {
+    "description": "The name of the application"
+  },
+  "abt_version": "نسخه",
+  "@abt_version": {
+    "description": "Version label"
+  },
+  "abt_aboutTitle": "د کارساز په اړه",
+  "@abt_aboutTitle": {
+    "description": "Title for the About page"
+  },
+  
+  "preparingWorkspaceProgress": "ستاسو چاپېریال چمتو کېږي… {percent}٪",
+  "@preparingWorkspaceProgress": {
+    "description": "د کاروونکي د چاپېریال د چمتو کېدو پر مهال د پرمختګ پیغام.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "customization": "شخصی سازی",
+  "tutorialNext": "بل",
+"tutorialPrevious": "مخکینی",
+"tutorialFinish": "پای",
+"tutorialReplay": "بیا غږول",
+"tutorialWaitForAction": "ستاسې د عمل په تمه...",
+"tutorialOfflineAudio": "آفلاین غږ",
+"tutorialExit": "وتل",
+"tutorialConfirm": "تایید",
+
+  "smartAssistantTitle": "هوښیار مرستیال",
+
+  "smartAssistantHeroTitle": "د کارساز هوښیار مرستیال",
+  "smartAssistantHeroSubtitle": "ستاسو لارښود په هره پړاو کې",
+
+  "smartAssistantPreparingAudio": "د غږیزو فایلونو چمتووالی روان دی...",
+  "smartAssistantAudioReady": "غږیز فایلونه چمتو دي",
+  "smartAssistantDownloadingAudio": "د غږیزو فایلونو ډاونلوډ روان دی...",
+  "smartAssistantPreparingGuide": "د لارښود چمتووالی روان دی...",
+  "smartAssistantAudioMaybeCached": "کیدای شي غږ مخکې ډاونلوډ شوی وي",
+
+  "smartAssistantIntroTitle": "د مرستیال لارښود",
+  "smartAssistantReadyTitle": "تاسو چمتو یاست!",
+  "smartAssistantStepCounter": "{current}/{total}",
+  "@smartAssistantStepCounter": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "smartAssistantCancel": "لغوه کول",
+  "smartAssistantContinue": "دوام",
+  "smartAssistantStart": "پیل!",
+
+  "smartAssistantEnableCardTitle": "د مرستیال فعالول",
+  "smartAssistantEnableCardDesc": "د زده‌کړې مرستیال فعال یا غیرفعال کړئ",
+  "smartAssistantEnabledLabel": "مرستیال فعال دی",
+  "smartAssistantDisabledLabel": "مرستیال غیرفعال دی",
+
+  "smartAssistantDownloadCardTitle": "د زده‌کړو ډاونلوډ",
+  "smartAssistantDownloadCardDesc": "د آفلاین کارونې لپاره غږیز فایلونه ډاونلوډ کړئ",
+  "smartAssistantCancelDownload": "ډاونلوډ لغوه کول",
+  "smartAssistantAudioReadyLine": "غږیزې زده‌کړې د کارونې چمتو دي",
+  "smartAssistantUpdateTutorials": "د زده‌کړو تازه کول",
+  "smartAssistantDownloadCancelled": "ډاونلوډ لغوه شو",
+  "smartAssistantDownloadError": "ډاونلوډ ناکام شو",
+  "smartAssistantResumeDownload": "ډاونلوډ ته دوام ورکړئ",
+  "smartAssistantDownloadTutorials": "د زده‌کړو ډاونلوډ",
+  "smartAssistantDownloadDialogTitle": "د غږیزو زده‌کړو ډاونلوډ",
+  "smartAssistantDownloadDialogBody": "ایا تاسو اجازه ورکوئ چې د زده‌کړې غږیز فایلونه د آفلاین کارونې لپاره په دستگاه کې خوندي شي؟",
+  "smartAssistantDownload": "ډاونلوډ",
+  "smartAssistantDownloadInfoTitle": "د غږیزو فایلونو ډاونلوډ",
+
+  "smartAssistantClearCacheCardTitle": "لنډمهاله حافظه پاکول",
+  "smartAssistantClearCacheCardDesc": "ډاونلوډ شوي غږیز فایلونه ړنګ کړئ",
+  "smartAssistantClearCacheButton": "حافظه پاکول",
+  "smartAssistantClearCacheDialogTitle": "لنډمهاله حافظه پاکول",
+  "smartAssistantClearCacheDialogBody": "ایا تاسو ډاډه یاست چې غواړئ ټول ډاونلوډ شوي غږیز فایلونه ړنګ کړئ؟\n\nد پاکولو وروسته، فایلونه به بیا ډاونلوډ شي.",
+  "smartAssistantClearCacheConfirm": "پاکول",
+  "smartAssistantClearCacheSuccess": "لنډمهاله حافظه په بریالیتوب سره پاکه شوه",
+  "smartAssistantCacheInfoTitle": "د حافظې مدیریت",
+
+  "smartAssistantGotIt": "پوه شوم",
+
+  "smartAssistantUsageGuideTitle": "د کارونې طریقه",
+  "smartAssistantUsageStep1": "د هرې پاڼې پورتنۍ پټې ته دوه ځلې ټک ورکړئ",
+  "smartAssistantUsageStep2": "د هغې پاڼې غږیز لارښود پیل کیږي",
+  "smartAssistantUsageStep3": "لارښود مرحله په مرحله تعقیب کړئ",
+
+  "smartAssistantAppBarDemoTitle": "یې آزمویاست — دې پټې ته دوه ځلې ټک ورکړئ",
+  "smartAssistantAppBarDemoHint": "دوه ځلې ټک ورکړئ",
+  "smartAssistantAppBarDemoSuccess": "همداسې — همدا کار د هرې پاڼې پورتنۍ پټې کې وکړئ",
+
+  "smartAssistantWalkthroughDoneBody": "هر څه چمتو دي! کله چې مرستې ته اړتیا ولرئ، د پاڼې پورتنۍ پټې ته دوه ځلې ټک ورکړئ ترڅو زه ستاسو لارښود شم.",
+  "smartAssistantCelebrationTitle": "شاباښ!",
+  "smartAssistantCompletionTitle": "د پیل لپاره چمتو!",
+  "smartAssistantStartUsing": "کارونه پیل کړئ"
+,
+  "settingThingsUpProgress": "د چمتو کولو په حال کې… {percent}٪",
+  "@settingThingsUpProgress": {
+    "description": "هغه پیغام چې د اپلېکېشن د چمتو کېدو پر مهال ښودل کېږي.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "allSet": "هر څه چمتو دي!"
+,
+  "workspaceReady": "تاسو چمتو یاست!"
+,
+ 
+  "auth_stepBusiness": "سوداګري",
+  "auth_stepAccount": "حساب",
+  "auth_preferences": "تنظیمات",
+  "auth_alreadyHaveAccount": "دمخه حساب لرئ؟ "
+,
+  "notif_title": "خبرتیاوې",
+  "notif_statusEnabled": "فعال — د غیرفعالولو لپاره وټاکئ",
+  "notif_statusDenied": "غیرفعال — د فعالولو لپاره وټاکئ",
+  "notif_statusBlocked": "بنده — د ترتیباتو د خلاصولو لپاره وټاکئ",
+  "notif_dialogEnableTitle": "خبرتیاوې فعال کړئ",
+  "notif_dialogEnableContent": "ایا غواړئ خبرتیاوې فعال کړئ ترڅو د وروستیو فعالیتونو خبر شئ؟",
+  "notif_dialogDisableTitle": "خبرتیاوې غیرفعال کړئ",
+  "notif_dialogDisableContent": "د خبرتیاوو د بندولو لپاره، د اپلیکیشن ترتیبات خلاص کړئ او هلته یې غیرفعال کړئ.",
+  "notif_dialogBlockedTitle": "اجازه بنده ده",
+  "notif_dialogBlockedContent": "خبرتیاوې دایمي بندې دي.\n\nد فعالولو لپاره د اپلیکیشن ترتیبات خلاص کړئ.",
+  "notif_snackEnabled": "خبرتیاوې فعالې شوې ✓",
+  "notif_snackDisabled": "خبرتیاوې لا هم غیرفعالې دي",
+  "notif_btnEnable": "فعال کړئ",
+  "notif_btnDisable": "غیرفعال کړئ",
+  "notif_btnCancel": "لغو",
+  "notif_btnNotNow": "اوس نه",
+  "notif_btnOpenSettings": "ترتیبات خلاص کړئ",
+  "notif_tooltipEnabled": "خبرتیاوې فعالې دي — د غیرفعالولو لپاره وټاکئ",
+  "notif_tooltipBlocked": "خبرتیاوې بندې دي — د سمولو لپاره وټاکئ",
+  "notif_tooltipDenied": "د خبرتیاوو د فعالولو لپاره وټاکئ",
+  "notif_tooltipDefault": "خبرتیاوې"
+,
+  "journalAlreadyApprovedEdit": "دا ژورنال د دې ډول سره مخکې لا تصویب شوی او سمون یې نشي کېدای.",
+  "journalAlreadyApprovedDelete": "دا ژورنال د دې ډول سره مخکې لا تصویب شوی او حذف کېدای نشي."
+,
+  "prof_inventoryCostingMethod": "د موجودی د لګښت طریقه",
+"inv_costing_average": "اوسط",
+"inv_costing_last_cost": "وروستۍ بیه",
+"inv_costing_fifo": "لومړی راغلی، لومړی ووتی",
+  
+  "cashFlowDescription": "ترلاسه شوې نقدي منهای ورکړل شوې نقدي، د فاکتور په ټولو ډولونو کې."
+,
+  "abt_description": "کارساز د سوداګرۍ مدیریت یو هر اړخیز اپلیکیشن دی چې د محصولاتو، پلور، پیرود او د پیرودونکو سوابقو مدیریت لپاره کارول کیږي.",
+  "@abt_description": {
+    "description": "Description of the app on the About page"
+  },
+  
+  "cus_customersCategory": "د پیرودونکو کټګوري",
+  "@cus_customersCategory": {
+    "description": "د پیرودونکو د کټګورۍ برخې یا ساحې لپاره لیبل"
+  }
+,
+  "abt_contactSupport": "ملاتړ سره اړیکه",
+  "@abt_contactSupport": {
+    "description": "Label for contact support"
+  },
+  "abt_developer": "د کارساز ټیم لخوا جوړ شوی",
+  "@abt_developer": {
+    "description": "Label for developer information"
+  },
+  "auth_username": "کارن نوم",
+  "@auth_username": {
+    "description": "Username field label"
+  },
+  "auth_email": "برېښنالیک",
+  "@auth_email": {
+    "description": "Email field label"
+  },
+  "auth_password": "پټنوم",
+  "@auth_password": {
+    "description": "Password field label"
+  },
+  "auth_confirmPassword": "پټنوم تایید کړئ",
+  "@auth_confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "auth_loginHeroBadge": "د ټرانزیټي حسابدارۍ سیستم",
+  "@auth_loginHeroBadge": {"description": "Login hero category badge"},
+  "auth_loginHeroHeading": "د بارونو او سفرونو اسانه مدیریت",
+  "@auth_loginHeroHeading": {"description": "Login hero headline"},
+  "auth_loginHeroDescription": "بارونه، سفرونه، موټرچلوونکي او حسابونه په یوه ځای کې اداره کړئ.",
+  "@auth_loginHeroDescription": {"description": "Login hero explanation"},
+  "auth_loginFeatureShipments": "بارونه",
+  "@auth_loginFeatureShipments": {"description": "Login hero shipments feature"},
+  "auth_loginFeatureTrips": "سفرونه",
+  "@auth_loginFeatureTrips": {"description": "Login hero trips feature"},
+  "auth_loginFeatureAccounts": "حسابونه",
+  "@auth_loginFeatureAccounts": {"description": "Login hero accounts feature"},
+  "auth_loginWelcomeBack": "بیا ښه راغلاست",
+  "@auth_loginWelcomeBack": {"description": "Login form welcome-back heading"},
+  "auth_loginPrompt": "د دوام لپاره خپل راه‌بار حساب ته ننوځئ.",
+  "@auth_loginPrompt": {"description": "Login form subtitle"},
+  "auth_loginButton": "راه‌بار ته ننوتل",
+  "@auth_loginButton": {"description": "Login submit button"},
+  "auth_signIn": "ننوتل",
+  "@auth_signIn": {
+    "description": "Sign in button"
+  },
+  "auth_signUp": "نوم لیکنه",
+  "@auth_signUp": {
+    "description": "Sign up button"
+  },
+  "auth_register": "ثبتول",
+  "@auth_register": {
+    "description": "Register button"
+  },
+  "auth_back": "شاته",
+  "@auth_back": {
+    "description": "Back button"
+  },
+  "auth_next": "راتلونکی",
+  "@auth_next": {
+    "description": "Next button"
+  },
+  "auth_rememberPassword": "برېښنالیک مې په یاد وساتئ",
+  "@auth_rememberPassword": {
+    "description": "Remember password checkbox"
+  },
+  "auth_forgotPassword": "پټنوم مو هېر شوی؟",
+  "@auth_forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "auth_businessInfo": "د سوداګرۍ معلومات",
+  "@auth_businessInfo": {
+    "description": "Business information section title"
+  },
+  "auth_registerBusiness": "خپله سوداګرۍ ثبت کړئ",
+  "@auth_registerBusiness": {
+    "description": "Register your business subtitle"
+  },
+  "auth_companyName": "د شرکت نوم",
+  "@auth_companyName": {
+    "description": "Company name field label"
+  },
+  "auth_ownerName": "د مالک نوم",
+  "@auth_ownerName": {
+    "description": "Owner name field label"
+  },
+  "auth_phone": "د تلیفون شمېره",
+  "@auth_phone": {
+    "description": "Phone field label"
+  },
+  "auth_address": "پته",
+  "@auth_address": {
+    "description": "Address field label"
+  },
+  "auth_language": "ژبه",
+  "@auth_language": {
+    "description": "Language field label"
+  },
+  "auth_direction": "د متن لوری",
+  "@auth_direction": {
+    "description": "Direction field label"
+  },
+  "auth_dateType": "د نېټې ډول",
+  "@auth_dateType": {
+    "description": "Date type field label"
+  },
+  "auth_ltr": "چپ څخه ښي لور ته (LTR)",
+  "@auth_ltr": {
+    "description": "LTR direction label"
+  },
+  "auth_rtl": "ښي څخه چپ لور ته (RTL)",
+  "@auth_rtl": {
+    "description": "RTL direction label"
+  },
+  "auth_gregorian": "میلادي",
+  "@auth_gregorian": {
+    "description": "Gregorian date type"
+  },
+  "auth_shamsi": "لمریز",
+  "@auth_shamsi": {
+    "description": "Shamsi date type"
+  },
+  "auth_hijri": "سپوږمیز",
+  "@auth_hijri": {
+    "description": "Hijri date type"
+  },
+  "auth_english": "انګلیسي",
+  "@auth_english": {
+    "description": "English language label"
+  },
+  "auth_dari": "دري",
+  "@auth_dari": {
+    "description": "Dari language label"
+  },
+  "auth_pashto": "پښتو",
+  "@auth_pashto": {
+    "description": "Pashto language label"
+  },
+  "auth_welcomeTitle": "راه‌بار ته ښه راغلاست",
+  "@auth_welcomeTitle": {
+    "description": "Welcome page title"
+  },
+  "auth_welcomeSubtitle": "بارونه، سفرونه او حسابونه په یوه ځای کې اداره کړئ.",
+  "@auth_welcomeSubtitle": {
+    "description": "Welcome page description"
+  },
+  "auth_enterEmail": "خپله برېښنالیک دننه کړئ",
+  "@auth_enterEmail": {
+    "description": "Email field hint"
+  },
+  "auth_enterPassword": "خپله پټنوم دننه کړئ",
+  "@auth_enterPassword": {
+    "description": "Password field hint"
+  },
+  "auth_invalidEmail": "ناسم برېښنالیک",
+  "@auth_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "auth_passwordTooShort": "پټنوم ډیر لنډ دی",
+  "@auth_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "auth_offlineLoginFailed": "آفلاین ننوتل نا بریالې وه.",
+  "@auth_offlineLoginFailed": {
+    "description": "Offline login failed error message"
+  },
+  "auth_noInternetConnection": "انټرنیټ اړیکه نشته. د آفلاین ننوتل هڅه کیږي.",
+  "@auth_noInternetConnection": {
+    "description": "No internet connection error message"
+  },
+  "auth_loginFailed": "ننوتل نا بریالې وه. مهرباني وکړئ خپل اعتبارونه وګورئ.",
+  "@auth_loginFailed": {
+    "description": "Login failed error message"
+  },
+  "auth_registrationSuccessful": "نوم لیکنه بریالۍ وه",
+  "@auth_registrationSuccessful": {
+    "description": "Registration successful message"
+  },
+  "auth_registrationFailed": "نوم لیکنه نا بریالۍ وه.",
+  "@auth_registrationFailed": {
+    "description": "Registration failed error message"
+  },
+  "auth_retypePassword": "پټنوم بیا ډول کړئ",
+  "@auth_retypePassword": {
+    "description": "Re-type password field label"
+  },
+  "auth_welcomeToKarSaz": "کارساز ته ښه راغلاست",
+  "@auth_welcomeToKarSaz": {
+    "description": "Welcome to KarSaz title"
+  },
+  "auth_karSazDescription": "کارساز د محصولاتو پلور، پیرود او د پیرودونکو سوابقو مدیریت لپاره یو ساده اپلیکیشن دی — ټول په یوه ځای کې.",
+  "@auth_karSazDescription": {
+    "description": "KarSaz description"
+  },
+  "auth_businessInformation": "د سوداګرۍ معلومات",
+  "@auth_businessInformation": {
+    "description": "Business Information title"
+  },
+  "auth_registerYourBusiness": "خپله سوداګرۍ ثبت کړئ",
+  "@auth_registerYourBusiness": {
+    "description": "Register your Business subtitle"
+  },
+  "auth_phoneNumber": "د تلیفون شمېره",
+  "@auth_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "auth_createAccount": "د کارن حساب جوړول",
+  "@auth_createAccount": {
+    "description": "Create user account title"
+  },
+  "auth_registerUser": "هغه کارن دلته ثبت کړئ چې غواړي سیستم ته ننوځي.",
+  "@auth_registerUser": {
+    "description": "Register the user who wants to log in to the system here."
+  },
+  "auth_phoneHint": "خپله د تلیفون شمېره دننه کړئ",
+  "@auth_phoneHint": {
+    "description": "Phone number hint"
+  },
+  "auth_countryCode": "+93",
+  "@auth_countryCode": {
+    "description": "Country code label"
+  },
+  "auth_userName": "کارن نوم",
+  "@auth_userName": {
+    "description": "User name field label"
+  },
+  "bal_balanceSheet": "بیلانس",
+  "@bal_balanceSheet": {
+    "description": "Balance sheet page title"
+  },
+  "bal_summaryByCurrency": "لنډیز د اسعارو له مخې",
+  "@bal_summaryByCurrency": {
+    "description": "Summary by currency section header"
+  },
+  "bal_assets": "شتمنۍ",
+  "@bal_assets": {
+    "description": "Assets label"
+  },
+  "bal_liabilities": "پورونه",
+  "@bal_liabilities": {
+    "description": "Liabilities label"
+  },
+  "bal_equity": "پانګه",
+  "@bal_equity": {
+    "description": "Equity label"
+  },
+  "bal_receivables": "طلبات",
+  "@bal_receivables": {
+    "description": "Receivables label"
+  },
+  "bal_payables": "ورکړې",
+  "@bal_payables": {
+    "description": "Payables label"
+  },
+  "bal_cashBalance": "نغدي بیلانس",
+  "@bal_cashBalance": {
+    "description": "Cash balance label"
+  },
+  "bal_refresh": "تازه کول",
+  "@bal_refresh": {
+    "description": "Refresh button"
+  },
+  "bal_noBalanceSheetData": "د بیلانس معلومات نشته",
+  "@bal_noBalanceSheetData": {
+    "description": "Empty balance sheet message"
+  },
+  "bal_errorLoadingBalanceSheet": "د بیلانس په ښودلو کې ستونزه",
+  "@bal_errorLoadingBalanceSheet": {
+    "description": "Error loading balance sheet"
+  },
+  "bal_quickLook": "بیلانس ته چټکه کتنه",
+  "@bal_quickLook": {
+    "description": "Quick look at balance sheet"
+  },
+  "bal_threeIndicators": "د چټکې پرېکړې لپاره د بیلانس درې اصلي شاخصونه",
+  "@bal_threeIndicators": {
+    "description": "Three main balance sheet indicators for quick decision"
+  },
+  "cat_categories": "کټګورۍ",
+  "@cat_categories": {
+    "description": "Categories page title"
+  },
+  "cat_categoryName": "د کټګورۍ نوم",
+  "@cat_categoryName": {
+    "description": "Category name field label"
+  },
+  "cat_add": "زیاتول",
+  "@cat_add": {
+    "description": "Add button"
+  },
+  "cat_edit": "سمول",
+  "@cat_edit": {
+    "description": "Edit button"
+  },
+  "cat_save": "خوندي کول",
+  "@cat_save": {
+    "description": "Save button"
+  },
+  "cat_cancel": "لغوه کول",
+  "@cat_cancel": {
+    "description": "Cancel button"
+  },
+  "cat_delete": "ړنګول",
+  "@cat_delete": {
+    "description": "Delete button"
+  },
+  "cat_actions": "کړنې",
+  "@cat_actions": {
+    "description": "Actions column header"
+  },
+  "cat_noItemsFound": "څه ونه موندل شول.",
+  "@cat_noItemsFound": {
+    "description": "Empty list message"
+  },
+  "cat_confirmDelete": "د ړنګولو تایید",
+  "@cat_confirmDelete": {
+    "description": "Delete confirmation dialog title"
+  },
+  "cat_confirmDeleteMessage": "ایا ډاډه یاست چې دا توکی ړنګول غواړئ؟",
+  "@cat_confirmDeleteMessage": {
+    "description": "Delete confirmation dialog message"
+  },
+  "cat_validatorRequired": "اړین دی.",
+  "@cat_validatorRequired": {
+    "description": "Validation error for required fields"
+  },
+  "cat_validatorMustBeNumber": "باید له ۰ څخه لوی عدد وي",
+  "@cat_validatorMustBeNumber": {
+    "description": "Validation error for numeric fields"
+  },
+  "common_search": "پلټنه",
+  "@common_search": {
+    "description": "Search bar placeholder"
+  },
+  "common_refresh": "تازه کول",
+  "@common_refresh": {
+    "description": "Refresh button"
+  },
+  "common_retry": "بیا هڅه کول",
+  "@common_retry": {
+    "description": "Retry button"
+  },
+  "common_clear": "پاکول",
+  "@common_clear": {
+    "description": "Clear button"
+  },
+  "common_apply": "تطبیق کول",
+  "@common_apply": {
+    "description": "Apply button"
+  },
+  "common_filter": "فیلټر",
+  "@common_filter": {
+    "description": "Filter label"
+  },
+  "common_sort": "ترتیب",
+  "@common_sort": {
+    "description": "Sort label"
+  },
+  "common_date": "نېټه",
+  "@common_date": {
+    "description": "Date field label"
+  },
+  "common_from": "څخه",
+  "@common_from": {
+    "description": "From date label"
+  },
+  "common_to": "تر",
+  "@common_to": {
+    "description": "To date label"
+  },
+  "common_total": "ټولټال",
+  "@common_total": {
+    "description": "Total label"
+  },
+  "common_discount": "تخفیف",
+  "@common_discount": {
+    "description": "Discount label"
+  },
+  "common_description": "توضیحات",
+  "@common_description": {
+    "description": "Description label"
+  },
+  "common_note": "یادښت",
+  "@common_note": {
+    "description": "Note label"
+  },
+  "common_quantity": "مقدار",
+  "@common_quantity": {
+    "description": "Quantity label"
+  },
+  "common_unitPrice": "د یوه واحد بیه",
+  "@common_unitPrice": {
+    "description": "Unit price label"
+  },
+  "common_amount": "مبلغ",
+  "@common_amount": {
+    "description": "Amount label"
+  },
+  "common_status": "حالت",
+  "@common_status": {
+    "description": "Status label"
+  },
+  "common_active": "فعال",
+  "@common_active": {
+    "description": "Active status"
+  },
+  "common_inactive": "غیر فعال",
+  "@common_inactive": {
+    "description": "Inactive status"
+  },
+  "common_unknown": "نامعلوم",
+  "@common_unknown": {
+    "description": "Unknown status"
+  },
+  "common_update": "اوسمهالول",
+  "@common_update": {
+    "description": "Update button"
+  },
+  "common_remove": "لرې کول",
+  "@common_remove": {
+    "description": "Remove button"
+  },
+  "curr_currencies": "اسعار",
+  "@curr_currencies": {
+    "description": "Currencies page title"
+  },
+  "curr_currencyCode": "د اسعارو کوډ",
+  "@curr_currencyCode": {
+    "description": "Currency code field label"
+  },
+  "curr_currencyName": "د اسعارو نوم",
+  "@curr_currencyName": {
+    "description": "Currency name field label"
+  },
+  "curr_baseCurrency": "بنسټیز اسعار",
+  "@curr_baseCurrency": {
+    "description": "Base currency label"
+  },
+  "curr_baseCurrencyCannotDelete": "بنسټیز اسعار نشي ړنګېدلی. لومړی بل اسعار د بنسټ په توګه وټاکئ.",
+  "@curr_baseCurrencyCannotDelete": {
+    "description": "Error when deleting base currency"
+  },
+  "curr_exchangeRate": "د تبادلې بیه",
+  "@curr_exchangeRate": {
+    "description": "Exchange rate page title"
+  },
+  "curr_addExchangeRate": "د تبادلې بیه زیاتول",
+  "@curr_addExchangeRate": {
+    "description": "Add exchange rate button"
+  },
+  "curr_editExchangeRate": "د تبادلې بیه سمول",
+  "@curr_editExchangeRate": {
+    "description": "Edit exchange rate button"
+  },
+  "curr_fromCurrency": "له اسعارو څخه",
+  "@curr_fromCurrency": {
+    "description": "From currency field label"
+  },
+  "curr_toCurrency": "ته اسعارو",
+  "@curr_toCurrency": {
+    "description": "To currency field label"
+  },
+  "curr_rate": "نرخ",
+  "@curr_rate": {
+    "description": "Rate field label"
+  },
+  "curr_currency": "اسعار",
+  "@curr_currency": {
+    "description": "Currency label"
+  },
+  "curr_allCurrencies": "ټول اسعار",
+  "@curr_allCurrencies": {
+    "description": "All currencies option"
+  },
+  "curr_selectCurrency": "اسعار وټاکئ",
+  "@curr_selectCurrency": {
+    "description": "Select currency hint"
+  },
+  "cus_customerName": "د پیرودونکي نوم",
+  "@cus_customerName": {
+    "description": "Customer name field label"
+  },
+  "cus_customerType": "د پیرودونکي ډول",
+  "@cus_customerType": {
+    "description": "Customer type field label"
+  },
+  "cus_selectCustomerType": "ډول وټاکئ...",
+  "@cus_selectCustomerType": {
+    "description": "Placeholder for customer type dropdown"
+  },
+  "cus_employeeName": "د کارمند نوم",
+  "@cus_employeeName": {
+    "description": "Employee name field label"
+  },
+  "cus_name": "نوم",
+  "@cus_name": {
+    "description": "Generic name field label"
+  },
+  "cus_customerTypeName": "د پیرودونکي د ډول نوم",
+  "@cus_customerTypeName": {
+    "description": "Customer type name field label"
+  },
+  "cus_customerDetails": "د پیرودونکي توضیحات",
+  "@cus_customerDetails": {
+    "description": "Customer details page title"
+  },
+  "cus_employeeDetails": "د کارمند توضیحات",
+  "@cus_employeeDetails": {
+    "description": "Employee details page title"
+  },
+  "cus_selectTargetCurrency": "د هدف اسعار وټاکئ",
+  "@cus_selectTargetCurrency": {
+    "description": "Target currency selector label"
+  },
+  "cus_showEachCurrencySeparately": "هر اسعار جلا ښودل",
+  "@cus_showEachCurrencySeparately": {
+    "description": "Option to show each currency separately"
+  },
+  "cus_baseCurrencyLabel": "بنسټیز اسعار",
+  "@cus_baseCurrencyLabel": {
+    "description": "Base currency indicator"
+  },
+  "cus_currencyExchangeRateMissing": "د تبادلې نرخ شتون نلري",
+  "@cus_currencyExchangeRateMissing": {
+    "description": "Error when exchange rate missing"
+  },
+  "cus_convertToSelectedCurrency": "ټاکل شویو اسعارو ته د بدلولو لپاره، د لاندې اسعارو د تبادلې نرخ نه دی ثبت شوی:",
+  "@cus_convertToSelectedCurrency": {
+    "description": "Explanation for missing exchange rates"
+  },
+  "cus_pleaseRegisterRates": "مهرباني وکړئ د اسعارو مدیریت برخه کې نرخونه ثبت کړئ.",
+  "@cus_pleaseRegisterRates": {
+    "description": "Instruction to register exchange rates"
+  },
+  "cus_later": "وروسته",
+  "@cus_later": {
+    "description": "Later button"
+  },
+  "cus_goToExchangeRates": "د تبادلې نرخونو ته تلل",
+  "@cus_goToExchangeRates": {
+    "description": "Navigate to exchange rate page"
+  },
+  "cus_balanceSummary": "د بیلانس لنډیز",
+  "@cus_balanceSummary": {
+    "description": "Balance summary label"
+  },
+  "cus_noBalanceRecorded": "هیڅ بیلانس نه دی ثبت شوی",
+  "@cus_noBalanceRecorded": {
+    "description": "No balance recorded message"
+  },
+  "cus_settled": "تصفیه شوی",
+  "@cus_settled": {
+    "description": "Settled status label"
+  },
+  "cus_debtor": "پوروړی",
+  "@cus_debtor": {
+    "description": "Debtor label"
+  },
+  "cus_creditor": "طلبګار",
+  "@cus_creditor": {
+    "description": "Creditor label"
+  },
+  "cus_searchTransactions": "په راکړه ورکړه کې پلټنه...",
+  "@cus_searchTransactions": {
+    "description": "Search transactions placeholder"
+  },
+  "cus_all": "ټول",
+  "@cus_all": {
+    "description": "All filter option"
+  },
+  "cus_sale": "پلور",
+  "@cus_sale": {
+    "description": "Sale label"
+  },
+  "cus_purchase": "پیرود",
+  "@cus_purchase": {
+    "description": "Purchase label"
+  },
+  "cus_receive": "رسید",
+  "@cus_receive": {
+    "description": "Receive label"
+  },
+  "cus_payment": "تادیه",
+  "@cus_payment": {
+    "description": "Payment label"
+  },
+  "cus_allCurrenciesBasedOn": "ټول اسعار د لاندې پر بنسټ",
+  "@cus_allCurrenciesBasedOn": {
+    "description": "All currencies based on label"
+  },
+  "cus_totalReceived": "ټول ترلاسه شوي",
+  "@cus_totalReceived": {
+    "description": "Total received label"
+  },
+  "cus_totalPaid": "ټول ورکړل شوي",
+  "@cus_totalPaid": {
+    "description": "Total paid label"
+  },
+  "cus_debt": "پور",
+  "@cus_debt": {
+    "description": "Debt label"
+  },
+  "cus_claim": "طلب",
+  "@cus_claim": {
+    "description": "Claim label"
+  },
+  "cus_saleRemaining": "د پلور پاتې شونې",
+  "@cus_saleRemaining": {
+    "description": "Sale remaining label"
+  },
+  "cus_cashReceived": "نغدي ترلاسه شوي",
+  "@cus_cashReceived": {
+    "description": "Cash received label"
+  },
+  "cus_purchaseRemaining": "د پیرود پاتې شونې",
+  "@cus_purchaseRemaining": {
+    "description": "Purchase remaining label"
+  },
+  "cus_eachCurrencySeparately": "هر اسعار جلا",
+  "@cus_eachCurrencySeparately": {
+    "description": "Show each currency separately label"
+  },
+  "cus_noTransactionsYet": "تر اوسه کومه راکړه ورکړه نه ده ثبت شوې",
+  "@cus_noTransactionsYet": {
+    "description": "No transactions yet message"
+  },
+  "cus_noEmployeesFound": "کوم کارمند ونه موندل شو",
+  "@cus_noEmployeesFound": {
+    "description": "No employees found"
+  },
+  "cus_noCustomersFound": "کوم پیرودونکی ونه موندل شو",
+  "@cus_noCustomersFound": {
+    "description": "No customers found"
+  },
+  "cus_selectAType": "یو ډول وټاکئ",
+  "@cus_selectAType": {
+    "description": "Select a type placeholder"
+  },
+  "cus_pleaseSelectCustomerType": "مهرباني وکړئ د پیرودونکي ډول وټاکئ",
+  "@cus_pleaseSelectCustomerType": {
+    "description": "Customer type validation message"
+  },
+  "cus_invoiceItems": "د فاکتور توکي",
+  "@cus_invoiceItems": {
+    "description": "Invoice items label"
+  },
+  "cus_unknownProduct": "نامعلوم محصول",
+  "@cus_unknownProduct": {
+    "description": "Unknown product label"
+  },
+  "cus_noInvoicesFound": "کوم فاکتور ونه موندل شو",
+  "@cus_noInvoicesFound": {
+    "description": "No invoices found"
+  },
+  "cus_noTransactionsInCategory": "په دې کټګورۍ کې راکړه ورکړه نشته",
+  "@cus_noTransactionsInCategory": {
+    "description": "No transactions in category"
+  },
+  "cus_partial": "قسمي",
+  "@cus_partial": {
+    "description": "Partial status label"
+  },
+  "cus_unpaid": "نه دی تادیه شوی",
+  "@cus_unpaid": {
+    "description": "Unpaid status label"
+  },
+  "cus_receivable": "د ترلاسه کولو وړ",
+  "@cus_receivable": {
+    "description": "Receivable label"
+  },
+  "cus_payable": "د ورکړې وړ",
+  "@cus_payable": {
+    "description": "Payable label"
+  },
+  "cus_dueAmount": "پاتې مبلغ",
+  "@cus_dueAmount": {
+    "description": "Due amount label"
+  },
+  "cus_paidAmount": "ورکړل شوی مبلغ",
+  "@cus_paidAmount": {
+    "description": "Paid amount label"
+  },
+  "cus_totalAmount": "ټولټال مبلغ",
+  "@cus_totalAmount": {
+    "description": "Total amount label"
+  },
+  "cus_invoiceNumber": "د فاکتور شمېره",
+  "@cus_invoiceNumber": {
+    "description": "Invoice number label"
+  },
+  "cus_transactionType": "د راکړې ورکړې ډول",
+  "@cus_transactionType": {
+    "description": "Transaction type label"
+  },
+  "cus_transactions": "راکړې ورکړې",
+  "@cus_transactions": {
+    "description": "Transactions label"
+  },
+  "cus_remaining": "پاتې",
+  "@cus_remaining": {
+    "description": "Remaining label"
+  },
+  "cus_noResultsFound": "کوم پایله ونه موندل شوه",
+  "@cus_noResultsFound": {
+    "description": "Empty search results message"
+  },
+  "cus_noResultsFor": "لپاره پایله نشته",
+  "@cus_noResultsFor": {
+    "description": "No results for search query"
+  },
+  "cus_errorLoadingData": "د معلوماتو په ښودلو کې ستونزه",
+  "@cus_errorLoadingData": {
+    "description": "Generic error loading data"
+  },
+  "cus_customer": "پیرودونکی",
+  "@cus_customer": {
+    "description": "Customer label"
+  },
+  "cus_filterByCustomer": "د پیرودونکي له مخې فیلټر کول",
+  "@cus_filterByCustomer": {
+    "description": "Filter by customer label"
+  },
+  "homeJournalReceivedTotal": "ټولې ترلاسه شوې پیسې",
+  "homeJournalPaidTotal": "ټولې ورکړل شوې پیسې",
+  "homeJournalExpenseTotal": "ټول لګښتونه",
+  "homeJournalAll": "ټول",
+  "homeJournalReceived": "ترلاسه شوې",
+  "homeJournalPaid": "ورکړل شوې",
+  "homeJournalExpenses": "لګښتونه",
+  "homeJournalSalary": "معاش",
+  "homeJournalDamage": "د زیان جبران",
+  "homeJournalFreight": "ترلاسه شوې کرایه",
+  "homeJournalInternal": "لېږد او حواله",
+  "homeJournalOther": "نور",
+  "homeJournalToday": "نن",
+  "homeJournalYesterday": "پرون",
+  "homeJournalAllDates": "ټولې نېټې",
+  "homeJournalAllBranches": "ټولې څانګې",
+  "homeJournalFilters": "چاڼګرونه",
+  "dash_home": "کور",
+  "@dash_home": {
+    "description": "Home navigation label"
+  },
+  "dash_products": "محصولات",
+  "@dash_products": {
+    "description": "Products navigation label"
+  },
+  "dash_invoices": "فاکتورونه",
+  "@dash_invoices": {
+    "description": "Invoices navigation label"
+  },
+  "dash_accounting": "حسابداري",
+  "@dash_accounting": {
+    "description": "Accounting navigation label"
+  },
+  "dash_settings": "تنظیمات",
+  "@dash_settings": {
+    "description": "Settings navigation label"
+  },
+  "dash_units": "واحدات",
+  "@dash_units": {
+    "description": "Units navigation label"
+  },
+  "dash_users": "کارنان",
+  "@dash_users": {
+    "description": "Users navigation label"
+  },
+  "dash_upgradeSystem": "سیستم تهیه کړه",
+  "@dash_upgradeSystem": {
+    "description": "Upgrade system navigation label"
+  },
+  "app_settings_title": "د ډیسپلېین تنظیمات",
+  "app_settings_loading": "تنظیماتونه راوستل کیږي…",
+  "app_settings_reset": "په ډیفالټ بیرته راوستل",
+  "app_settings_reset_success": "تنظیماتونه د ډیفالټ ارزښتونو ته بیرته راستون شو",
+  "app_settings_reset_dialog_title": "ټول تنظیماتونه بیرته راوستل؟",
+  "app_settings_reset_dialog_message": "ټول ډیسپلېین تنظیماتونه د ډیفالټ ارزښتونو ته بیرته راستون کیږي. دا عمل نه شي بیرته ترلاسه کیدی.",
+  "app_settings_cancel": "لغوه کول",
+  "app_settings_price_section": "د قیمت ډیسپلېین",
+  "app_settings_show_price": "قیمت ښیاست",
+  "app_settings_show_price_subtitle": "د محصول قیمت د کارټونو کې ښیاست",
+  "app_settings_show_stock_multiply": "د شتون × د خرید قیمت ښیاست",
+  "app_settings_show_stock_multiply_subtitle": "د شتون ضرب د خرید قیمت محاسبه ښیاست",
+  "app_settings_drawer_section": "د منیو تنظیمات",
+  "app_settings_logout_position": "د وتنې تڼۍ ښیاست",
+  "app_settings_logout_position_subtitle": "د وتنې تڼۍ په منیو کې ښیاست",
+  "app_settings_tab_products": "محصولات",
+  "app_settings_tab_drawer": "منیو",
+  "no_internet_connection": "د انټرنیټ اړیکه نشته. لطفاً خپل شبکې چیک کړئ او بیا هڅه وکړئ.",
+  "dash_profile": "پروفایل",
+  "@dash_profile": {
+    "description": "Profile navigation label"
+  },
+  "dash_journal": "روزنامچه",
+  "@dash_journal": {
+    "description": "Journal navigation label"
+  },
+  "dash_debtorsList": "د پوروړو لړلید",
+  "@dash_debtorsList": {
+    "description": "Debtors list navigation label"
+  },
+  "dash_creditorsList": "د طلبګارانو لړلید",
+  "@dash_creditorsList": {
+    "description": "Creditors list navigation label"
+  },
+  "dash_employee": "کارمند",
+  "@dash_employee": {
+    "description": "Employee navigation label"
+  },
+  "dash_pointOfSale": "د پلور نقطه",
+  "@dash_pointOfSale": {
+    "description": "Point of sale navigation label"
+  },
+  "dash_logout": "له حسابه وتل",
+  "@dash_logout": {
+    "description": "Logout navigation label"
+  },
+  "dash_planRestrictionMessage": "تاسو د بنسټ پلن کې یاست او نشئ کولی پلورونو او اخیستنو ځانګړتیاوې وکاروئ. د دې ځانګګړتیاوو لپاره خپل پلن لوړ کړئ.",
+  "@dash_planRestrictionMessage": {
+    "description": "Message shown when basic plan users try to access premium features"
+  },
+  "exp_expense": "لګښت",
+  "@exp_expense": {
+    "description": "Expense label"
+  },
+  "exp_expenses": "لګښتونه",
+  "@exp_expenses": {
+    "description": "Expenses label"
+  },
+  "exp_newExpense": "نوی لګښت",
+  "@exp_newExpense": {
+    "description": "New expense button"
+  },
+  "exp_editExpense": "لګښت سمول",
+  "@exp_editExpense": {
+    "description": "Edit expense button"
+  },
+  "exp_deleteExpense": "لګښت ړنګول",
+  "@exp_deleteExpense": {
+    "description": "Delete expense button"
+  },
+  "exp_expenseCategory": "د لګښت کټګوري",
+  "@exp_expenseCategory": {
+    "description": "Expense category label"
+  },
+  "exp_selectCategory": "کټګوري وټاکئ",
+  "@exp_selectCategory": {
+    "description": "Select category hint"
+  },
+  "exp_employee": "کارمند",
+  "@exp_employee": {
+    "description": "Employee label"
+  },
+  "exp_selectEmployee": "کارمند وټاکئ",
+  "@exp_selectEmployee": {
+    "description": "Select employee hint"
+  },
+  "exp_type_food": "خواړه",
+  "@exp_type_food": {
+    "description": "Expense type: Food"
+  },
+  "exp_type_rent": "کرایه",
+  "@exp_type_rent": {
+    "description": "Expense type: Rent"
+  },
+  "exp_type_salary": "معاش",
+  "@exp_type_salary": {
+    "description": "Expense type: Salary"
+  },
+  "exp_type_electricity": "برېښنا",
+  "@exp_type_electricity": {
+    "description": "Expense type: Electricity"
+  },
+  "exp_type_internet": "انټرنیټ",
+  "@exp_type_internet": {
+    "description": "Expense type: Internet"
+  },
+  "exp_type_water": "اوبه",
+  "@exp_type_water": {
+    "description": "Expense type: Water"
+  },
+  "exp_type_other": "نور",
+  "@exp_type_other": {
+    "description": "Expense type: Other"
+  },
+  "flt_filter": "فیلټر",
+  "@flt_filter": {
+    "description": "Filter label"
+  },
+  "flt_sort": "ترتیب",
+  "@flt_sort": {
+    "description": "Sort label"
+  },
+  "flt_apply": "تطبیق کول",
+  "@flt_apply": {
+    "description": "Apply button"
+  },
+  "flt_clear": "پاکول",
+  "@flt_clear": {
+    "description": "Clear button"
+  },
+  "flt_dateRange": "د نېټې محدوده",
+  "@flt_dateRange": {
+    "description": "Date range label"
+  },
+  "flt_clearAll": "ټول فیلټرونه پاکول",
+  "@flt_clearAll": {
+    "description": "Clear all filters button"
+  },
+  "flt_noActiveFilters": "کوم فیلټر فعال نه دی",
+  "@flt_noActiveFilters": {
+    "description": "No active filters message"
+  },
+  "flt_activeFiltersCount": "فعال فیلټرونه",
+  "@flt_activeFiltersCount": {
+    "description": "Active filters count"
+  },
+  "gen_generalReport": "عمومي راپور",
+  "@gen_generalReport": {
+    "description": "General report page title"
+  },
+  "gen_filterReport": "فیلټر راپور",
+  "@gen_filterReport": {
+    "description": "Filter report button"
+  },
+  "gen_applyFilter": "فیلټر تطبیق کول",
+  "@gen_applyFilter": {
+    "description": "Apply filter button"
+  },
+  "gen_clearFilters": "فیلټرونه پاکول",
+  "@gen_clearFilters": {
+    "description": "Clear filters button"
+  },
+  "gen_profitLoss": "ګټه/تاوان",
+  "@gen_profitLoss": {
+    "description": "Profit/loss label"
+  },
+  "gen_netProfit": "خالصه ګټه",
+  "@gen_netProfit": {
+    "description": "Net profit label"
+  },
+  "gen_totalSales": "ټول پلور",
+  "@gen_totalSales": {
+    "description": "Total sales label"
+  },
+  "gen_totalPurchases": "ټول پیرود",
+  "@gen_totalPurchases": {
+    "description": "Total purchases label"
+  },
+  "gen_totalExpenses": "ټول لګښتونه",
+  "@gen_totalExpenses": {
+    "description": "Total expenses label"
+  },
+  "gen_cashFlow": "د نغدو جریان",
+  "@gen_cashFlow": {
+    "description": "Cash flow label"
+  },
+  "gen_netCashFlow": "خالص نغدي جریان",
+  "@gen_netCashFlow": {
+    "description": "Net cash flow label"
+  },
+  "gen_salesNet": "خالص پلور",
+  "@gen_salesNet": {
+    "description": "Sales net label"
+  },
+  "gen_purchasesNet": "خالص پیرود",
+  "@gen_purchasesNet": {
+    "description": "Purchases net label"
+  },
+  "gen_today": "نن",
+  "@gen_today": {
+    "description": "Today date preset"
+  },
+  "gen_yesterday": "پرون",
+  "@gen_yesterday": {
+    "description": "Yesterday date preset"
+  },
+  "gen_thisWeek": "دا اونۍ",
+  "@gen_thisWeek": {
+    "description": "This week date preset"
+  },
+  "gen_thisMonth": "دا میاشت",
+  "@gen_thisMonth": {
+    "description": "This month date preset"
+  },
+  "gen_lastMonth": "تېره میاشت",
+  "@gen_lastMonth": {
+    "description": "Last month date preset"
+  },
+  "gen_last3Months": "تېر ۳ میاشتې",
+  "@gen_last3Months": {
+    "description": "Last 3 months date preset"
+  },
+  "gen_last6Months": "تېر ۶ میاشتې",
+  "@gen_last6Months": {
+    "description": "Last 6 months date preset"
+  },
+  "gen_thisYear": "سږ کال",
+  "@gen_thisYear": {
+    "description": "This year date preset"
+  },
+  "gen_customDate": "خوښې نېټه",
+  "@gen_customDate": {
+    "description": "Custom date option"
+  },
+  "gen_grossAmount": "ناخالص مبلغ",
+  "@gen_grossAmount": {
+    "description": "Gross amount label"
+  },
+  "gen_netAmount": "خالص مبلغ",
+  "@gen_netAmount": {
+    "description": "Net amount label"
+  },
+  "gen_settledAmount": "تصفیه شوی مبلغ",
+  "@gen_settledAmount": {
+    "description": "Settled amount label"
+  },
+  "gen_invoiceCount": "د فاکتورونو شمېر",
+  "@gen_invoiceCount": {
+    "description": "Invoice count label"
+  },
+  "jour_journal": "روزنامچه",
+  "@jour_journal": {
+    "description": "Journal label"
+  },
+  "jour_noEntries": "په روزنامچه کې څه ثبت نه شول.",
+  "@jour_noEntries": {
+    "description": "No journal entries found"
+  },
+  "lang_english": "انګلیسي",
+  "@lang_english": {
+    "description": "English language name"
+  },
+  "lang_dari": "دري",
+  "@lang_dari": {
+    "description": "Dari language name"
+  },
+  "lang_pashto": "پښتو",
+  "@lang_pashto": {
+    "description": "Pashto language name"
+  },
+  "nav_bottomSale": "پلور",
+  "@nav_bottomSale": {
+    "description": "Sale tab label"
+  },
+  "nav_bottomReceive": "رسید",
+  "@nav_bottomReceive": {
+    "description": "Receive tab label"
+  },
+  "nav_bottomPurchase": "پیرود",
+  "@nav_bottomPurchase": {
+    "description": "Purchase tab label"
+  },
+  "nav_bottomExpense": "لګښت",
+  "@nav_bottomExpense": {
+    "description": "Expense tab label"
+  },
+  "nav_bottomPos": "د پلور نقطه",
+  "@nav_bottomPos": {
+    "description": "Point of sale tab label"
+  },
+  "not_pageNotFound": "پاڼه ونه موندل شوه",
+  "@not_pageNotFound": {
+    "description": "Page not found title"
+  },
+  "not_pageNotFoundDescription": "هغه پاڼه چې تاسو یې لټوئ شتون نلري.",
+  "@not_pageNotFoundDescription": {
+    "description": "Page not found description"
+  },
+  "not_goHome": "کور پاڼې ته تلل",
+  "@not_goHome": {
+    "description": "Go to home button"
+  },
+  "pay_payments": "تادیات",
+  "@pay_payments": {
+    "description": "Payments label"
+  },
+  "pay_newPayment": "نوې تادیه",
+  "@pay_newPayment": {
+    "description": "New payment button"
+  },
+  "pay_editPayment": "تادیه سمول",
+  "@pay_editPayment": {
+    "description": "Edit payment button"
+  },
+  "pay_deletePayment": "تادیه ړنګول",
+  "@pay_deletePayment": {
+    "description": "Delete payment button"
+  },
+  "pay_type_current": "اوسنی",
+  "@pay_type_current": {
+    "description": "Payment type: Current"
+  },
+  "pay_type_previous": "پخوانی",
+  "@pay_type_previous": {
+    "description": "Payment type: Previous"
+  },
+  "pro_products": "محصولات",
+  "@pro_products": {
+    "description": "Products label"
+  },
+  "pro_product": "محصول",
+  "@pro_product": {
+    "description": "Product label"
+  },
+  "pro_productName": "د محصول نوم",
+  "@pro_productName": {
+    "description": "Product name label"
+  },
+  "pro_productSlug": "د محصول پیژند (Slug)",
+  "@pro_productSlug": {
+    "description": "Product slug label"
+  },
+  "pro_barcode": "بارکوډ",
+  "@pro_barcode": {
+    "description": "Barcode label"
+  },
+  "pro_productType": "د محصول ډول",
+  "@pro_productType": {
+    "description": "Product type label"
+  },
+  "pro_productStatus": "حالت",
+  "@pro_productStatus": {
+    "description": "Product status label"
+  },
+  "pro_price": "د پلور بیه",
+  "@pro_price": {
+    "description": "Price label"
+  },
+  "pro_cost": "د پیرود بیه",
+  "@pro_cost": {
+    "description": "Cost label"
+  },
+  "pro_openingStock": "لومړنۍ موجودي",
+  "@pro_openingStock": {
+    "description": "Opening stock label"
+  },
+  "pro_lowStockAlert": "د لږ موجودي خبرداری",
+  "@pro_lowStockAlert": {
+    "description": "Low stock alert label"
+  },
+  "pro_country": "هېواد",
+  "@pro_country": {
+    "description": "Country label"
+  },
+  "pro_expireDate": "د ختمېدو نېټه",
+  "@pro_expireDate": {
+    "description": "Expire date label"
+  },
+  "pro_asset": "شتمني",
+  "@pro_asset": {
+    "description": "Asset product type"
+  },
+  "pro_purchasedItems": "پیرودل شوي توکي",
+  "@pro_purchasedItems": {
+    "description": "Purchased items label"
+  },
+  "pro_soldItems": "پلورل شوي توکي",
+  "@pro_soldItems": {
+    "description": "Sold items label"
+  },
+  "pro_lowStock": "لږ موجودي",
+  "@pro_lowStock": {
+    "description": "Low stock label"
+  },
+  "pro_selectProduct": "محصول وټاکئ",
+  "@pro_selectProduct": {
+    "description": "Select product placeholder"
+  },
+  "pro_addItem": "توکی زیاتول",
+  "@pro_addItem": {
+    "description": "Add item button"
+  },
+  "pro_editItem": "توکی سمول",
+  "@pro_editItem": {
+    "description": "Edit item button"
+  },
+  "pro_removeItem": "توکی لرې کول",
+  "@pro_removeItem": {
+    "description": "Remove item button"
+  },
+  "pro_unit": "واحد",
+  "@pro_unit": {
+    "description": "Unit label"
+  },
+  "pro_unitName": "د واحد نوم",
+  "@pro_unitName": {
+    "description": "Unit name label"
+  },
+  "pro_unknown": "نامعلوم محصول",
+  "@pro_unknown": {
+    "description": "Unknown product label"
+  },
+  "pro_stock": "موجودي",
+  "@pro_stock": {
+    "description": "Stock label"
+  },
+  "pro_expired": "ختم شوی",
+  "@pro_expired": {
+    "description": "Expired label"
+  },
+  "pro_expiredSoon": "په ختمېدو دی",
+  "@pro_expiredSoon": {
+    "description": "Expiring soon label"
+  },
+  "pro_normal": "نورمال",
+  "@pro_normal": {
+    "description": "Normal label"
+  },
+  "pro_outOfStock": "موجودی خلاصه ده",
+  "@pro_outOfStock": {
+    "description": "Out of stock label"
+  },
+  "pro_threshold": "د خبرتیا حد",
+  "@pro_threshold": {
+    "description": "Alert threshold label"
+  },
+  "pro_summary": "لنډیز",
+  "@pro_summary": {
+    "description": "Summary label"
+  },
+  "pro_history": "سوابق",
+  "@pro_history": {
+    "description": "History label"
+  },
+  "pro_totalRevenue": "ټول عواید",
+  "@pro_totalRevenue": {
+    "description": "Total revenue label"
+  },
+  "pro_totalProfit": "ټوله ګټه",
+  "@pro_totalProfit": {
+    "description": "Total profit label"
+  },
+  "pro_transactionCount": "د راکړې ورکړې شمېر",
+  "@pro_transactionCount": {
+    "description": "Transaction count label"
+  },
+  "pro_lastSold": "وروستی پلور",
+  "@pro_lastSold": {
+    "description": "Last sold label"
+  },
+  "prof_profile": "پروفایل",
+  "@prof_profile": {
+    "description": "Profile label"
+  },
+  "prof_companyName": "د شرکت نوم",
+  "@prof_companyName": {
+    "description": "Company name field label"
+  },
+  "prof_ownerName": "د مالک نوم",
+  "@prof_ownerName": {
+    "description": "Owner name field label"
+  },
+  "prof_phoneNumber": "د تلیفون شمېره",
+  "@prof_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "prof_address": "پته",
+  "@prof_address": {
+    "description": "Address field label"
+  },
+  "prof_language": "ژبه",
+  "@prof_language": {
+    "description": "Language field label"
+  },
+  "prof_direction": "د متن لوری",
+  "@prof_direction": {
+    "description": "Direction field label"
+  },
+  "prof_dateType": "د نېټې ډول",
+  "@prof_dateType": {
+    "description": "Date type field label"
+  },
+  "prof_save": "خوندي کول",
+  "@prof_save": {
+    "description": "Save button"
+  },
+  "prof_cancel": "لغوه کول",
+  "@prof_cancel": {
+    "description": "Cancel button"
+  },
+  "prof_updatedSuccessfully": "په بریالیتوب سره نوی شو",
+  "@prof_updatedSuccessfully": {
+    "description": "Profile updated message"
+  },
+  "prof_invalidPhone": "د تلیفون سمه شمېره دننه کړئ.",
+  "@prof_invalidPhone": {
+    "description": "Invalid phone number message"
+  },
+  "pur_purchase": "پیرود",
+  "@pur_purchase": {
+    "description": "Purchase label"
+  },
+  "pur_purchases": "پیرودل",
+  "@pur_purchases": {
+    "description": "Purchases label"
+  },
+  "pur_purchaseInvoices": "د پیرود فاکتورونه",
+  "@pur_purchaseInvoices": {
+    "description": "Purchase invoices label"
+  },
+  "pur_newPurchaseInvoice": "نوی د پیرود فاکتور",
+  "@pur_newPurchaseInvoice": {
+    "description": "New purchase invoice button"
+  },
+  "pur_editPurchaseInvoice": "د پیرود فاکتور سمول",
+  "@pur_editPurchaseInvoice": {
+    "description": "Edit purchase invoice button"
+  },
+  "pur_deletePurchaseInvoice": "د پیرود فاکتور ړنګول",
+  "@pur_deletePurchaseInvoice": {
+    "description": "Delete purchase invoice button"
+  },
+  "rec_receive": "ترلاسه کول",
+  "@rec_receive": {
+    "description": "Receive label"
+  },
+  "rec_received": "ترلاسه شو",
+  "@rec_received": {
+    "description": "Received label"
+  },
+  "rec_newReceive": "نوی رسید",
+  "@rec_newReceive": {
+    "description": "New receive button"
+  },
+  "rec_editReceive": "رسید سمول",
+  "@rec_editReceive": {
+    "description": "Edit receive button"
+  },
+  "rec_deleteReceive": "رسید ړنګول",
+  "@rec_deleteReceive": {
+    "description": "Delete receive button"
+  },
+  "rec_receivedAmount": "ترلاسه شوی مبلغ",
+  "@rec_receivedAmount": {
+    "description": "Received amount label"
+  },
+  "sale_sale": "پلور",
+  "@sale_sale": {
+    "description": "Sale label"
+  },
+  "sale_sales": "پلورونه",
+  "@sale_sales": {
+    "description": "Sales label"
+  },
+  "sale_salesInvoices": "د پلور فاکتورونه",
+  "@sale_salesInvoices": {
+    "description": "Sales invoices label"
+  },
+  "sale_newSaleInvoice": "نوی د پلور فاکتور",
+  "@sale_newSaleInvoice": {
+    "description": "New sale invoice button"
+  },
+  "sale_editSaleInvoice": "د پلور فاکتور سمول",
+  "@sale_editSaleInvoice": {
+    "description": "Edit sale invoice button"
+  },
+  "sale_deleteSaleInvoice": "د پلور فاکتور ړنګول",
+  "@sale_deleteSaleInvoice": {
+    "description": "Delete sale invoice button"
+  },
+  "unit_unit": "واحد",
+  "@unit_unit": {
+    "description": "Unit label"
+  },
+  "unit_unitName": "د واحد نوم",
+  "@unit_unitName": {
+    "description": "Unit name label"
+  },
+  "unit_units": "واحدونه",
+  "@unit_units": {
+    "description": "Units label"
+  },
+  "user_user": "کارن",
+  "@user_user": {
+    "description": "User label"
+  },
+  "user_users": "کارنان",
+  "@user_users": {
+    "description": "Users label"
+  },
+  "user_userName": "کارن نوم",
+  "@user_userName": {
+    "description": "Username label"
+  },
+  "user_name": "نوم",
+  "@user_name": {
+    "description": "Name label"
+  },
+  "user_email": "برېښنالیک",
+  "@user_email": {
+    "description": "Email label"
+  },
+  "user_password": "پټنوم",
+  "@user_password": {
+    "description": "Password label"
+  },
+  "user_role": "رول (واک)",
+  "@user_role": {
+    "description": "Role label"
+  },
+  "user_status": "حالت",
+  "@user_status": {
+    "description": "Status label"
+  },
+  "user_admin": "اډمین",
+  "@user_admin": {
+    "description": "Admin role"
+  },
+  "user_manager": "مدیر",
+  "@user_manager": {
+    "description": "Manager role"
+  },
+  "user_cashier": "صندوقدار",
+  "@user_cashier": {
+    "description": "Cashier role"
+  },
+  "user_accountant": "حسابدار",
+  "@user_accountant": {
+    "description": "Accountant role"
+  },
+  "user_active": "فعال",
+  "@user_active": {
+    "description": "Active status"
+  },
+  "user_inactive": "غیر فعال",
+  "@user_inactive": {
+    "description": "Inactive status"
+  },
+  "user_suspended": "ځنډول شوی",
+  "@user_suspended": {
+    "description": "Suspended status"
+  },
+  "user_edit": "کارن سمول",
+  "@user_edit": {
+    "description": "Edit user button"
+  },
+  "user_delete": "کارن ړنګول",
+  "@user_delete": {
+    "description": "Delete user button"
+  },
+  "user_add": "کارن زیاتول",
+  "@user_add": {
+    "description": "Add user button"
+  },
+  "user_noUsers": "کوم کارن ونه موندل شو",
+  "@user_noUsers": {
+    "description": "No users found"
+  },
+  "user_createdAt": "د جوړېدو نېټه",
+  "@user_createdAt": {
+    "description": "Creation date label"
+  },
+  "user_syncStatus": "د همغږي حالت",
+  "@user_syncStatus": {
+    "description": "Sync status label"
+  },
+  "user_pending": "په تمه",
+  "@user_pending": {
+    "description": "Pending sync status"
+  },
+  "user_synced": "همغږي شوی",
+  "@user_synced": {
+    "description": "Synced status"
+  },
+  "user_conflict": "ټکر",
+  "@user_conflict": {
+    "description": "Conflict status"
+  },
+  "user_details": "د کارن توضیحات",
+  "@user_details": {
+    "description": "User details label"
+  },
+  "val_required": "دا فیلډ اړین دی.",
+  "@val_required": {
+    "description": "Required field validation message"
+  },
+  "val_invalidEmail": "سم برېښنالیک ادرس دننه کړئ.",
+  "@val_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "val_passwordTooShort": "پټنوم باید لږ تر لږه ۶ توري وي.",
+  "@val_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "val_passwordsDoNotMatch": "پټنومونه سره نه تطابق کوي.",
+  "@val_passwordsDoNotMatch": {
+    "description": "Passwords do not match validation message"
+  },
+  "val_invalidPhone": "د تلیفون سمه شمېره دننه کړئ.",
+  "@val_invalidPhone": {
+    "description": "Invalid phone number validation message"
+  },
+  "val_mustBeNumber": "دا فیلډ باید یو عدد وي.",
+  "@val_mustBeNumber": {
+    "description": "Must be a number validation message"
+  },
+  "val_minLength": "باید لږ تر لږه {min} توري وي.",
+  "@val_minLength": {
+    "description": "Minimum length validation message",
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "val_maxLength": "باید ډېر تر ډېره {max} توري وي.",
+  "@val_maxLength": {
+    "description": "Maximum length validation message",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+    "common_items": "توکي",
+  "@common_items": {
+    "description": "د 'توکو' لپاره عمومي لیبل (جمع) د شمېرو په حسابونو کې."
+  },
+  "common_noItemsFound": "هیچ توکی ونه موندل شو",
+  "@common_noItemsFound": {
+    "description": "پیغام کله چې لیست خالي وي."
+  },
+  "common_searchHint": "د نوم یا شمېرې له مخې لټون…",
+  "@common_searchHint": {
+    "description": "د لټون په برخو کې لارښود متن."
+  },
+  "common_loading": "پورته کېږي…",
+  "@common_loading": {
+    "description": "د معلوماتو بارولو اشاره."
+  },
+  "common_invoice": "فاکتور",
+  "@common_invoice": {
+    "description": "د فاکتور سند لپاره عمومي لیبل."
+  },
+  "bal_totalDebt": "د پور ټولیزه اندازه",
+  "@bal_totalDebt": {
+    "description": "د پور ټولیزې اندازې لپاره سرلیک د توازن راپورونو کې."
+  },
+  "bal_customerCount": "د پیرودونکو شمېر",
+  "@bal_customerCount": {
+    "description": "د پیرودونکو شمېر میټریک لپاره لیبل."
+  },
+  "bal_highestDebt": "ترټولو لوی پور",
+  "@bal_highestDebt": {
+    "description": "د ترټولو لوی انفرادي پور لپاره لیبل."
+  },
+  "bal_balanceSummaryByCurrency": "د حساب لنډیز د ارز له مخې",
+  "@bal_balanceSummaryByCurrency": {
+    "description": "د ارز له مخې د پاتې شونو ماتولو لپاره سرلیک."
+  },
+  "sub_subscriptionPlans": "د اشتراک پلنونه",
+  "@sub_subscriptionPlans": {
+    "description": "Subscription plans page title"
+  },
+  "sub_chooseRightPlan": "خپل تجارت لپاره سم پلن وټاکئ",
+  "@sub_chooseRightPlan": {
+    "description": "Subtitle for subscription plans page"
+  },
+  "sub_upgradeDowngrade": "هر وخت چې غواړئ لوړ یا ټیټ کړئ",
+  "@sub_upgradeDowngrade": {
+    "description": "Description about plan flexibility"
+  },
+  "sub_monthly": "ماهانه",
+  "@sub_monthly": {
+    "description": "Monthly billing cycle label"
+  },
+  "sub_annual": "کالانه",
+  "@sub_annual": {
+    "description": "Annual billing cycle label"
+  },
+  "sub_save": "سپارل",
+  "@sub_save": {
+    "description": "Save badge for annual billing"
+  },
+  "sub_popular": "مشهور",
+  "@sub_popular": {
+    "description": "Popular plan badge"
+  },
+  "sub_current": "اوسنی",
+  "@sub_current": {
+    "description": "Current plan badge"
+  },
+  "sub_selectPlan": "پلن وټاکئ",
+  "@sub_selectPlan": {
+    "description": "Select plan button"
+  },
+  "sub_currentPlan": "اوسنی پلن",
+  "@sub_currentPlan": {
+    "description": "Current plan button label"
+  },
+  "sub_customPricing": "دودیز قیمت",
+  "@sub_customPricing": {
+    "description": "Custom pricing label for enterprise"
+  },
+  "sub_recommendedFor": "ښه لپاره:",
+  "@sub_recommendedFor": {
+    "description": "Recommended for section label"
+  },
+  "sub_featureComparison": "د ځانګړتیاوو پرتله",
+  "@sub_featureComparison": {
+    "description": "Feature comparison table title"
+  },
+  "sub_feature": "ځانګړتیا",
+  "@sub_feature": {
+    "description": "Feature column header in comparison table"
+  },
+  "sub_comparePlans": "ټول پلنونه پرتله کړئ",
+  "@sub_comparePlans": {
+    "description": "Compare plans button label"
+  },
+  "sub_hideComparison": "پرتنه پټول",
+  "@sub_hideComparison": {
+    "description": "Hide comparison button label"
+  },
+
+  "sub_plan": "پلن",
+  "@sub_plan": {
+    "description": "Plan label in payment dialog"
+  },
+  "sub_billing": "صورت حساب",
+  "@sub_billing": {
+    "description": "Billing label in payment dialog"
+  },
+  "sub_price": "قیمت",
+  "@sub_price": {
+    "description": "Price label in payment dialog"
+  },
+  "sub_paymentUrlMessage": "د تادیې لینک به په تولیدي چاپ کې پرانیږي.",
+  "@sub_paymentUrlMessage": {
+    "description": "Payment URL message in dialog"
+  },
+  "sub_close": "بندول",
+  "@sub_close": {
+    "description": "Close button"
+  },
+  "sub_enterpriseContact": "د سازماني پلنونو لپاره، د دودیز قیمتونو او پیاده کولو لپاره خپل پلورونو ټیم سره اړیکه ونیسئ.",
+  "@sub_enterpriseContact": {
+    "description": "Enterprise contact dialog message"
+  },
+  "sub_planFree": "رایگان",
+  "@sub_planFree": {
+    "description": "Free plan name"
+  },
+  "sub_planBasic": "بنیادي",
+  "@sub_planBasic": {
+    "description": "Basic plan name"
+  },
+  "sub_planPro": "پیشه یی",
+  "@sub_planPro": {
+    "description": "Pro plan name"
+  },
+  "sub_planBusiness": "تجارتی",
+  "@sub_planBusiness": {
+    "description": "Business plan name"
+  },
+  "sub_planEnterprise": "سازماني",
+  "@sub_planEnterprise": {
+    "description": "Enterprise plan name"
+  },
+  "sub_alreadyActivePlan": "تاسو د دې پلن لپاره فعله اشتراک لرئ",
+  "@sub_alreadyActivePlan": {
+    "description": "Message when user tries to buy their current active plan"
+  },
+  "sub_paymentInitiated": "پرداخت په بریکه توګ پیل شوی",
+  "@sub_paymentInitiated": {
+    "description": "Success message when payment is initiated"
+  },
+  "sub_paymentFailed": "پرداخت ناکام شو",
+  "@sub_paymentFailed": {
+    "description": "Payment failed message"
+  },
+  "sub_paymentCancelled": "پرداخت لغه شو یا ناکام شو",
+  "@sub_paymentCancelled": {
+    "description": "Payment cancelled message"
+  },
+  "sub_confirmPlanTitle": "خپل پلن تایید کړئ",
+  "@sub_confirmPlanTitle": {
+    "description": "Confirmation dialog title when selecting a plan"
+  },
+  "sub_confirmPlanMessagePart1": "تاسو پلن",
+  "@sub_confirmPlanMessagePart1": {
+    "description": "First part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart2": "د قیمت سره غوره کړی",
+  "@sub_confirmPlanMessagePart2": {
+    "description": "Second part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart3": "ایا غواړئ په تادیه دوام ورکړئ؟",
+  "@sub_confirmPlanMessagePart3": {
+    "description": "Third part of confirmation message"
+  },
+  "sub_proceed": "د تادیې ته دوام ورکړئ",
+  "@sub_proceed": {
+    "description": "Proceed to payment button in confirmation dialog"
+  },
+  "sub_processing": "په پروسس کې...",
+  "@sub_processing": {
+    "description": "Processing text shown during payment session creation"
+  },
+  "sub_discountPercentage": "{percent}% تخفیف",
+  "@sub_discountPercentage": {
+    "description": "Discount percentage label",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_savePerYear": "په کال کې {amount} سپارل",
+  "@sub_savePerYear": {
+    "description": "Annual savings message with amount placeholder",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_perMonth": "/ماه",
+  "@sub_perMonth": {
+    "description": "Per month price suffix"
+  },
+  "sub_perYear": "/کال",
+  "@sub_perYear": {
+    "description": "Per year price suffix"
+  },
+  "sub_featureCustomerManagement": "د پیرودونکو مدیریت",
+  "@sub_featureCustomerManagement": {
+    "description": "Feature: Customer Management"
+  },
+  "sub_featureSupplierManagement": "د تامینونکو مدیریت",
+  "@sub_featureSupplierManagement": {
+    "description": "Feature: Supplier Management"
+  },
+  "sub_featureProductManagement": "د محصولاتو مدیریت",
+  "@sub_featureProductManagement": {
+    "description": "Feature: Product Management"
+  },
+  "sub_featureInventory": "موجودی",
+  "@sub_featureInventory": {
+    "description": "Feature: Inventory"
+  },
+  "sub_featureSales": "پلورونه",
+  "@sub_featureSales": {
+    "description": "Feature: Sales"
+  },
+  "sub_featurePurchases": "پیرودونه",
+  "@sub_featurePurchases": {
+    "description": "Feature: Purchases"
+  },
+  "sub_featurePayments": "تادیات",
+  "@sub_featurePayments": {
+    "description": "Feature: Payments"
+  },
+  "sub_featureReceives": "ترلاسه کول",
+  "@sub_featureReceives": {
+    "description": "Feature: Receives"
+  },
+  "sub_featureExpenses": "لګښتونه",
+  "@sub_featureExpenses": {
+    "description": "Feature: Expenses"
+  },
+  "sub_featureCustomerLedger": "د پیرودونک لړ",
+  "@sub_featureCustomerLedger": {
+    "description": "Feature: Customer Ledger"
+  },
+  "sub_featureSupplierLedger": "د تامینونک لړ",
+  "@sub_featureSupplierLedger": {
+    "description": "Feature: Supplier Ledger"
+  },
+  "sub_featureDebtors": "پوروړي",
+  "@sub_featureDebtors": {
+    "description": "Feature: Debtors"
+  },
+  "sub_featureCreditors": "طلبګران",
+  "@sub_featureCreditors": {
+    "description": "Feature: Creditors"
+  },
+  "sub_featureMultiCurrency": "څو ارزه",
+  "@sub_featureMultiCurrency": {
+    "description": "Feature: Multi-Currency"
+  },
+  "sub_featureBarcode": "بارکوډ",
+  "@sub_featureBarcode": {
+    "description": "Feature: Barcode"
+  },
+  "sub_featureAdvancedReports": "پرمختللې راپورونه",
+  "@sub_featureAdvancedReports": {
+    "description": "Feature: Advanced Reports"
+  },
+  "sub_featureMobileApplication": "موبایل اپلیکیشن",
+  "@sub_featureMobileApplication": {
+    "description": "Feature: Mobile Application"
+  },
+  "sub_featureSynchronization": "همغږي کول",
+  "@sub_featureSynchronization": {
+    "description": "Feature: Synchronization"
+  },
+  "sub_featureMultipleUsers": "څو کارن",
+  "@sub_featureMultipleUsers": {
+    "description": "Feature: Multiple Users"
+  },
+  "sub_featureRolesPermissions": "رولونه او واکونه",
+  "@sub_featureRolesPermissions": {
+    "description": "Feature: Roles & Permissions"
+  },
+  "sub_featureMultipleBranches": "څو څانګې",
+  "@sub_featureMultipleBranches": {
+    "description": "Feature: Multiple Branches"
+  },
+  "sub_featureAutomatedBackup": "خپلکار بیک اپ",
+  "@sub_featureAutomatedBackup": {
+    "description": "Feature: Automated Backup"
+  },
+  "sub_featureApiIntegration": "API یوځای کول",
+  "@sub_featureApiIntegration": {
+    "description": "Feature: API Integration"
+  },
+  "sub_featureCustomDevelopment": "دودیز پراختیا",
+  "@sub_featureCustomDevelopment": {
+    "description": "Feature: Custom Development"
+  },
+  "sub_featurePrioritySupport": "لومړیتوب لرونکی ملاتړ",
+  "@sub_featurePrioritySupport": {
+    "description": "Feature: Priority Support"
+  },
+  "sub_featureDedicatedSupport": "ځانګړی ملاتړ",
+  "@sub_featureDedicatedSupport": {
+    "description": "Feature: Dedicated Support"
+  },
+  "sub_valueBasic": "بنسټیز",
+  "@sub_valueBasic": {
+    "description": "Feature value: Basic"
+  },
+  "sub_valueAdvanced": "پرمختللی",
+  "@sub_valueAdvanced": {
+    "description": "Feature value: Advanced"
+  },
+  "sub_valueCustom": "دودیز",
+  "@sub_valueCustom": {
+    "description": "Feature value: Custom"
+  },
+  "sub_valueLimited": "محدود",
+  "@sub_valueLimited": {
+    "description": "Feature value: Limited"
+  },
+  "bal_highest": "ترټولو زیات",
+  "@bal_highest": {
+    "description": "لنډ لیبل د لنډیز ترټولو لوړې ارزښت لپاره."
+  },
+  "bal_totalByCurrency": "ټولیز مجموعه د ارز له مخې",
+  "@bal_totalByCurrency": {
+    "description": "د ارز له مخې د مجموعو د ډلبندۍ لپاره سرلیک."
+  },
+  "common_noCreditorsFound": "هیچ غوښتونکی ونه موندل شو",
+  "@common_noCreditorsFound": {
+    "description": "د غوښتونکو لیست لپاره خالي حالت پیغام."
+  },
+  "creditors_emptySub": "هغه پیرودونکي چې پور ورته لرو دلته ښودل کیږي.",
+  "@creditors_emptySub": {
+    "description": "د غوښتونکو لیست تشریح کولو فرعي سرلیک."
+  },
+  "common_noDebtorsFound": "هیچ پوروړی ونه موندل شو",
+  "@common_noDebtorsFound": {
+    "description": "د پوروړیو لیست لپاره خالي حالت پیغام."
+  },
+  "debtors_emptySub": "هغه پیرودونکي چې پور لري دلته ښودل کیږي.",
+  "@debtors_emptySub": {
+    "description": "د پوروړیو لیست تشریح کولو فرعي سرلیک."
+  },
+  "cus_searchInvoices": "په فاکتورونو کې لټون…",
+  "@cus_searchInvoices": {
+    "description": "د پیرودونکي تفصیلي پاڼه کې د فاکتورونو د لټون لپاره لارښود متن."
+  },
+
+  "common_fillRequiredFields": "مهرباني وکړئ ټول اړین ساحې ډک کړئ.",
+"@common_fillRequiredFields": {
+  "description": "د فورم د اعتبار ناکامۍ په وخت کې عمومي پیغام."
+},
+"exp_dateRequired": "مهرباني وکړئ یوه نېټه وټاکئ.",
+"@exp_dateRequired": {
+  "description": "د نېټې انتخاب لپاره د اعتبار تېروتنه."
+},
+"exp_deleteConfirmation": "آیا د لګښت فاکتور #{invoice} ړنګ شي؟",
+"@exp_deleteConfirmation": {
+  "description": "د فاکتور شمېرې سره د ړنګولو تایید ډیالوګ.",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"exp_filterByEmployee": "د کارمند له مخې فلتر",
+"@exp_filterByEmployee": {
+  "description": "د کارمند فلتر لپاره لارښود متن."
+},
+"exp_filterByCurrency": "د ارز له مخې فلتر",
+"@exp_filterByCurrency": {
+  "description": "د ارز فلتر لپاره لارښود متن."
+},
+"jour_currencyLabel": "ارز:",
+"@jour_currencyLabel": {
+  "description": "د ارز غورځونې لپاره لیبل د ژورنال لنډیز کارت کې."
+},
+"jour_allCurrencies": "ټول ارزونه",
+"@jour_allCurrencies": {
+  "description": "د ټولو ارزونو د ښودلو اختیار."
+},
+"jour_totalInvoices": "د فاکتورونو مجموعه",
+"@jour_totalInvoices": {
+  "description": "د ټولو فاکتورونو لپاره لنډیز لیبل."
+},
+"jour_count": "شمېر",
+"@jour_count": {
+  "description": "د توکو شمېر لپاره لنډیز."
+},
+"jour_emptyReceive": "ترلاسه کول نشته",
+"@jour_emptyReceive": {
+  "description": "د ترلاسه کولو ټب لپاره خالي حالت سرلیک."
+},
+"jour_emptyReceiveSub": "د ترلاسه کولو معاملې به دلته ښودل کیږي.",
+"@jour_emptyReceiveSub": {
+  "description": "د ترلاسه کولو ټب لپاره خالي حالت فرعي سرلیک."
+},
+"jour_emptyPayment": "تادیه نشته",
+"@jour_emptyPayment": {
+  "description": "د تادیې ټب لپاره خالي حالت سرلیک."
+},
+"jour_emptyPaymentSub": "د تادیې معاملې به دلته ښودل کیږي.",
+"@jour_emptyPaymentSub": {
+  "description": "د تادیې ټب لپاره خالي حالت فرعي سرلیک."
+},
+"jour_emptySale": "پلور نشته",
+"@jour_emptySale": {
+  "description": "د پلور ټب لپاره خالي حالت سرلیک."
+},
+"jour_emptySaleSub": "د پلور معاملې به دلته ښودل کیږي.",
+"@jour_emptySaleSub": {
+  "description": "د پلور ټب لپاره خالي حالت فرعي سرلیک."
+},
+"jour_emptyPurchase": "پیرود نشته",
+"@jour_emptyPurchase": {
+  "description": "د پیرود ټب لپاره خالي حالت سرلیک."
+},
+"jour_emptyPurchaseSub": "د پیرود معاملې به دلته ښودل کیږي.",
+"@jour_emptyPurchaseSub": {
+  "description": "د پیرود ټب لپاره خالي حالت فرعي سرلیک."
+},
+"jour_emptyExpense": "لګښت نشته",
+"@jour_emptyExpense": {
+  "description": "د لګښت ټب لپاره خالي حالت سرلیک."
+},
+"jour_emptyExpenseSub": "د لګښت معاملې به دلته ښودل کیږي.",
+"@jour_emptyExpenseSub": {
+  "description": "د لګښت ټب لپاره خالي حالت فرعي سرلیک."
+},
+"jour_emptyDefault": "تر اوسه معامله نشته",
+"@jour_emptyDefault": {
+  "description": "ډیفالټ خالي حالت سرلیک."
+},
+"jour_emptyDefaultSub": "ټول فعالیت به دلته ښودل کیږي.",
+"@jour_emptyDefaultSub": {
+  "description": "ډیفالټ خالي حالت فرعي سرلیک."
+},
+"jour_filterByCurrency": "د ارز له مخې فلتر",
+"@jour_filterByCurrency": {
+  "description": "د ارز فلتر لپاره لارښود متن."
+},
+"unit_selectUnitTitle": "واحد انتخاب کړئ",
+"@unit_selectUnitTitle": {
+  "description": "Title for unit selection dialog"
+},
+"unit_changeUnitTitle": "د محصول واحد بدلول",
+"@unit_changeUnitTitle": {
+  "description": "Title for unit change confirmation"
+},
+"unit_changeUnitConfirmation": "ایا تاسو ډاډه یاست چې غواړئ د محصول واحد له",
+"@unit_changeUnitConfirmation": {
+  "description": "Unit change confirmation text"
+},
+"inv_changeUnitPriceTitle": "د واحد قیمت بدلول",
+"@inv_changeUnitPriceTitle": {
+  "description": "Title for price change confirmation"
+},
+"inv_changeUnitPriceConfirmation": "ایا تاسو ډاډه یاست چې غواړئ د واحد قیمت بدل کړئ؟",
+"@inv_changeUnitPriceConfirmation": {
+  "description": "Price change confirmation text"
+},
+"common_yes": "هو",
+"@common_yes": {
+  "description": "Affirmative button"
+},
+"common_no": "نه",
+"@common_no": {
+  "description": "Negative button"
+},
+"common_none": "هیچ",
+"@common_none": {
+  "description": "Option for no selection"
+},
+"common_optional": "اختیاري",
+"@common_optional": {
+  "description": "Indicates optional field"
+},
+"jour_deleteInvoice": "فاکتور ړنګول",
+"@jour_deleteInvoice": {
+  "description": "Delete dialog title"
+},
+"jour_deleteConfirmation": "ایا تاسو ډاډه یاست چې غواړئ فاکتور #{invoice} ړنګ کړئ؟ دا عمل بیرته نه راګرځي.",
+"@jour_deleteConfirmation": {
+  "description": "Delete confirmation message with invoice number placeholder",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"jour_editJournalEntry": "د ژورنال ننوتل سمول",
+"@jour_editJournalEntry": {
+  "description": "Form title for editing"
+},
+"jour_newJournalEntry": "نوی ژورنال ننوتل",
+"@jour_newJournalEntry": {
+  "description": "Form title for creating"
+},
+"jour_invoiceType": "د فاکتور ډول",
+"@jour_invoiceType": {
+  "description": "Dropdown label"
+},
+"jour_transactionType": "د معاملې ډول",
+"@jour_transactionType": {
+  "description": "Dropdown label"
+},
+"jour_receiverType": "د ترلاسه کوونکي ډول",
+"@jour_receiverType": {
+  "description": "Dropdown label"
+},
+"jour_previousBalance": "پخوانی پاتې",
+"@jour_previousBalance": {
+  "description": "Input field label"
+},
+"pro_profit": "ګټه",
+"@pro_profit": {
+  "description": "Profit label"
+},
+"pro_currencyNotice": "د محصول قیمت: {productCurr} | فاکتور: {invoiceCurr}",
+"@pro_currencyNotice": {
+  "description": "Cross-currency notice with placeholders",
+  "placeholders": {
+    "productCurr": {
+      "type": "String"
+    },
+    "invoiceCurr": {
+      "type": "String"
+    }
+  }
+},
+"jour_currencyOfInvoice": "د دې فاکتور ارز: {currCode}",
+"@jour_currencyOfInvoice": {
+  "description": "د فاکتور ارز ښودونکی لیبل (غیر بنسټیز)",
+  "placeholders": {
+    "currCode": {
+      "type": "String"
+    }
+  }
+},
+"jour_currencyOfInvoiceBase": "د دې فاکتور ارز: {currCode} (بنسټیز ارز)",
+"@jour_currencyOfInvoiceBase": {
+  "description": "د فاکتور ارز ښودونکی لیبل کله چې بنسټیز وي",
+  "placeholders": {
+    "currCode": {
+      "type": "String"
+    }
+  }
+},
+"jour_loadingProducts": "محصولات پورته کیږي...",
+"@jour_loadingProducts": {
+  "description": "د محصولاتو لیست د بارولو متن"
+},
+"jour_products": "محصولات",
+"@jour_products": {
+  "description": "د محصولاتو لیست سرلیک"
+},
+"jour_noProductsFound": "هیچ محصول ونه موندل شو",
+"@jour_noProductsFound": {
+  "description": "د محصولاتو لیست خالي حالت"
+},
+"jour_quickActions": "چټک اقدامات",
+"@jour_quickActions": {
+  "description": "د چټکو کړنو تڼیو برخې سرلیک"
+},
+"gen_from": "له نېټې",
+"@gen_from": {
+  "description": "د له نېټې لیبل"
+},
+"gen_to": "تر نېټې",
+"@gen_to": {
+  "description": "د تر نېټې لیبل"
+},
+"gen_periodReport": "د دورې راپور",
+"@gen_periodReport": {
+  "description": "د دورې راپور برخې سرلیک"
+},
+"gen_period": "بازه",
+"@gen_period": {
+  "description": "د بازې لیبل"
+},
+"gen_separateCurrencyReport": "د هر ارز لپاره جلا راپور",
+"@gen_separateCurrencyReport": {
+  "description": "د ارز ویش ښودونکی فرعي سرلیک"
+},
+"gen_netCash": "خالص نقد",
+"@gen_netCash": {
+  "description": "د خالص نقدي پاتې لیبل"
+},
+"gen_receivables": "د خلکو پورونه",
+"@gen_receivables": {
+  "description": "د غوښتنو لیبل"
+},
+"gen_currentInventory": "اوسنی موجودي",
+"@gen_currentInventory": {
+  "description": "د اوسني موجودي ارزښت لیبل"
+},
+"gen_fixedAssets": "ثابت توکي",
+"@gen_fixedAssets": {
+  "description": "د ثابت شتمنیو لیبل"
+},
+"gen_totalAssets": "د شتمنیو مجموعه",
+"@gen_totalAssets": {
+  "description": "د شتمنیو مجموعې لیبل"
+},
+"gen_claimsFromPeople": "د خلکو غوښتنې",
+"@gen_claimsFromPeople": {
+  "description": "د خلکو غوښتنو لیبل"
+},
+"gen_totalLiabilities": "د پورونو مجموعه",
+"@gen_totalLiabilities": {
+  "description": "د پورونو مجموعې لیبل"
+},
+"gen_remainingAfterLiabilities": "د پورونو له کسر وروسته پاتې",
+"@gen_remainingAfterLiabilities": {
+  "description": "د پاتې مانده لیبل"
+},
+"gen_timePeriod": "وختيازه",
+"@gen_timePeriod": {
+  "description": "د وخت بازې فلتر برخې سرلیک"
+},
+"gen_orCustomDate": "یا دلخواه نېټه",
+"@gen_orCustomDate": {
+  "description": "د دلخواه نېټې اختیار لیبل"
+},
+"gen_currencyType": "د ارز ډول",
+"@gen_currencyType": {
+  "description": "د ارز ډول فلتر برخې سرلیک"
+},
+"gen_netProfitPeriod": "د دورې خالص ګټه",
+"@gen_netProfitPeriod": {
+  "description": "د خالص ګټې بینر لیبل"
+},
+"gen_netLossPeriod": "د دورې خالص تاوان",
+"@gen_netLossPeriod": {
+  "description": "د خالص تاوان بینر لیبل"
+},
+"gen_receivableBalance": "ترلاسه کیدونکی پاتې",
+"@gen_receivableBalance": {
+  "description": "د ترلاسه کیدونکي پاتې KPI لیبل"
+},
+"gen_payableBalance": "د تادیه وړ پاتې",
+"@gen_payableBalance": {
+  "description": "د تادیه وړ پاتې KPI لیبل"
+},
+"gen_noDataForSelection": "د انتخاب شوي وخت بازې او ارز لپاره معلومات ونه موندل شول.",
+"@gen_noDataForSelection": {
+  "description": "خالي حالت پیغام کله چې معلومات د فلترونو سره سمون نه خوري"
+},"pay_selectCustomer": "پیرودونکی انتخاب کړئ",
+"@pay_selectCustomer": {
+  "description": "د تادیې فورم کې د پیرودونکي غورځونې لپاره لارښود متن"
+},
+"pay_customerSelected": "پیرودونکی (غوره شوی)",
+"@pay_customerSelected": {
+  "description": "کله چې پیرودونکی تړل شوی / غوره شوی وي لیبل"
+},
+"pay_deleteConfirmation": "آیا تادیه #{invoice} ړنګ شي؟",
+"@pay_deleteConfirmation": {
+  "description": "د فاکتور شمېرې سره د ړنګولو تایید پیغام",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"pay_filterByCustomer": "د پیرودونکي له مخې فلتر",
+"@pay_filterByCustomer": {
+  "description": "د پیرودونکي فلتر لپاره لارښود متن"
+},
+"pro_allProducts": "ټول محصولات",
+"@pro_allProducts": {
+  "description": "د فلتر اختیار لیبل"
+},
+"pro_today": "نن",
+"@pro_today": {
+  "description": "د نن لپاره د ختمیدو نیټه لیبل"
+},
+"pro_daysRemaining": "{days} ورځې",
+"@pro_daysRemaining": {
+  "description": "پاتې ورځې د ځای نیونکي سره",
+  "placeholders": {
+    "days": {
+      "type": "int"
+    }
+  }
+},
+"pro_itemsCount": "{count} توکي",
+"@pro_itemsCount": {
+  "description": "د پایلو شمېر",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"pro_noProductsFound": "هیچ محصول ونه موندل شو",
+"@pro_noProductsFound": {
+  "description": "د ټولو محصولاتو لپاره خالي حالت"
+},
+"pro_noExpiredProducts": "هیچ ختم شوی محصول نشته",
+"@pro_noExpiredProducts": {
+  "description": "د ختم شویو لپاره خالي حالت"
+},
+"pro_noExpiringSoonProducts": "هیچ محصول نږدې ختمیدونکی نشته",
+"@pro_noExpiringSoonProducts": {
+  "description": "د نږدې ختمیدونکو لپاره خالي حالت"
+},
+"pro_allStockHealthy": "ټول موجودیتونه په روغ حالت کې دي",
+"@pro_allStockHealthy": {
+  "description": "د کم موجودیت لپاره خالي حالت"
+},
+"pro_stockSummary": "د موجودیت لنډیز",
+"@pro_stockSummary": {
+  "description": "د تاریخچې پاڼې سرلیک"
+},
+"pro_netChange": "خالص بدلون",
+"@pro_netChange": {
+  "description": "د لنډیز قطار لیبل"
+},
+"pro_currentStock": "اوسنی موجودیت",
+"@pro_currentStock": {
+  "description": "د موجودیت لیبل"
+},
+"pro_productDetails": "د محصول تفصیلات",
+"@pro_productDetails": {
+  "description": "د برخې سرلیک"
+},
+"pro_noCategory": "بې کټګورۍ",
+"@pro_noCategory": {
+  "description": "کله چې کټګوري نشته"
+},
+"pro_loadingHistoryFailed": "د تاریخچې پورته کول ناکام شول",
+"@pro_loadingHistoryFailed": {
+  "description": "د تېروتنې پیغام"
+},
+"pro_stockFormulaNote": "موجودیت = لومړنی موجودیت + پیرود − پلور.",
+"@pro_stockFormulaNote": {
+  "description": "د معلوماتو یادښت"
+},
+"pro_statusActive": "فعال",
+"@pro_statusActive": {
+  "description": "د حالت لیبل"
+},
+"pro_statusInactive": "غیرفعال",
+"@pro_statusInactive": {
+  "description": "د حالت لیبل"
+},
+"pro_statusExpired": "ختم شوی",
+"@pro_statusExpired": {
+  "description": "د حالت لیبل"
+},
+"pro_addProduct": "محصول زیات کړئ",
+"@pro_addProduct": {
+  "description": "د زیاتولو فورم سرلیک"
+},
+"pro_editProduct": "محصول سمول",
+"@pro_editProduct": {
+  "description": "د سمولو فورم سرلیک"
+},
+"pro_basicInformation": "بنیادي معلومات",
+"@pro_basicInformation": {
+  "description": "د برخې سرلیک"
+},
+"pro_pricingStock": "نرخ او موجودیت",
+"@pro_pricingStock": {
+  "description": "د برخې سرلیک"
+},
+"pro_additionalInformation": "اضافي معلومات",
+"@pro_additionalInformation": {
+  "description": "د برخې سرلیک"
+},
+"pro_slug": "د محصول پېژند (Slug)",
+"@pro_slug": {
+  "description": "د ساحې لیبل"
+},
+
+"pro_salePrice": "د پلور نرخ",
+"@pro_salePrice": {
+  "description": "د تفصیلاتو لیبل"
+},
+"pro_purchasePrice": "د پیرود نرخ (لګښت)",
+"@pro_purchasePrice": {
+  "description": "د تفصیلاتو لیبل"
+},
+"pro_priceLabel": "نرخ:",
+"@pro_priceLabel": {
+  "description": "د کارت لیبل"
+},
+"pro_expireDateLabel": "ختمیدنه:",
+"@pro_expireDateLabel": {
+  "description": "د کارت لیبل"
+},
+"pro_createdAt": "د ثبت نیټه",
+"@pro_createdAt": {
+  "description": "د تفصیلاتو لیبل"
+},
+"pro_updatedAt": "وروستی تازه کول",
+"@pro_updatedAt": {
+  "description": "د تفصیلاتو لیبل"
+},
+"pur_purchasedItems": "پیرود شوي توکي",
+"@pur_purchasedItems": {
+  "description": "د اپ بار سرلیک"
+},
+"pur_summaryTab": "لنډیز",
+"@pur_summaryTab": {
+  "description": "د ټب لیبل"
+},
+"pur_historyTab": "تاریخچه",
+"@pur_historyTab": {
+  "description": "د ټب لیبل"
+},
+"pur_currencyLabel": "ارز:",
+"@pur_currencyLabel": {
+  "description": "د ارز غورځونې لیبل"
+},
+"pur_searchHint": "د محصول یا فاکتور شمېرې لټون…",
+"@pur_searchHint": {
+  "description": "د لټون لارښود متن"
+},
+"pur_selectCurrencyHint": "د ټولیزو مجموعو لیدلو لپاره یو ارز وټاکئ",
+"@pur_selectCurrencyHint": {
+  "description": "کله چې ارز ونه ټاکل شي لارښود"
+},
+"pur_totalSpend": "ټول لګښت",
+"@pur_totalSpend": {
+  "description": "د KPI لیبل"
+},
+"pur_inventoryValue": "د موجودیت ارزښت",
+"@pur_inventoryValue": {
+  "description": "د KPI لیبل"
+},
+"pur_totalSpendShort": "لګښت",
+"@pur_totalSpendShort": {
+  "description": "لنډ نښه لیبل"
+},
+"pur_inventoryValueShort": "موجودیت",
+"@pur_inventoryValueShort": {
+  "description": "لنډ نښه لیبل"
+},
+"pur_sortBy": "ترتیب:",
+"@pur_sortBy": {
+  "description": "د ترتیب لیبل"
+},
+"pur_sortName": "نوم",
+"@pur_sortName": {
+  "description": "د ترتیب ساحه"
+},
+"pur_sortQty": "شمېر",
+"@pur_sortQty": {
+  "description": "د ترتیب ساحه"
+},
+"pur_sortSpend": "لګښت",
+"@pur_sortSpend": {
+  "description": "د ترتیب ساحه"
+},
+"pur_transactionCount": "{count} پیرود",
+"@pur_transactionCount": {
+  "description": "کوچنی نښه د ځای نیونکي سره",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"pur_transactionsShort": "معاملې",
+"@pur_transactionsShort": {
+  "description": "لنډ احصایوي لیبل"
+},
+"pur_totalPurchased": "ټول پیرود شوي",
+"@pur_totalPurchased": {
+  "description": "احصایوي لیبل"
+},
+"pur_noPurchasesYet": "تر اوسه محصول نه دی پیرودل شوی",
+"@pur_noPurchasesYet": {
+  "description": "خالي حالت"
+},
+"pur_noPurchaseHistory": "د پیرود تاریخچه ونه موندل شوه",
+"@pur_noPurchaseHistory": {
+  "description": "خالي حالت"
+},
+"pur_noHistoryForProduct": "د دې محصول لپاره د پیرود تاریخچه نشته",
+"@pur_noHistoryForProduct": {
+  "description": "خالي حالت"
+},
+"pur_invoiceLabel": "فاکتور {id}",
+"@pur_invoiceLabel": {
+  "description": "د فاکتور لیبل د ځای نیونکي سره",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"pur_purchaseHistory": "د پیرود تاریخچه",
+"@pur_purchaseHistory": {
+  "description": "د پاڼې سرلیک"
+},
+"pur_loadingFailed": "پورته کول ناکام شول",
+"@pur_loadingFailed": {
+  "description": "د تېروتنې پیغام"
+},
+"sale_soldItems": "پلورل شوي توکي",
+"@sale_soldItems": {
+  "description": "د اپ بار سرلیک"
+},
+"sale_summaryTab": "لنډیز",
+"@sale_summaryTab": {
+  "description": "د ټب لیبل"
+},
+"sale_historyTab": "تاریخچه",
+"@sale_historyTab": {
+  "description": "د ټب لیبل"
+},
+"sale_currencyLabel": "ارز:",
+"@sale_currencyLabel": {
+  "description": "د ارز غورځونې لیبل"
+},
+"sale_searchHint": "د محصول یا فاکتور شمېرې لټون…",
+"@sale_searchHint": {
+  "description": "د لټون لارښود متن"
+},
+"sale_selectCurrencyHint": "د ټولیزو مجموعو لیدلو لپاره یو ارز وټاکئ",
+"@sale_selectCurrencyHint": {
+  "description": "کله چې ارز ونه ټاکل شي لارښود"
+},
+"sale_totalRevenue": "ټول عواید",
+"@sale_totalRevenue": {
+  "description": "د KPI لیبل"
+},
+"sale_totalProfit": "ټوله ګټه",
+"@sale_totalProfit": {
+  "description": "د KPI لیبل"
+},
+"sale_revenueShort": "عواید",
+"@sale_revenueShort": {
+  "description": "لنډ نښه لیبل"
+},
+"sale_profitShort": "ګټه",
+"@sale_profitShort": {
+  "description": "لنډ نښه لیبل"
+},
+"sale_sortBy": "ترتیب:",
+"@sale_sortBy": {
+  "description": "د ترتیب لیبل"
+},
+"sale_sortName": "نوم",
+"@sale_sortName": {
+  "description": "د ترتیب ساحه"
+},
+"sale_sortQty": "شمېر",
+"@sale_sortQty": {
+  "description": "د ترتیب ساحه"
+},
+"sale_sortRevenue": "عواید",
+"@sale_sortRevenue": {
+  "description": "د ترتیب ساحه"
+},
+"sale_sortProfit": "ګټه",
+"@sale_sortProfit": {
+  "description": "د ترتیب ساحه"
+},
+"sale_transactionCount": "{count} پلور",
+"@sale_transactionCount": {
+  "description": "کوچنی نښه د ځای نیونکي سره",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"sale_transactionsShort": "معاملې",
+"@sale_transactionsShort": {
+  "description": "لنډ احصایوي لیبل"
+},
+"sale_totalSold": "ټول پلورل شوي",
+"@sale_totalSold": {
+  "description": "احصایوي لیبل"
+},
+"sale_noSalesYet": "تر اوسه محصول نه دی پلورل شوی",
+"@sale_noSalesYet": {
+  "description": "خالي حالت"
+},
+"sale_noSaleHistory": "د پلور تاریخچه ونه موندل شوه",
+"@sale_noSaleHistory": {
+  "description": "خالي حالت"
+},
+"sale_noHistoryForProduct": "د دې محصول لپاره د پلور تاریخچه نشته",
+"@sale_noHistoryForProduct": {
+  "description": "خالي حالت"
+},
+"sale_invoiceLabel": "فاکتور {id}",
+"@sale_invoiceLabel": {
+  "description": "د فاکتور لیبل د ځای نیونکي سره",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"sale_salesHistory": "د پلور تاریخچه",
+"@sale_salesHistory": {
+  "description": "د پاڼې سرلیک"
+},
+"sale_loadingFailed": "پورته کول ناکام شول",
+"@sale_loadingFailed": {
+  "description": "د تېروتنې پیغام"
+},
+"prof_tenantNotFound": "کرایه‌ونکی ونه موندل شو",
+"@prof_tenantNotFound": {
+  "description": "هغه پیغام کله چې د کرایه‌ونکي معلومات نشته"
+},
+"pur_selectCustomer": "پیرودونکی انتخاب کړئ",
+"@pur_selectCustomer": {
+  "description": "د پیرودونکي غورځونې لپاره لارښود متن"
+},
+"pur_selectCurrency": "ارز انتخاب کړئ",
+"@pur_selectCurrency": {
+  "description": "د ارز غورځونې لپاره لارښود متن"
+},
+"pur_quantityRequired": "د توکي شمېر باید له صفر څخه زیات وي.",
+"@pur_quantityRequired": {
+  "description": "د شمېر لپاره د اعتبار تېروتنه"
+},
+"pur_deleteItemTitle": "توکی ړنګ کړئ؟",
+"@pur_deleteItemTitle": {
+  "description": "د توکي ړنګولو ډیالوګ سرلیک"
+},
+"pur_deleteItemContent": "\"{productName}\" له فاکتور څخه لرې به شي.",
+"@pur_deleteItemContent": {
+  "description": "د محصول نوم سره د ډیالوګ متن",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},
+"pur_noItemsAdded": "تر اوسه توکی نه دی اضافه شوی",
+"@pur_noItemsAdded": {
+  "description": "خالي حالت پیغام"
+},
+"pur_addedSuccessfully": "په بریالیتوب سره اضافه شو",
+"@pur_addedSuccessfully": {
+  "description": "د جوړولو لپاره ټوسټ پیغام"
+},
+"pur_updatedSuccessfully": "په بریالیتوب سره تازه شو",
+"@pur_updatedSuccessfully": {
+  "description": "د تازه کولو لپاره ټوسټ پیغام"
+},
+"pur_editPurchaseItem": "د پیرود توکی سمول",
+"@pur_editPurchaseItem": {
+  "description": "د سمولو لپاره د اپ بار سرلیک"
+},
+"pur_selectProductRequired": "مهرباني وکړئ یو محصول وټاکئ.",
+"@pur_selectProductRequired": {
+  "description": "کله چې محصول ونه ټاکل شي د سنک بار پیغام"
+},
+"pur_productRequired": "د محصول انتخاب اړین دی",
+"@pur_productRequired": {
+  "description": "د محصول غورځونې لپاره د اعتبار پیغام"
+},
+"pur_invalidQuantity": "ناسم شمېر",
+"@pur_invalidQuantity": {
+  "description": "د شمېر لپاره د اعتبار پیغام"
+},
+"pur_unitCost": "د واحد لګښت",
+"@pur_unitCost": {
+  "description": "د لګښت ساحې لپاره د ځای نیونکي لیبل"
+},
+"pur_lineTotal": "د دې توکي مجموعه",
+"@pur_lineTotal": {
+  "description": "د توکي مجموعې لپاره لیبل"
+},
+"pur_saveChanges": "بدلونونه خوندي کړئ",
+"@pur_saveChanges": {
+  "description": "د سمولو تڼۍ متن"
+},
+"pur_deleteItemConfirmation": "دا توکی له فاکتور څخه لرې به شي. ایا تاسو ډاډه یاست؟",
+"@pur_deleteItemConfirmation": {
+  "description": "د ړنګولو تایید ډیالوګ متن"
+},
+"pur_filterByCustomer": "د پیرودونکي له مخې فلتر",
+"@pur_filterByCustomer": {
+  "description": "د پیرودونکي فلتر لپاره لارښود متن"
+},
+"rec_selectCustomer": "پیرودونکی انتخاب کړئ",
+"@rec_selectCustomer": {
+  "description": "د ترلاسه کولو فورم کې د پیرودونکي غورځونې لپاره لارښود متن"
+},
+"rec_customerSelected": "پیرودونکی (غوره شوی)",
+"@rec_customerSelected": {
+  "description": "کله چې پیرودونکی تړل شوی / غوره شوی وي لیبل"
+},
+"rec_amountRequired": "مبلغ باید له صفر څخه زیات وي",
+"@rec_amountRequired": {
+  "description": "د مبلغ لپاره د اعتبار تېروتنه"
+},
+"rec_saveReceived": "ترلاسه ثبت کړئ",
+"@rec_saveReceived": {
+  "description": "د جوړولو تڼۍ متن"
+},
+"rec_filterByCustomer": "د پیرودونکي له مخې فلتر",
+"@rec_filterByCustomer": {
+  "description": "د پیرودونکي فلتر لپاره لارښود متن په لیست کې"
+},
+"rec_filterByCurrency": "د ارز له مخې فلتر",
+"@rec_filterByCurrency": {
+  "description": "د ارز فلتر لپاره لارښود متن په لیست کې"
+},
+"rec_deleteConfirmation": "آیا ترلاسه #{invoice} ړنګ شي؟",
+"@rec_deleteConfirmation": {
+  "description": "د فاکتور شمېرې سره د ړنګولو تایید",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"user_role_user": "کاروونکی",
+"@user_role_user": {
+  "description": "د 'user' رول لپاره نندارې لیبل"
+},
+"user_newPasswordOptional": "نوی پټ نوم (اختیاري)",
+"@user_newPasswordOptional": {
+  "description": "د پټ نوم ساحې لپاره لارښود کله چې سمون وي"
+},
+"user_passwordRequired": "پټ نوم اړین دی",
+"@user_passwordRequired": {
+  "description": "تېروتنه کله چې پرته له پټ نوم کاروونکی جوړیږي"
+},
+"user_operationSuccess": "عملیات په بریالیتوب سره ترسره شو",
+"@user_operationSuccess": {
+  "description": "د کاروونکو عملیاتو لپاره ټوسټ پیغام"
+},
+"unit_operationSuccess": "عملیات په بریالیتوب سره ترسره شو",
+"@unit_operationSuccess": {
+  "description": "د واحدونو عملیاتو لپاره ټوسټ پیغام"
+},
+"inv_selectProductRequired": "مهرباني وکړئ یو محصول وټاکئ.",
+"@inv_selectProductRequired": {
+  "description": "کله چې محصول ونه ټاکل شي د سنک بار پیغام"
+},
+"inv_quantityRequired": "شمېر باید له صفر څخه زیات وي.",
+"@inv_quantityRequired": {
+  "description": "د ناسم شمېر لپاره سنک بار پیغام"
+},
+"inv_deleteItemTitle": "توکی ړنګ کړئ؟",
+"@inv_deleteItemTitle": {
+  "description": "د ړنګولو ډیالوګ سرلیک"
+},
+"inv_deleteItemContent": "دا توکی له فاکتور څخه لرې به شي. ایا تاسو ډاډه یاست؟",
+"@inv_deleteItemContent": {
+  "description": "د ړنګولو ډیالوګ متن"
+},
+"inv_editItem": "توکی سمول",
+"@inv_editItem": {
+  "description": "د سمولو لپاره د اپ بار سرلیک"
+},
+"inv_productRequired": "د محصول انتخاب اړین دی",
+"@inv_productRequired": {
+  "description": "د اعتبار پیغام"
+},
+"inv_invalidQuantity": "ناسم شمېر",
+"@inv_invalidQuantity": {
+  "description": "د اعتبار پیغام"
+},
+"inv_lineTotalLabel": "د دې توکي مجموعه",
+"@inv_lineTotalLabel": {
+  "description": "د توکي مجموعې نندارې لیبل"
+},
+"inv_saveChanges": "بدلونونه خوندي کړئ",
+"@inv_saveChanges": {
+  "description": "د سمولو تڼۍ متن"
+},
+"inv_updateProductPriceTitle": "د محصول قیمت تازه کول؟",
+"@inv_updateProductPriceTitle": {
+  "description": "د قیمت بدلون ډیالوګ سرلیک"
+},
+"inv_priceChangedNotice": "د دې توکي واحد قیمت بدل شوی.",
+"@inv_priceChangedNotice": {
+  "description": "د قیمت بدلون ډیالوګ خبرتیا"
+},
+"inv_oldPriceLabel": "مخکې",
+"@inv_oldPriceLabel": {
+  "description": "د زاړه قیمت لیبل"
+},
+"inv_newPriceLabel": "نوی",
+"@inv_newPriceLabel": {
+  "description": "د نوي قیمت لیبل"
+},
+"inv_updateBasePriceQuestion": "آیا د محصول بنسټیز قیمت هم تازه شي؟",
+"@inv_updateBasePriceQuestion": {
+  "description": "په ډیالوګ کې پوښتنه"
+},
+"inv_yesUpdate": "هو، تازه کړئ",
+"@inv_yesUpdate": {
+  "description": "تایید تڼۍ"
+},
+
+"sale_addedSuccessfully": "په بریالیتوب سره اضافه شو",
+"@sale_addedSuccessfully": {
+  "description": "د جوړولو لپاره ټوسټ پیغام"
+},
+"sale_updatedSuccessfully": "په بریالیتوب سره تازه شو",
+"@sale_updatedSuccessfully": {
+  "description": "د تازه کولو لپاره ټوسټ پیغام"
+},
+"sale_deleteItemContent": "\"{productName}\" له فاکتور څخه لرې به شي.",
+"@sale_deleteItemContent": {
+  "description": "د محصول نوم سره د ړنګولو تایید",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},"common_employees": "کارمندان",
+"@common_employees": {
+  "description": "د کارمندان لیست لیبل"
+},
+"common_customers": "پیرودونکي",
+"@common_customers": {
+  "description": "د پیرودونکو لیست لیبل"
+},
+"dash_reports": "گزارشونه",
+  "@dash_reports": {
+    "description": "گزارشات برچسپ"
+  },
+"dash_customers": "پیرودونکي",
+"@dash_customers": {
+  "description": "د پیرودونکو برخې لپاره د نیویګیشن لیبل"
+},
+"common_theme": "تم",
+"@common_theme": {
+  "description": "د تم انتخاب یا د تم تنظیماتو لپاره لیبل"
+},
+
+"flt_selectDate": "نیټه وټاکئ",
+"@flt_selectDate": {
+  "description": "د نیټې غوره کولو ځای نیونکی"
+},
+"sync_inProgress": "همغږي کېږي...",
+"@sync_inProgress": {
+  "description": "د ډیالوګ سرلیک کله چې همغږي روانه وي"
+},
+"sync_success": "همغږي بریالۍ شوه",
+"@sync_success": {
+  "description": "د ډیالوګ سرلیک کله چې همغږي بریالۍ شي"
+},
+"sync_failure": "همغږي ناکامه شوه",
+"@sync_failure": {
+  "description": "د ډیالوګ سرلیک کله چې همغږي ناکامه شي"
+},
+"sync_status": "د همغږي حالت",
+"@sync_status": {
+  "description": "د ډیالوګ سرلیک د ډیفالټ حالت لپاره"
+},
+"sync_retry": "بیا هڅه",
+"@sync_retry": {
+  "description": "د بیا هڅې تڼۍ لیبل"
+},
+"sync_close": "تړل",
+"@sync_close": {
+  "description": "د ډیالوګ تړلو تڼۍ لیبل"
+},
+"sync_inProgressMessage": "همغږي کېږي...",
+"@sync_inProgressMessage": {
+  "description": "د همغږي پرمهال حالت پیغام"
+},
+"sync_lastSync": "وروستۍ همغږي",
+"@sync_lastSync": {
+  "description": "د وروستۍ همغږي وخت لیبل"
+},
+"sync_failureMessage": "همغږي ناکامه شوه",
+"@sync_failureMessage": {
+  "description": "پیغام د همغږي ناکامۍ په وخت کې"
+},
+"sync_justNow": "همدا اوس",
+"@sync_justNow": {
+  "description": "نسبي وخت لیبل"
+},
+"sync_minutesAgo": "{minutes} دقیقې مخکې",
+"@sync_minutesAgo": {
+  "description": "نسبي وخت د ځای نیونکي سره",
+  "placeholders": {
+    "minutes": {
+      "type": "String"
+    }
+  }
+},
+"sync_hoursAgo": "{hours} ساعته مخکې",
+"@sync_hoursAgo": {
+  "description": "نسبي وخت د ځای نیونکي سره",
+  "placeholders": {
+    "hours": {
+      "type": "String"
+    }
+  }
+},
+"sync_daysAgo": "{days} ورځې مخکې",
+"@sync_daysAgo": {
+  "description": "نسبي وخت د ځای نیونکي سره",
+  "placeholders": {
+    "days": {
+      "type": "String"
+    }
+  }
+},
+"sync_pending": "په انتظار کې",
+"@sync_pending": {
+  "description": "د انتظار توکو لیبل"
+},
+"sync_pleaseWait": "مهرباني وکړئ انتظار وکړئ",
+"@sync_pleaseWait": {
+  "description": "د همغږي پرمهال فرعي سرلیک"
+},
+"sync_ready": "د همغږي لپاره چمتو",
+"@sync_ready": {
+  "description": "حالت کله چې چمتو وي"
+},
+
+"not_404": "۴۰۴",
+"@not_404": {
+  "description": "د ۴۰۴ حالت کوډ (د HTTP تېروتنه کوډ)"
+},
+"not_pageNotFoundTitle": "غوښتل شوې پاڼه ونه موندل شوه!",
+"@not_pageNotFoundTitle": {
+  "description": "د ۴۰۴ پاڼې اصلي سرلیک"
+},
+"not_pageNotFoundExtended": "بخښنه غواړو، هغه پاڼه چې تاسو یې په لټه کې یاست شتون نلري.\nپاڼه ممکن ړنګه شوې وي یا پته په غلطه توګه داخل شوې وي.",
+"@not_pageNotFoundExtended": {
+  "description": "د ۴۰۴ پاڼې تفصیلي توضیحات"
+},
+
+
+
+
+
+
+  "welcome_welcome": "ښه راغلاست 👋",
+  "@welcome_welcome": { "description": "د ډشبورډ کارډ باندې د ښه راغلاست متن" },
+  "welcome_planType": "د پلان ډول:",
+  "@welcome_planType": { "description": "د پلان نښه مخکې لیبل" },
+  "welcome_freePlan": "وړیا پلان",
+  "@welcome_freePlan": { "description": "کله چې کوم پلان نه وي ټاکل شوی" },
+  "welcome_expireDate": "د ختمېدو نېټه",
+  "@welcome_expireDate": { "description": "د ختمېدو نیټې مخکې لیبل" },
+  "welcome_start": "پیل",
+  "@welcome_start": { "description": "د پلان پیل لپاره ډیفالټ لیبل" },
+  "welcome_expiry": "ختم",
+  "@welcome_expiry": { "description": "د پلان پای لپاره ډیفالټ لیبل" },
+  "welcome_noExpiryDate": "بې د ختمېدو نیټې",
+  "@welcome_noExpiryDate": { "description": "کله چې د ختمېدو نیټه ونه ټاکل شي" },
+  "welcome_planExpired": "پلان ختم شوی",
+  "@welcome_planExpired": { "description": "کله چې پلان مخکې ختم شوی وي" },
+  "welcome_endsToday": "پلان نن پای ته رسیږي",
+  "@welcome_endsToday": { "description": "کله چې پلان نن ورځ پای ته ورسیږي" },
+  "welcome_daysLeft": "{days} ورځې پاتې",
+  "@welcome_daysLeft": {
+    "description": "د پلان پاتې ورځې شمېر",
+    "placeholders": {
+      "days": { "type": "String" }
+    }
+  }
+,
+
+
+
+  "bal_displayCurrency": "د ارز ښکاره کول:",
+  "@bal_displayCurrency": {
+    "description": "د ارز د ډراپ‌ډاون مخکې لیبل د بېلانس شېټ ډشبورډ کې"
+  },
+  "bal_currencyCount": "{count} ارزونه",
+  "@bal_currencyCount": {
+    "description": "د ارزونو شمېر ښکاره کوي، لکه '3 ارزونه'",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bal_receivablesSubtitle": "د پیرودونکو څخه مطالبات",
+  "@bal_receivablesSubtitle": {
+    "description": "د ترلاسه کېدونکو قطار لپاره فرعي سرلیک"
+  },
+  "bal_payablesSubtitle": "تأمین کوونکو ته پورونه",
+  "@bal_payablesSubtitle": {
+    "description": "د ورکړې وړ قطار لپاره فرعي سرلیک"
+  },
+  "bal_cashIn": "نغدي راتګ",
+  "@bal_cashIn": {
+    "description": "د نغدي راتګ شاخص لپاره لیبل"
+  },
+  "bal_cashInSubtitle": "ټول نغدي ترلاسه شوي",
+  "@bal_cashInSubtitle": {
+    "description": "د نغدي راتګ قطار لپاره فرعي سرلیک"
+  },
+  "bal_cashOut": "نغدي وتل",
+  "@bal_cashOut": {
+    "description": "د نغدي وتلو شاخص لپاره لیبل"
+  },
+  "bal_cashOutSubtitle": "ټول نغدي ورکړل شوي",
+  "@bal_cashOutSubtitle": {
+    "description": "د نغدي وتلو قطار لپاره فرعي سرلیک"
+  },
+  "bal_netCash": "خالص نغدي",
+  "@bal_netCash": {
+    "description": "د خالص نغدي توازن لپاره لیبل (نغدي راتګ - نغدي وتل)"
+  },
+  "bal_netEquity": "خالص حقوق",
+  "@bal_netEquity": {
+    "description": "د خالص حقوق ارزښت لپاره لیبل"
+  },
+  "bal_noBalanceSheetDataDescription": "د لومړي راکړې ورکړې ثبتولو وروسته، بېلانس شېټ به دلته د ارز له مخې ښکاره شي.",
+  "@bal_noBalanceSheetDataDescription": {
+    "description": "فرعي سرلیک کله چې د بېلانس شېټ هیڅ معلومات نه وي"
+  }
+,
+"sync_offline": "آفلاین",
+"sync_offlineMessage": "د انټرنټ سره اړیکه نشته. بدلونونه به د بیا وصل کیدو سره همغږي شي.",
+"sync_tapToRetry": "د بیا هڅې لپاره ټک وکړئ",
+"sync_progressMessage": "{total} څخه {current} همغږي کیږي",
+"@sync_progressMessage": {
+  "placeholders": {
+    "current": { "type": "int" },
+    "total":   { "type": "int" }
+  }
+},
+
+
+
+
+  "welcome_expiredDialogTitle": "ګډون پای ته رسېدلی",
+  "welcome_expiredDialogMessage": "ستاسو ګډون پای ته رسېدلی. تاسو باید اپلیکیشن بند کړئ.",
+  "welcome_expiredDialogQuit": "وتل",
+
+  "welcome_expiringDialogTitle": "ګډون ډېر ژر پای ته رسېږي",
+  "welcome_expiringDialogMessage": "ستاسو ګډون په {daysLeft} ورځو کې پای ته رسېږي. مهرباني وکړئ تازه کړئ.",
+  "@welcome_expiringDialogMessage": {
+    "placeholders": {
+      "daysLeft": {
+        "type": "String"
+      }
+    }
+  },
+  "welcome_expiringDialogDismiss": "لرې کول"
+,
+
+
+  "signOut_title": "د حساب وتل",
+  "signOut_subtitle": "مهرباني وکړئ د وتلو طریقه غوره کړئ.",
+  "signOut_cancel": "لغوه",
+  "signOut_retry": "بیا هڅه",
+
+  "signOut_pendingWarning": "تاسو ناهمغږي شوي معلومات لرئ. وړاندیز کیږي چې د وتلو دمخه همغږي کړئ.",
+
+  "signOut_option_syncTitle": "همغږي او وتل",
+  "signOut_option_syncSubtitle": "لومړی معلومات همغږي او بیک اپ کیږي، بیا وتل ترسره کیږي. (سپارښتنه کیږي)",
+
+  "signOut_option_skipTitle": "پرته له همغږي وتل",
+  "signOut_option_skipSubtitle": "ستاسو محلي معلومات بیک اپ کیږي خو ناهمغږي بدلونونه به ورک شي.",
+
+  "signOut_syncingMessage": "معلومات همغږي کیږي…",
+  "signOut_syncingSubMessage": "دا عملیه کیدای شي تر ۳۰ ثانیو پورې ونیسي.",
+
+  "signOut_backingUpMessage": "بیک اپ جوړیږي…",
+  "signOut_backingUpSubMessage": "ستاسو معلومات د وتلو دمخه خوندي کیږي.",
+
+  "signOut_clearingMessage": "محلي معلومات پاکیږي…",
+  "signOut_clearingSubMessage": "نږدې بشپړ شو!",
+
+  "signOut_doneMessage": "د حساب وتل بریالي شو.",
+
+  "signOut_noInternetTitle": "د انټرنټ اتصال نشته",
+  "signOut_noInternetMessage": "د حساب د وتلو لپاره د انټرنټ اتصال ته اړتیا ده. مهرباني وکړئ خپل اتصال وګورئ او بیا هڅه وکړئ.",
+
+  "signOut_errorTitle": "یو ستونزه پیدا شوه",
+
+
+
+"sync_successWithFailures": "{count} توکي ناکام شول",
+"@sync_successWithFailures": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_itemsStillFailing": "{count} توکو ته پاملرنې ته اړتیا ده",
+"@sync_itemsStillFailing": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_viewQueue": "کتار وګورئ",
+"sync_queueTitle": "د همغږۍ کتار",
+"sync_queueEmpty": "ټول همغږي شوي",
+"sync_queueEmptySubtitle": "هیڅ انتظار یا ناکام توکي شتون نلري.",
+
+"cus_createdAt": "جوړ شوی",
+"@cus_createdAt": {
+  "description": "د پیرودونکي د جوړولو نیټې لیبل"
+},
+"cus_salaryPayment": "معاش تادیه",
+"@cus_salaryPayment": {
+  "description": "د کارمندانو لپاره د FAB تڼۍ کې د معاش تادیې عمل لیبل"
+},
+"cus_missingRatesWarning": "ځینې نرخونه شتون نلري",
+"@cus_missingRatesWarning": {
+  "description": "خبرداری کله چې ځینې تبادلې نرخونه شتون ونلري"
+},
+"cus_noCurrencyAvailable": "د انتخاب لپاره هیڅ ارز شتون نلري",
+"@cus_noCurrencyAvailable": {
+  "description": "د تېروتنې پیغام کله چې په سیسټم کې هیڅ ارز شتون ونلري"
+},
+"curr_currencyLabel": "ارز:",
+"@curr_currencyLabel": {
+  "description": "د ژورنال لنډیز کارت کې د ارز غورځونې لیبل"
+},
+"curr_currencyHasJournalEntries": "دا ارز په موجوده ژورنال ننوتلو کې کارول شوی او نشي ړنګول کېدای.",
+"@curr_currencyHasJournalEntries": {
+  "description": "د تېروتنې پیغام کله چې هڅه کیږي یو ارز ړنګ کړئ چې په ژورنال ننوتلو کې کارول شوی وي"
+}
+
+
+
+
+
+
+
+,
+  "sync_dashboard_title": "د همغږۍ ډشبورډ",
+  "sync_overview": "عمومي کتنه",
+  "sync_queue": "لېست",
+  "sync_units": "واحدونه",
+  "sync_currencies": "ارزونه",
+  "sync_categories": "کټګورۍ",
+  "sync_customerTypes": "د پیرودونکي ډولونه",
+  "sync_users": "کاروونکي",
+  "sync_customers": "پیرودونکي",
+  "sync_products": "محصولات",
+  "sync_sales": "پلور",
+  "sync_purchases": "اختر",
+  "sync_receives": "رسیدونه",
+  "sync_payments": "تادیه",
+  "sync_expenses": "لګښتونه",
+  "sync_entity_breakdown": "د موجودیتونو وېش",
+ 
+  "sync_failed": "ناکام",
+  "sync_conflict": "شخړه",
+  "sync_synced": "همغږي شو",
+  "sync_in_queue": "په لېست کې",
+  "sync_retry_all": "بیا هڅه ټول",
+  "sync_clear_failed": "ناکامونه پاک کړئ",
+  "sync_export_json": "JSON صادرول",
+  "sync_queue_empty": "لېست خالي دی",
+  "sync_queue_filter_all": "ټول",
+  "sync_queue_filter_pending": "په تمه",
+  "sync_queue_filter_failed": "ناکام",
+  "sync_retries": "بیا هڅه",
+  "sync_remove": "لرې کول",
+ 
+  "sync_info": "مالومات",
+  "sync_payload": "محتوا (Payload)",
+  "sync_actions": "عملونه",
+  "sync_copy": "کاپي",
+  "sync_force_mark_synced": "په زور سره همغږي په نښه کول",
+  "sync_copy_uuid": "UUID کاپي کړئ",
+  "sync_remove_from_queue": "له لېست څخه لرې کول",
+  "sync_reset_retry": "بیا تنظیم او بیا هڅه",
+ 
+  "sync_idle": "همغږي بې کاره",
+  "sync_syncing": "همغږي کېږي",
+ 
+  "sync_error": "د همغږي تېروتنه",
+  "sync_last_sync": "وروستۍ همغږي",
+  "sync_retry_all_failed": "د {count} ناکامو توکو بیا هڅه کېږي…",
+  "sync_clear_all_failed_confirm": "آیا د تل لپاره ناکام شوي ټول توکي له لېست څخه پاک کړو؟",
+  "sync_cleared_failed": "{count} ناکام توکي پاک شول.",
+  "sync_queue_json_copied": "د لېست JSON کاپي شو.",
+  "sync_sync_started": "همغږي پیل شوه…",
+  "sync_no_items": "د ښودلو لپاره هیڅ نشته",
+  "sync_error_loading": "یوه تېروتنه رامنځته شوه",
+  "sync_refresh": "تازه کول",
+  "sync_start_sync": "همغږي پیل کړئ",
+  "sync_confirm_title": "تایید",
+  "sync_confirm": "تایید",
+  "sync_cancel": "لغوه",
+  "sync_status_pending": "په تمه",
+  "sync_status_failed": "ناکام",
+  "sync_status_conflict": "شخړه",
+  "sync_status_synced": "همغږي شو",
+  "sync_status_deleted": "ړنګ شو",
+  "sync_entity": "موجودیت",
+  "sync_uuid": "UUID",
+  "sync_local_id": "محلي پېژند",
+  "sync_server_id": "د سرور پېژند",
+  "sync_sync_action": "د همغږي عمل",
+  "sync_updated_at": "تازه شوی",
+  "sync_deleted_at": "ړنګ شوی",
+  "sync_queue_entry": "د لېست داخل",
+  "sync_queue_id": "د لېست پېژند",
+  "sync_queue_status": "د لېست حالت",
+  "sync_operation": "عمل",
+  "sync_retry_count": "د بیا هڅو شمېر",
+  "sync_last_attempt": "وروستۍ هڅه",
+  "sync_created_at": "جوړ شوی",
+  "sync_error_message": "د تېروتنې پیغام",
+  "sync_entity_type": "د موجودیت ډول",
+  "sync_id": "پېژند",
+  "sync_payload_copied": "محتوا کاپي شوه",
+  "sync_json_copied": "د توکي بشپړ JSON کاپي شو",
+  "sync_copy_json": "JSON کاپي کړئ",
+  "sync_uuid_copied": "UUID کاپي شو",
+  "sync_soft_deleted": "نرم ړنګ شوی"
+
+
+
+
+
+
+
+
+
+
+
+
+,
+  "sync_activity": "فعالیت",
+  "sync_diagnostics": "تشخیص",
+  "sync_performance": "عملکرد",
+  "sync_storage": "ذخیره",
+  "sync_settings": "تنظیمات"
+
+
+
+
+,
+    "pro_pleaseSelectCategory": "مهرباني وکړئ یوه کټګوري وټاکئ",
+    "pro_pleaseSelectUnit": "مهرباني وکړئ یو واحد وټاکئ",
+    "pro_pleaseSelectCurrency": "مهرباني وکړئ یو اسعار وټاکئ"
+
+
+
+
+
+
+,
+"val_cannotDeleteProductSale": "محصول نشي ړنګول: \"{productName}\" په {count} فعال پلور فاکتور کې کارول شوی دی.",
+"@val_cannotDeleteProductSale": {
+  "description": "تېروتنه کله چې یو محصول ړنګیږي چې د پلور په فاکتورونو کې کارول شوی وي",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteProductPurchase": "محصول نشي ړنګول: \"{productName}\" په {count} فعال پیرود فاکتور کې کارول شوی دی.",
+"@val_cannotDeleteProductPurchase": {
+  "description": "تېروتنه کله چې یو محصول ړنګیږي چې د پیرود په فاکتورونو کې کارول شوی وي",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCategory": "\"{categoryName}\" {count} محصول لري. لومړی یې لرې یا بیا وټاکئ.",
+"@val_cannotDeleteCategory": {
+  "description": "تېروتنه کله چې یوه کټګوري ړنګیږي چې محصولات ورته ټاکل شوي وي",
+  "placeholders": {
+    "categoryName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUnit": "\"{unitName}\" {count} محصول ته ټاکل شوی او نشي ړنګول کېدای.",
+"@val_cannotDeleteUnit": {
+  "description": "تېروتنه کله چې یو واحد ړنګیږي چې محصولاتو ته ټاکل شوی وي",
+  "placeholders": {
+    "unitName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyProduct": "\"{currencyCode}\" د {count} محصول لخوا کارول شوی. لومړی یې ارز بدل کړئ.",
+"@val_cannotDeleteCurrencyProduct": {
+  "description": "تېروتنه کله چې یو ارز ړنګیږي چې د محصولاتو لخوا کارول شوی وي",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyJournal": "\"{currencyCode}\" په {count} فاکتور کې کارول شوی او نشي ړنګول کېدای.",
+"@val_cannotDeleteCurrencyJournal": {
+  "description": "تېروتنه کله چې یو ارز ړنګیږي چې د ژورنال په ننوتلو کې کارول شوی وي",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyExchange": "\"{currencyCode}\" د تبادلې نرخ په ریکارډونو کې کارول شوی او نشي ړنګول کېدای.",
+"@val_cannotDeleteCurrencyExchange": {
+  "description": "تېروتنه کله چې یو ارز ړنګیږي چې د تبادلې نرخونه ولري",
+  "placeholders": {
+    "currencyCode": { "type": "String" }
+  }
+},
+"val_cannotDeleteCustomer": "\"{customerName}\" {count} فاکتور لري او نشي ړنګول کېدای.",
+"@val_cannotDeleteCustomer": {
+  "description": "تېروتنه کله چې یو پیرودونکی له فاکتورونو سره ړنګیږي",
+  "placeholders": {
+    "customerName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedSale": "فاکتور \"{invoiceNumber}\" {count} همغږي شوی پلور توکی لري. د دې فاکتور د باطلولو لپاره له مدیر سره اړیکه ونیسئ.",
+"@val_cannotDeleteJournalSyncedSale": {
+  "description": "تېروتنه کله چې د پلور فاکتور د همغږي شویو توکو سره ړنګیږي",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedPurchase": "فاکتور \"{invoiceNumber}\" {count} همغږي شوی پیرود توکی لري. د دې فاکتور د باطلولو لپاره له مدیر سره اړیکه ونیسئ.",
+"@val_cannotDeleteJournalSyncedPurchase": {
+  "description": "تېروتنه کله چې د پیرود فاکتور د همغږي شویو توکو سره ړنګیږي",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUserInvoices": "\"{userName}\" {count} فاکتور جوړ کړی او نشي ړنګول کېدای.",
+"@val_cannotDeleteUserInvoices": {
+  "description": "تېروتنه کله چې یو کاروونکی ړنګیږي چې فاکتورونه یې جوړ کړي وي",
+  "placeholders": {
+    "userName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteOnlyUser": "یوازینی پاتې کاروونکی نشي ړنګول کېدای.",
+"@val_cannotDeleteOnlyUser": {
+  "description": "تېروتنه کله چې د وروستي فعال کاروونکي د ړنګولو هڅه کیږي"
+},
+
+  "pro_resolvedCost": "ټاکل شوی لګښت",
+  "@pro_resolvedCost": {
+    "description": "Label for the calculated inventory cost of a product based on the store's costing method (FIFO, Average, or Last Cost). Shown alongside the costing method name, e.g. 'Resolved Cost (FIFO)'."
+  }
+,
+"val_cannotDeleteAdminUser": "مدیر کاروونکي نشي ړنګول کېدای.",
+"@val_cannotDeleteAdminUser": {
+  "description": "تېروتنه کله چې د مدیر کاروونکي د ړنګولو هڅه کیږي"
+},
+"val_cannotDeleteTenant": "\"{tenantName}\" فعال معلومات لري او نشي ړنګول کېدای. لومړی ټول ریکارډونه لرې کړئ.",
+"@val_cannotDeleteTenant": {
+  "description": "تېروتنه کله چې یو کرایه‌ونکی د فعال معلوماتو سره ړنګیږي",
+  "placeholders": {
+    "tenantName": { "type": "String" }
+  }
+}
+
+,
+
+  "pur_paidAmountExceedsTotal": "ورکړل شوی مبلغ نشي کولی د ټول مبلغ څخه زیات وي",
+  "@pur_paidAmountExceedsTotal": {
+    "description": "هغه تېروتنه چې کله د فاکتور (پلورنې یا پیرودنې) ورکړل شوی مبلغ د ټول مبلغ څخه زیات وي، ښکاره کیږي"
+  }
+
+
+,
+
+
+
+
+
+
+ "upd_appBarTitle": "د اپلیکیشن نوی کول",
+  "upd_appBarTitleForced": "اړین نوی کول",
+  "upd_checking": "د نوي کولو periodic بررسي کیږي…",
+  "upd_checkFailedTitle": "د نوي کولو بررسي ناکامه شوه",
+  "upd_retry": "بیا هڅه وکړئ",
+  "upd_upToDate": "اپلیکیشن تازه دی",
+  "upd_noApkForArch": "ستاسو د وسیلې لپاره هیڅ APK فایل شتون نلري.",
+  "upd_versionCurrent": "نسخه {code}",
+  "@upd_versionCurrent": {
+    "placeholders": {"code": {"type": "int"}}
+  },
+  "upd_versionTarget": "نسخه {name} ({code})",
+  "@upd_versionTarget": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "code": {"type": "int"}
+    }
+  },
+  "common_type_deal":"د معاملی نوعیت",
+  "upd_badgeForced": "اړین",
+  "upd_badgeStable": "باثباته",
+  "upd_badgeOptional": "اختیاري",
+  "upd_updateNowButton": "همدا اوس نوی کړئ",
+  "upd_forceFooterNote": "پرته له نوي کولو تاسو نشئ کولی چې له اپلیکیشن څخه ګټه واخلئ.",
+  "upd_forceSubtitle": "د دوام لپاره نسخه {version} اړینه ده.",
+  "@upd_forceSubtitle": {
+    "placeholders": {"version": {"type": "String"}}
+  },
+  "upd_moreChanges": "+ {count} نور بدلونونه",
+  "@upd_moreChanges": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "upd_optionalSubtitle": "نسخه {version} شتون لري",
+  "@upd_optionalSubtitle": {
+    "placeholders": {"version": {"type": "String"}}
+  },
+  "upd_labelCurrent": "اوسنی",
+  "upd_labelNew": "نوی",
+  "upd_whatsNew": "نوي شیان",
+  "upd_viewAllChanges": "ټول {count} بدلونونه وګورئ →",
+  "@upd_viewAllChanges": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "upd_later": "وروسته",
+  "upd_updateButton": "نوی کول",
+  "upd_catFix": "د تېروتنې حل",
+  "upd_catImprovement": "ښه والی",
+  "upd_catSecurity": "امنیتي",
+  "upd_catBreaking": "بنسټیز بدلون",
+  "upd_catFeature": "ځانګړتیا",
+  "upd_translating": "ژباړل کیږي…"
+,
+
+  "dailyProfitTitle": "د ورځني ګټې او زیان راپور",
+  "@dailyProfitTitle": { "description": "د پاڼې سرلیک" },
+  "summaryLabel": "لنډیز",
+  "@summaryLabel": {},
+  "transactionsLabel": "معاملات",
+  "@transactionsLabel": {},
+  "profitLabel": "ګټه",
+  "@profitLabel": {},
+  "lossLabel": "زیان",
+  "@lossLabel": {},
+  "profitableLabel": "ګټوره",
+  "@profitableLabel": {},
+  "netProfitLabel": "خالص ګټه",
+  "@netProfitLabel": {},
+  "saleProfitLabel": "د پلور ګټه",
+  "@saleProfitLabel": {},
+  "dailyExpenseLabel": "ورځني لګښت",
+  "@dailyExpenseLabel": {},
+  "fixedExpenseLabel": "ثابت لګښت",
+  "@fixedExpenseLabel": {},
+  "totalNetLabel": "ټول خالص",
+  "@totalNetLabel": {},
+  "profitableDaysLabel": "ګټورې ورځې",
+  "@profitableDaysLabel": {},
+  "lossDaysLabel": "د زیان ورځې",
+  "@lossDaysLabel": {},
+  "daysUnit": "ورځې",
+  "@daysUnit": {},
+  "refreshTooltip": "تازه کول",
+  "@refreshTooltip": {},
+  "retryButton": "بیا هڅه وکړئ",
+  "@retryButton": {},
+  "errorTitle": "یوه تیروتنه پیښه شوه",
+  "@errorTitle": {},
+  "noDataMessage": "معلومات شتون نلري",
+  "@noDataMessage": {}
+
+,
+
+
+  "@@last_modified": "2026-08-28",
+
+  "scannerTitle": "هوښیار سکینر",
+  "scannerBarcodeModeLabel": "بارکوډ",
+  "scannerOcrModeLabel": "متن",
+  "scannerSmartModeLabel": "هوښیار",
+
+  "scannerTorchOnTooltip": "فلش بل کړئ",
+  "scannerTorchOffTooltip": "فلش بند کړئ",
+  "scannerFlipCameraTooltip": "کامره بدله کړئ",
+  "scannerHistoryTooltip": "د سکین تاریخچه",
+  "scannerCloseTooltip": "سکینر وتړئ",
+
+  "scannerGalleryLabel": "ګالري",
+  "scannerOcrCaptureLabel": "عکس واخلئ",
+
+  "scannerHintBarcode": "کامره د بارکوډ یا QR کوډ لور ته ونیسئ",
+  "scannerHintOcr": "د متن د پیژندلو لپاره د عکس تڼۍ وهنئ",
+  "scannerHintSmart": "بارکوډ او متن پخپله پیژني",
+
+  "scannerZoomLabel": "زوم",
+  "scannerProcessingLabel": "پروسس کیږي…",
+
+  "scannerResultTitle": "د سکین پایله",
+  "scannerResultTypeLabel": "ډول",
+  "scannerResultValueLabel": "ارزښت",
+  "scannerResultOcrLabel": "پیژندل شوی متن",
+
+  "scannerCopyLabel": "کاپي",
+  "scannerShareLabel": "شریک کړئ",
+  "scannerOpenLabel": "پرانیزئ",
+  "scannerCopiedMessage": "کلیپبورډ ته کاپي شو",
+
+  "scannerSearchProductTitle": "د محصول لټون",
+  "scannerSearchProductSubtitle": "سیمه ییز او آنلاین لټون",
+  "scannerSearchLabel": "لټون",
+  "scannerScanAgainLabel": "بیا سکین کړئ",
+
+  "scannerHistoryTitle": "د سکین تاریخچه",
+  "scannerHistoryFilterAll": "ټول",
+  "scannerHistoryFilterBarcodes": "بارکوډونه",
+  "scannerHistoryFilterText": "متن (OCR)",
+  "scannerHistoryFilterFavorites": "خوښ شوي",
+
+  "scannerHistoryEmptyTitle": "لا سکین نه دی شوی",
+  "scannerHistoryClearTooltip": "تاریخچه پاکول",
+  "scannerHistoryClearDialogTitle": "تاریخچه پاکه شي؟",
+  "scannerHistoryClearDialogBody": "ټول د سکین ریکارډونه به تل لپاره ړنګ شي.",
+  "scannerHistoryClearConfirm": "پاکول",
+  "scannerHistoryCancelLabel": "لغوه",
+
+  "scannerHistoryJustNow": "همدا اوس",
+  "scannerHistoryMinutesAgo": "{n} دقیقې مخکې",
+  "scannerHistoryHoursAgo": "{n} ساعته مخکې",
+
+  "scannerGalleryLabel2": "ګالري",
+
+  "scannerPermissionDeniedMessage": "د کامرې اجازه اړینه ده. مهرباني وکړئ د ترتیباتو کې اجازه ورکړئ.",
+  "scannerOpenSettingsLabel": "ترتیبات",
+
+  "scannerNoTextFound": "په انځور کې متن ونه موندل شو.",
+  "scannerNoBarcodeFound": "په انځور کې بارکوډ ونه موندل شو.",
+  "scannerNothingDetected": "هیڅ ونه موندل شو. بل انځور یا بل حالت وکاروئ.",
+  "scannerRetryLabel": "بیا هڅه وکړئ",
+
+  "scannerFormatLabel": "فارمیټ",
+  "scannerDateLabel": "د سکین وخت"
+
+
+,
+  "invoice_fac_invoice_screen_title": "انوائس",
+  "invoice_fac_preview_title": "د انوائس مخکتنه",
+  "invoice_fac_settings_title": "د انوائس تنظیمات",
+  "invoice_fac_debt_your_history": "ستاسو پخوانی پور",
+  "invoice_fac_remaining_your_history": "ستاسو پخوانۍ پاتې",
+  "invoice_fac_current_debt": "اوسنی پور",
+  "invoice_fac_current_remaining": "اوسنۍ پاتې",
+  "invoice_fac_tab_sections": "برخې",
+  "invoice_fac_tab_paper": "کاغذ",
+  "invoice_fac_tab_number": "شمېره",
+  "invoice_fac_drag_to_reorder_hint": "ونیسئ او راکاږئ ترڅو ترتیب بدل شي",
+  "invoice_fac_section_header": "سرلیک",
+  "invoice_fac_section_meta": "معلومات",
+  "invoice_fac_section_items_table": "د توکو جدول",
+  "invoice_fac_section_totals": "ټولیزه",
+  "invoice_fac_section_footer": "پايڅوړ",
+  "invoice_fac_visibility_shown": "ښودل کېږي",
+  "invoice_fac_visibility_hidden": "پټ",
+  "invoice_fac_paper_58mm_label": "58mm — جیبي / سیار (2 انچه)",
+  "invoice_fac_paper_80mm_label": "80mm — پلورنځي معیاري (3 انچه)",
+  "invoice_fac_paper_custom_label": "دودیز عرض",
+  "invoice_fac_paper_preferred_label": "غوره",
+  "invoice_fac_paper_width_mm_label": "عرض (mm)",
+  "invoice_fac_paper_selected_size_label": "ټاکل شوې اندازه",
+  "invoice_fac_paper_display_width_label": "د ښودلو عرض",
+  "invoice_fac_paper_actual_width_label": "د کاغذ اصلي عرض",
+  "invoice_fac_number_preview_title": "د انوائس شمېرې مخکتنه",
+  "invoice_fac_device_id_label": "د وسیلې پېژندپاڼه:",
+  "invoice_fac_loading_device_id": "د وسیلې پېژندپاڼه بارول...",
+  "invoice_fac_prefix_label": "مخکنۍ برخه — Prefix",
+  "invoice_fac_separator_label": "بېلوونکی",
+  "invoice_fac_pad_length_label": "د شمېرې اوږدوالی (صفر اضافه)",
+  "invoice_fac_device_id_suffix_toggle": "د وسیلې ځانګړې پېژندپاڼه د وروستاړي په توګه",
+  "invoice_fac_receiving_device_id": "ترلاسه کول...",
+  "invoice_fac_custom_suffix_label": "دودیز وروستاړی — Custom Suffix",
+  "invoice_fac_sample_format_label": "نمونه بڼه",
+  "invoice_fac_suffix_label": "وروستاړی",
+  "invoice_fac_no_suffix": "(بې وروستاړي)",
+  "invoice_fac_tooltip_58mm": "58mm جیبي",
+  "invoice_fac_tooltip_80mm": "80mm معیاري",
+  "invoice_fac_print": "چاپ",
+  "invoice_fac_settings": "تنظیمات",
+  "invoice_fac_customize_fab": "دودیز کول",
+  "invoice_fac_print_preparing": "چمتووالی...",
+  "invoice_fac_print_success_template": "انوائس په بریالیتوب سره {printer} ته واستول شو ✓",
+  "invoice_fac_retry": "بیا هڅه",
+  "invoice_fac_bill_number_label": "بل :",
+  "invoice_fac_operator_label": "کارن:",
+  "invoice_fac_customer_label": "پیرودونکی",
+  "invoice_fac_phone_label": "ټیلیفون",
+  "invoice_fac_items_table_product": "محصول",
+  "invoice_fac_items_table_quantity": "اندازه",
+  "invoice_fac_items_table_total": "ټول",
+  "invoice_fac_subtotal_label": "ټولیزه",
+  "invoice_fac_received_label": "ترلاسه شوی",
+  "invoice_fac_previous_balance_label": "پخوانی حساب",
+  "invoice_fac_balance_label": "پاتې",
+  "nav_cargo": "د بارونو مدیریت",
+  "nav_people_vehicles": "اشخاص او وسایط",
+  "nav_documents_tracking": "اسناد او تعقیب",
+  "nav_finance": "حسابداري او مالي چارې",
+  "nav_people": "اشخاص",
+  "nav_vehicles": "موټرونه",
+  "nav_drivers": "موټرچلوونکي",
+  "nav_assignments": "د موټرونو ګمارنې",
+  "nav_shipments": "بارونه",
+  "nav_cargo_items": "د بار توکي",
+  "nav_trips": "سفرونه",
+  "nav_loading": "بارول",
+  "nav_workers": "د بارولو کارکوونکي",
+  "nav_documents": "د بار وړلو اسناد",
+  "nav_statuses": "د بارونو حالتونه",
+  "nav_history": "د حالتونو تاریخچه",
+  "nav_accounts": "حسابونه",
+  "nav_currencies": "اسعار",
+  "nav_exchange_rates": "د اسعارو نرخونه",
+  "nav_payments": "تادیې",
+  "nav_receipts": "رسیدونه",
+  "nav_expenses": "لګښتونه",
+  "profile_title": "د ادارې معلومات",
+  "profile_open": "معلومات کتل او سمول",
+  "profile_identity": "پېژندنه او اړیکه",
+  "profile_name": "د ادارې نوم",
+  "profile_owner": "مالک / مسئول",
+  "profile_phone": "د اړیکې شمېره",
+  "profile_email": "برېښنالیک",
+  "profile_address": "پته",
+  "profile_settings": "د اپ تنظیمات",
+  "profile_language": "ژبه",
+  "profile_dari": "دري (فارسي)",
+  "profile_pashto": "پښتو",
+  "profile_english": "انګلیسي",
+  "profile_calendar": "کلیز",
+  "profile_shamsi": "هجري لمریز",
+  "profile_gregorian": "میلادي",
+  "profile_lunar": "هجري قمري",
+  "profile_direction": "د ښودلو لوری",
+  "profile_direction_help": "د ښودلو لوری له ژبې جلا ټاکلی شئ.",
+  "profile_rtl": "له ښي څخه چپ ته",
+  "profile_ltr": "له چپ څخه ښي ته",
+  "profile_save": "بدلونونه ساتل",
+  "profile_cancel": "لغوه",
+  "profile_required": "د ادارې نوم ولیکئ.",
+  "profile_too_long": "دا معلومات ډېر اوږده دي.",
+  "profile_invalid_phone": "سمه د اړیکې شمېره ولیکئ.",
+  "profile_invalid_email": "سم برېښنالیک ولیکئ.",
+  "profile_saved": "بدلونونه په دې وسیله وساتل شول؛ همغږي پاتې ده.",
+  "profile_synced": "همغږی شوی",
+  "profile_pending": "په دې وسیله ساتل شوی؛ همغږي پاتې ده",
+  "profile_sync_failed": "همغږي ناکامه شوه. بدلونونه په دې وسیله خوندي دي.",
+  "profile_save_failed": "بدلونونه ونه ساتل شول. معلومات وګورئ او بیا هڅه وکړئ.",
+  "profile_network_error": "اړیکه نشته. ساتل شوي معلومات لا هم شته.",
+  "profile_server_error": "سرور معلومات نوي نه کړل. محلي بدلونونه خوندي دي.",
+  "profile_permission_error": "ستاسې ناسته د دې بدلون اجازه نه ورکوي. بیا ننوځئ.",
+  "profile_unsaved_title": "ناساتل شوي بدلونونه",
+  "profile_unsaved_message": "د ادارې د معلوماتو بدلونونه پرېږدئ؟",
+  "profile_continue": "سمون ته دوام",
+  "profile_discard": "بدلونونه پرېښودل",
+  "profile_retry": "بیا هڅه",
+  "profile_refresh": "معلومات تازه کول",
+  "drawer_close": "مینو بندول",
+  "drawer_theme": "د بڼې بدلول",
+  "logout_title": "له حسابه وتل",
+  "logout_message": "په دې وسیله له حسابه ووځئ؟ آفلاین معلومات به خوندي پاتې شي.",
+  "logout_failed": "له حسابه ونه وتل. بیا هڅه وکړئ.",
+  "vehicle_plate": "نمبرپلېټ",
+  "vehicle_code": "د ثبت کوډ",
+  "vehicle_owner": "د موټر مالک",
+  "vehicle_type": "د موټر ډول",
+  "vehicle_unknown": "موټر",
+  "vehicle_truck": "بار وړونکې لارۍ",
+  "vehicle_trailer": "ټرېلر",
+  "vehicle_tanker": "ټانکر",
+  "vehicle_van": "بار وړونکی وېن",
+  "vehicle_pickup": "پیکپ",
+  "vehicle_tractor": "ټرکټر سر",
+  "vehicle_container": "کانټینر لارۍ",
+  "vehicle_flatbed": "فلیټ بېډ",
+  "vehicle_other": "نور",
+  "vehicle_search": "نمبرپلېټ، د ثبت کوډ یا د موټر ډول ولټوئ",
+  "vehicle_load_error": "موټرونه ونه لوډ شول. بیا هڅه وکړئ.",
+  "vehicle_missing": "ثبت شوی موټر",
+  "assignment_add_driver": "+ موټرچلوونکی زیاتول",
+  "inspector_title": "د همغږۍ حالت",
+  "inspector_access_title": "د پراختیاکوونکي تخنیکي کتنه",
+  "inspector_access_message": "د همغږۍ د جزئیاتو د کتلو لپاره د پراختیاکوونکي رمز ولیکئ.",
+  "inspector_password": "د پراختیاکوونکي رمز",
+  "inspector_unlock": "د همغږۍ کتنه پرانیستل",
+  "inspector_wrong_password": "رمز ناسم دی",
+  "inspector_relationships": "اړوند ریکارډونه",
+  "inspector_parent": "اصلي ریکارډ",
+  "inspector_children": "فرعي ریکارډونه",
+  "inspector_ack": "یوازې د دې کتار عملیات تایید؛ اړوند ریکارډونه خپل د همغږۍ حالت لري.",
+  "inspector_aggregate_ready": "ټول ملاتړ شوي اړوند ریکارډونه همغږي شوي دي.",
+  "inspector_aggregate_pending": "ځینې اړوند ریکارډونه لا هم همغږي یا کتنې ته اړتیا لري.",
+  "inspector_missing": "اړوند ریکارډ په دې وسیله نشته",
+  "inspector_search": "برخه، نوم یا پېژند لټوئ",
+  "inspector_remove_confirm": "دا ناکام عملیات له کتاره لرې کړئ؟ محلي ریکارډ به خوندي پاتې شي.",
+  "inspector_last_success": "وروستۍ بریالۍ اجرا",
+  "inspector_live_unavailable": "د سرور ژوندۍ تایید نه دی ترسره شوی.",
+  "sessionDevicesTitle": "فعالې وسیلې او ناستې",
+  "recoveryForgotPassword": "پټنوم مو هېر شوی؟",
+  "recoveryTitle": "د حساب بیا ترلاسه کول",
+  "recoveryRequest": "پټنوم مو هېر شوی؟",
+  "recoveryRequestHint": "د خپل حساب برېښنالیک ولیکئ چې د بیا ټاکلو لینک درولېږل شي.",
+  "recoveryEmail": "د حساب برېښنالیک",
+  "recoveryInvalidEmail": "سم برېښنالیک ولیکئ.",
+  "recoverySend": "د بیا ټاکلو لینک ولېږئ",
+  "recoverySent": "خپل برېښنالیک وګورئ",
+  "recoverySentHint": "که دا برېښنالیک له وړ حساب سره تړلی وي، لارښوونې به ولېږل شي. د سپم پوښۍ هم وګورئ.",
+  "recoveryNewPassword": "نوی پټنوم جوړ کړئ",
+  "recoveryPasswordHint": "یو اوږد او ځانګړی پټنوم وټاکئ.",
+  "recoveryPassword": "نوی پټنوم",
+  "recoveryConfirm": "پټنوم بیا ولیکئ",
+  "recoveryTooShort": "لږ تر لږه ۱۲ توري ولیکئ.",
+  "recoveryMismatch": "دواړه پټنومونه باید یو شان وي.",
+  "recoverySave": "نوی پټنوم ثبت کړئ",
+  "recoverySuccess": "پټنوم بدل شو",
+  "recoverySuccessHint": "اوس په نوي پټنوم حساب ته ننوتلی شئ.",
+  "recoveryExpired": "لینک ناسم دی یا وخت یې تېر شوی",
+  "recoveryExpiredHint": "د دوام لپاره نوی لینک وغواړئ.",
+  "recoveryUnavailable": "برېښنالیک اوس نشي لېږل کېدای. لږ وروسته بیا هڅه وکړئ.",
+  "recoveryLimit": "په یوه ورځ کې له درې ځلو ډېر پټنوم نشئ بدلولی.",
+  "recoveryFailed": "غوښتنه بشپړه نه شوه. بیا هڅه وکړئ.",
+  "recoveryTryAgain": "نوی لینک وغواړئ",
+  "recoveryBack": "بېرته ننوتلو ته",
+  "sessionCurrentDevice": "اوسنۍ وسیله",
+  "sessionLastActive": "وروستی فعالیت",
+  "sessionSignedIn": "د ننوتلو وخت",
+  "sessionTerminate": "له دې وسیلې ووځئ",
+  "sessionTerminateOthers": "له نورو وسیلو ووځئ",
+  "sessionTerminateUser": "کاروونکی له ټولو وسیلو وباسئ",
+  "sessionConfirmUser": "دا کاروونکی له ټولو وسیلو ووځي؟",
+  "sessionConfirmTerminate": "له دې وسیلې ووځئ؟",
+  "sessionConfirmOthers": "له ټولو نورو وسیلو ووځئ؟",
+  "sessionNoDevices": "ناسته ونه موندل شوه.",
+  "sessionLoadFailed": "ناستې پورته نه شوې.",
+  "sessionRetry": "بیا هڅه وکړئ",
+  "sessionUnknownDevice": "ناپېژندل شوې وسیله",
+  "sessionAndroidDevice": "اندروید وسیله",
+  "sessionWindowsComputer": "وینډوز کمپیوټر",
+  "sessionAppleDevice": "اپل وسیله",
+  "sessionWebBrowser": "وېب لټونګر",
+  "sessionActive": "فعاله",
+  "sessionExpired": "وخت یې تېر شوی",
+  "sessionRevoked": "وتلی",
+  "sessionTenantTitle": "د شرکت وسیلې",
+  "sessionNoTenant": "په شرکت کې ناسته ونه موندل شوه.",
+  "sessionMore": "نور ښکاره کړئ",
+  "sessionActionFailed": "له دې وسیلې وتل ممکن نه شول. بیا هڅه وکړئ.",
+  "sessionCancel": "لغوه",
+  "sessionConfirm": "ووځئ",
+  "sessionTerminateCompany": "د شرکت له ټولو وسیلو وتل",
+  "sessionConfirmCompany": "د شرکت ټول کاروونکي ووځي؟",
+  "sessionPassword": "ستاسو پټنوم",
+  "inviteTitle": "د کاروونکو بلنې",
+  "inviteNew": "کاروونکي ته بلنه ورکړئ",
+  "inviteSend": "بلنه ولېږئ",
+  "inviteEmpty": "تر اوسه بلنه نشته.",
+  "inviteLoadFailed": "بلنې پورته نه شوې.",
+  "inviteActionFailed": "دا کار ترسره نه شو. بیا هڅه وکړئ.",
+  "invitePending": "په تمه",
+  "inviteAccepted": "منل شوې",
+  "inviteDeclined": "رد شوې",
+  "inviteExpired": "مهال یې تېر شوی",
+  "inviteCanceled": "لغوه شوې",
+  "inviteDate": "د بلنې نېټه",
+  "inviteDeliveryFailed": "برېښنالیک ونه لېږل شو. بلنه بیا لېږلی شئ.",
+  "inviteResend": "بیا لېږل",
+  "inviteCancel": "بلنه لغوه کړئ",
+  "inviteConfirmCancel": "بلنه لغوه شي؟",
+  "inviteConfirmCancelHint": "د بلنې تړونی به نور کار نه کوي.",
+  "inviteNameRequired": "نوم ولیکئ.",
+  "inviteRoleRequired": "دنده وټاکئ.",
+  "inviteParty": "اړوند لوری (اختیاري)",
+  "inviteNoParty": "اړوند لوری نشته",
+  "passwordChangeTitle": "پټنوم بدلول",
+  "passwordChangeHint": "اوسنی پټنوم تایید کړئ، بیا برېښنالیک ته لېږل شوی کوډ ولیکئ.",
+  "passwordCurrent": "اوسنی پټنوم",
+  "passwordCurrentRequired": "اوسنی پټنوم ولیکئ.",
+  "passwordSendCode": "د تایید کوډ ولېږئ",
+  "passwordCodeSent": "شپږ عددي کوډ ستاسو تایید شوي برېښنالیک ته ولېږل شو.",
+  "passwordCode": "د برېښنالیک کوډ",
+  "passwordCodeRequired": "شپږ عددي کوډ ولیکئ.",
+  "passwordCodeInvalid": "کوډ ناسم دی یا وخت یې تېر شوی.",
+  "passwordCurrentOrEmailInvalid": "خپل اوسنی پټنوم او د برېښنالیک تایید وګورئ.",
+  "passwordWait": "لږ انتظار وکړئ او بیا هڅه وکړئ.",
+  "verifyEmailTitle": "برېښنالیک تایید کړئ",
+  "verifyEmailHint": "د دوام لپاره برېښنالیک ته لېږل شوی شپږ عددي کوډ ولیکئ.",
+  "verifyEmailExpired": "د دې تایید وخت تېر شوی. د نوي کوډ لپاره بیا ننوځئ.",
+  "verifyEmailContinue": "تایید او دوام",
+  "verifyEmailResend": "کوډ بیا ولېږئ",
+  "authGoogleSignIn": "د ګوګل له لارې ننوتل",
+  "authGoogleAccount": "د ګوګل حساب",
+  "authGoogleLinked": "ستاسو د ګوګل حساب وصل دی.",
+  "authGoogleUnlinked": "د چټک ننوتلو لپاره خپل د ګوګل حساب وصل کړئ.",
+  "authGoogleFailed": "د ګوګل اړیکه بدله نه شوه. بیا هڅه وکړئ.",
+  "authGooglePasswordInvalid": "اوسنی پټنوم ناسم دی. بیا هڅه وکړئ.",
+  "authGoogleUnavailable": "د ګوګل حساب نښلول اوس مهال شوني نه دي. وروسته بیا هڅه وکړئ.",
+  "authGoogleEmailUnavailable": "امنیتي برېښنالیک ونه لېږل شو. وروسته بیا هڅه وکړئ.",
+  "authGoogleAccountDenied": "دا د ګوګل حساب نه نښلول کېږي. وګورئ چې برېښنالیک یې ستاسو د تایید شوي حساب له برېښنالیک سره یو شان وي.",
+  "authGoogleAlreadyLinked": "دا د ګوګل حساب له بل حساب سره نښلول شوی دی.",
+  "authGoogleSignInFailed": "د ګوګل له لارې ننوتل بشپړ نه شول. بیا هڅه وکړئ.",
+  "authGoogleNetworkFailed": "خدمت ته لاسرسی ونه شو. د انټرنېټ اړیکه وګورئ او بیا هڅه وکړئ.",
+  "authGoogleConnect": "ګوګل وصل کړئ",
+  "authGoogleDisconnect": "ګوګل بېل کړئ",
+  "designAiTitle": "په ځیرکتیا ډیزاین",
+  "designAiBrief": "خپل ډیزاین تشریح کړئ",
+  "designAiBriefHint": "لکه نرم سیوري او د کارتونو ترمنځ زیات واټن.",
+  "designAiPrivate": "یوازې بڼه تشریح کړئ. تشریح TypeSafe ته لېږل کېږي.",
+  "designAiGenerate": "ډیزاین جوړ کړئ",
+  "designAiApproved": "تایید شوی اصلي ډیزاین",
+  "designAiCandidate": "وړاندیز شوی ډیزاین",
+  "designAiPreview": "په پروګرام کې ازمایښت",
+  "designAiPreviewing": "د ډیزاین ازمایښت",
+  "designAiStop": "ازمایښت پای ته ورسوئ",
+  "designAiApply": "ډیزاین پلی کړئ",
+  "designAiApplyMessage": "له تازه کولو وروسته د شرکت ټول کارنان نوی ډیزاین ویني.",
+  "designAiRestore": "ډیزاین بېرته راوړئ",
+  "designAiRestoreMessage": "د ټول شرکت لپاره دا ډیزاین بېرته راوړئ؟",
+  "designAiVersions": "خوندي شوې بڼې",
+  "designAiCurrent": "اوسنی ډیزاین",
+  "designAiExport": "د ډیزاین امستنې کاپي کړئ",
+  "designAiCopied": "د ډیزاین امستنې کاپي شوې",
+  "designAiDiscard": "وړاندیز پرېږدئ",
+  "designAiProtected": "د مالي عملیاتو رنګونه خوندي دي.",
+  "designAiAdjusted": "د تڼیو او کارتونو د لوستلو لپاره ځینې امستنې سمې شوې.",
+  "designAiUncertain": "چېرته چې جېو ډاډمن نه و، تایید شوې امستنې وساتل شوې.",
+  "designAiUnavailable": "ځیرک ډیزاین شتون نه لري. تازه یې کړئ او بیا هڅه وکړئ.",
+  "designAiBriefError": "د ډیزاین لنډه تشریح ولیکئ.",
+  "designAiPrivateError": "د اړیکې معلومات، پېژندپاڼې یا پټنومونه له تشریح وباسئ.",
+  "designAiUnclear": "غوښتل شوي رنګونه، واټن یا نور ظاهري جزیات تشریح کړئ.",
+  "designAiLimit": "د جوړولو حد پوره شو. وروسته بیا هڅه وکړئ.",
+  "designAiExpired": "دا وړاندیز زوړ شوی. تازه کړئ او نوی ډیزاین جوړ کړئ.",
+  "designAiDenied": "یوازې د شرکت خاوند ډیزاین پلی کولی شي.",
+  "designAiSampleForm": "د فورم بېلګه",
+  "designAiSampleName": "نوم",
+  "designAiSamplePhone": "تلیفون",
+  "designAiSampleSave": "خوندي کول",
+  "designAiSampleReceived": "ترلاسه شوې پیسې",
+  "designAiSamplePaid": "ورکړل شوې پیسې",
+  "designAiSampleExpense": "لګښت",
+  "reportFamilyOperations": "عملیاتي راپورونه",
+  "reportFamilyFinance": "مالي راپورونه",
+  "reportFamilyManagement": "مدیریت او شننه",
+  "reportFamilyWorkforce": "معاشونه او د کارګرو مزد",
+  "reportFamilySpecialist": "تخصصي محاسبه",
+  "reportTitleCustody": "له شرکت سره بارونه د خاوند له مخې",
+  "reportTitleShipment": "د هر بار وضعیت",
+  "reportTitleAgreements": "کرایه او د بار تړونونه",
+  "reportTitleCargoCosts": "د هر بار لګښتونه",
+  "reportTitleDeliveries": "سپارنه، ورکېدنه او زیان",
+  "reportTitleTrip": "د سفر جزئیات",
+  "reportTitleTripMoney": "د سفرونو عواید او لګښتونه",
+  "reportTitleSharedCosts": "د سفر او بار ګډ لګښتونه",
+  "reportTitleMonthCash": "د دې میاشتې پیسې او اوسنۍ موجودي",
+  "reportTitleTreasury": "صندوقونه او بانکونه",
+  "reportTitleIncome": "د شرکت عواید او لګښتونه",
+  "reportTitleCategories": "عواید او لګښتونه د کټګورۍ له مخې",
+  "reportTitlePositions": "غوښتنې او پورونه",
+  "reportTitleExecutive": "د شرکت عمومي راپور",
+  "reportTitleParties": "اشخاص او شرکتونه",
+  "reportTitleFleet": "چلوونکي او موټرونه",
+  "reportTitleRoutes": "د لارو شننه",
+  "reportTitleExceptions": "د کتنې وړ موارد او توپیرونه",
+  "reportTitleSalaries": "د معاشونو راپور",
+  "reportTitleWorkers": "د عملیاتي کارګرو راپور",
+  "reportTitleLedger": "ورځپاڼه، عمومي دفتر او ازمایښتي تراز",
+  "jevPersonalTitle": "د Jev / TypeSafe AI شخصي نښه",
+  "jevMode": "د ډیزاین جوړولو ډول",
+  "jevServerMode": "د شرکت سرور",
+  "jevPersonalMode": "په دې وسیله کې شخصي نښه",
+  "jevToken": "شخصي نښه",
+  "jevReplacement": "بدیله نښه",
+  "jevShow": "داخل شوې نښه وښایئ",
+  "jevHide": "داخل شوې نښه پټه کړئ",
+  "jevSave": "نښه خوندي کړئ",
+  "jevTest": "اتصال وازمویئ",
+  "jevDelete": "نښه ړنګه کړئ",
+  "jevMissing": "د دوام لپاره شخصي نښه خوندي کړئ.",
+  "jevSaved": "نښه پر دې وسیله خوندي شوه",
+  "jevConnected": "د TypeSafe AI اتصال تایید شو",
+  "jevInvalidToken": "د نښې بڼه ناسمه ده.",
+  "jevAuthentication": "TypeSafe AI نښه رد کړه. نښه بدله او بیا هڅه وکړئ.",
+  "jevRateLimit": "د TypeSafe AI د غوښتنو حد پوره شو. وروسته هڅه وکړئ.",
+  "jevNetwork": "TypeSafe AI ته لاسرسی ونه شو. اتصال وګورئ.",
+  "jevResponse": "د TypeSafe AI ځواب د کارولو وړ نه دی.",
+  "jevInvalidDesign": "وړاندیز شوی ډیزاین اعتبار نه لري.",
+  "jevStorage": "دې وسیلې خوندي زېرمتون ته لاسرسی ونه موند.",
+  "jevApply": "په دې وسیله پلي کړئ",
+  "jevApplyMessage": "ډیزاین یوازې پر دې وسیله پلي شي؟",
+  "jevLocalActive": "په دې وسیله ځايي ډیزاین فعال دی.",
+  "jevRestore": "د وسیلې پخوانی ډیزاین را وګرځوئ",
+  "jevReset": "د Jev شخصي امستنې بیا تنظیم کړئ",
+  "jevResetMessage": "شخصي نښه او د وسیلې خوندي ډیزاینونه ړنګ شي؟",
+  "fleetLiveLocations": "د موټرو ژوندی موقعیت",
+  "fleetNoActiveTrips": "تر اوسه فعال موټر نشته",
+  "fleetLoadFailed": "د موټرو موقعیت تازه نه شو.",
+  "fleetLastSeen": "وروستی موقعیت",
+  "fleetStale": "موقعیت زوړ دی",
+  "fleetOpenTrip": "سفر پرانیزئ",
+  "portalTripDetails": "د سفر جزیات",
+  "portalStatusHistory": "د بار پرمختګ",
+  "portalReceipts": "رسیدونه",
+  "portalReceipt": "رسید",
+  "partyImportedHistorySeparate": "په جلا ټب کې ښودل",
+  "partyShowDocumentCreator": "د سند ثبتوونکي نوم ښکاره کړئ",
+  "partyImportedPreferenceSaveFailed": "دا تنظیم ونه ساتل شو. بیا هڅه وکړئ.",
+  "partyShareBalance": "بیلانس شریکول",
+  "partyEditShareGreeting": "د شریکولو متن سمول",
+  "partyShareDetails": "جزیات شریکول",
+  "partyShareGreetingTitle": "د شریکولو متن",
+  "partyShareGreetingLabel": "مخاطب",
+  "partyShareGreetingSaveFailed": "د شریکولو متن ونه ساتل شو.",
+  "partyImportedAccountHistory": "د حساب وارد شوی تاریخ",
+  "partyBalanceTheyOwe": "بیلانس (زموږ طلب)",
+  "partyBalanceWeOwe": "بیلانس (زموږ پور)",
+  "partyTheyOweUs": "زموږ طلب",
+  "partyWeOweThem": "زموږ پور",
+  "partyShareDetailsLabel": "جزیات",
+  "partyShareBalanceLabel": "بیلانس",
+  "partyShareDear": "محترم {name}",
+  "branchLabel": "څانګه",
+  "branchMain": "اصلي څانګه",
+  "branchManagement": "د څانګو اداره",
+  "branchCreate": "څانګه جوړه کړئ",
+  "branchRename": "د څانګې نوم بدل کړئ",
+  "branchArchive": "څانګه زېرمه کړئ",
+  "branchArchiveConfirm": "دا څانګه زېرمه شي؟",
+  "branchInUse": "هغه څانګه چې کارنان، پاتې بلنې یا مالي اسناد لري، نه زېرمه کېږي.",
+  "branchName": "د څانګې نوم",
+  "branchSwitch": "فعاله څانګه بدله کړئ",
+  "branchTransferUser": "بلې څانګې ته لېږدول",
+  "branchTransferPrompt": "کارن به په نوې څانګه کې د کار لپاره بیا ننوځي.",
+  "branchCommandFailed": "غوښتنه ترسره نه شوه. اړیکه وګورئ او بیا هڅه وکړئ.",
+  "branchRemittances": "د څانګو حوالې",
+  "branchSendRemittance": "حواله ولېږئ",
+  "branchReceiveRemittance": "ترلاسه کول تایید کړئ",
+  "branchReturnRemittance": "د پیسو بېرته ترلاسه کول تایید کړئ",
+  "branchConfirmPhysicalReceipt": "تایید کړئ چې پیسې ټاکل شوي صندوق یا بانک ته رسېدلې دي.",
+  "branchConfirmPhysicalReturn": "تایید کړئ چې پیسې دې څانګې ته بېرته رسېدلې دي.",
+  "branchRemittancePending": "د ترلاسه کولو په تمه",
+  "branchRemittanceReceived": "ترلاسه شوې",
+  "branchRemittanceReturned": "بېرته شوې",
+  "branchRemittanceEmpty": "د څانګو ترمنځ حوالې نشته",
+  "branchDestination": "د رسېدو څانګه",
+  "treasuryCurrencyConversion": "د اسعارو بدلول",
+  "treasurySourceAmount": "اصلي اندازه",
+  "treasuryReceivedAmount": "ترلاسه شوې اندازه",
+  "treasuryTransactionRate": "د بدلون نرخ",
+  "branchCompanyReports": "د شرکت ګډ راپورونه",
+  "branchView": "څانګې وګورئ",
+  "branchRemittanceView": "د څانګو حوالې وګورئ",
+  "financeEditedLabel": "سم شوی",
+  "financeEditHistoryTitle": "د سمون تاریخچه",
+  "financeOriginalVersion": "لومړنی",
+  "financeUpdatedVersion": "سم شوی",
+  "toastSuccessTitle": "ترسره شو",
+  "toastErrorTitle": "ستونزه رامنځته شوه",
+  "toastInfoTitle": "خبرتیا",
+  "toastWarningTitle": "ستاسو پاملرنې ته اړتیا لري",
+  "toastLoadingTitle": "د ترسره کېدو په حال کې…",
+  "documentOpenFailedToast": "سند پرانیستل نه شو",
+  "documentSaveFailedToast": "سند خوندي نه شو",
+  "documentSavedToast": "سند د اپلېکېشن په فایلونو کې خوندي شو.",
+  "financeFullRefund": "د پیسو بېرته ورکول",
+  "financeVoid": "سند باطلول",
+  "financeRefundTo": "{name} ته پیسې بېرته ورکول",
+  "financeRefundFrom": "له {name} څخه پیسې بېرته اخیستل",
+  "financeActionReason": "دلیل (اړین)",
+  "financeActionReview": "د بیلانس بدلونونه کتل",
+  "financeActionConfirmation": "د تایید لپاره «تایید» ولیکئ",
+  "financeRefundSaved": "د پیسو بېرته ورکول ثبت شول",
+  "financeVoidSaved": "سند باطل شو",
+  "financeVoidStatus": "باطل شوی",
+  "financeActionTreasuryImpact": "د صندوق او بانک بیلانسونه",
+  "financeActionPartyImpact": "د اړخ بیلانس",
+  "financeActionNoBalanceChange": "د اړخ او صندوق بیلانس نه بدلېږي",
+  "desktopTitleBarSubtitle": "د ټرانزیټ او حسابدارۍ مدیریت",
+  "desktopWindowMinimize": "کوچنۍ کول",
+  "desktopWindowMaximize": "لویه کول",
+  "desktopWindowRestore": "بېرته راوستل",
+  "desktopWindowClose": "تړل",
+  "desktopShortcutsTitle": "د کیبورډ لنډلارې",
+  "desktopShortcutsDescription": "دا کلیدونه د دري او پښتو کیبورډ په بڼو کې هم کار کوي.",
+  "desktopShortcutNewParty": "نوی اړخ جوړول",
+  "desktopShortcutSearchParties": "د اړخونو لټون",
+  "desktopShortcutLeftPanel": "کیڼ پینل ښکاره یا پټول",
+  "desktopShortcutRightPanel": "ښی پینل ښکاره یا پټول",
+  "desktopShortcutBottomPanel": "لاندې پینل ښکاره یا پټول",
+  "desktopShortcutZenMode": "د تمرکز حالت",
+  "desktopShortcutResetLayout": "د کاري مخ بڼه بیا برابرول",
+  "desktopShortcutSaveFailed": "د لنډلارو تنظیمات خوندي نه شول. بیا هڅه وکړئ.",
+  "desktopPartyOpenFullDetails": "بشپړ معلومات پرانیستل",
+  "accountsTreasuryBalance": "د صندوق او بانک بیلانس",
+  "accountsBalanceUnavailable": "بیلانس نشته",
+  "accountsOwesUs": "زموږ طلب",
+  "accountsWeOwe": "زموږ پور",
+  "accountsShowAll": "ټول وښایئ",
+  "accountsTreasuries": "صندوقونه او بانکونه",
+  "accountsCashBox": "نغدي صندوق",
+  "accountsTreasuryTotal": "ټول بیلانس",
+  "accountsCounterparties": "حساب لوري",
+  "accountsLatestOperations": "وروستي عملیات",
+  "accountsActivityDenied": "د وروستیو عملیاتو د لیدلو اجازه نه لرئ.",
+  "accountsActivityLoading": "عملیات لوستل کېږي…",
+  "accountsMoneyReceived": "پیسې مې واخیستې",
+  "accountsMoneyPaid": "پیسې مې ورکړې",
+  "accountsMoneySpent": "لګښت مې وکړ",
+  "accountsTransferTreasuries": "د صندوقونو ترمنځ لېږد",
+  "accountsMoreActions": "نور عملیات",
+  "accountsOpenFullAccount": "بشپړ حساب پرانیستل",
+  "accountsPartyRole": "رول",
+  "accountsCounterpartyDetails": "د حساب لنډیز",
+  "accountsReset": "بیا تنظیم",
+  "accountsSearchCounterparties": "حساب لوری ولټوئ",
+  "accountsNoOutstandingBalances": "پاتې بیلانس نشته",
+  "accountsColumns": "ستنې",
+  "accountsRows": "کتارونه",
+  "accountsOf": "له",
+  "accountsSelected": "ټاکل شوي",
+  "accountsNothingToShow": "د ښودلو لپاره څه نشته",
+  "accountsChangeFilters": "لټون یا چاڼ بدل کړئ.",
+  "accountsCouldNotLoad": "دا برخه پورته نه شوه",
+  "accountsPossiblyOutdated": "محلي معلومات ښايي زاړه وي",
+  "accountsMetadataUnavailable": "معلومات نشته",
+  "accountsRowActions": "عملیات",
+  "accountsOpenDocument": "سند پرانیستل",
+  "accountsOperationType": "د عملیاتو ډول",
+  "accountsSubject": "حساب لوری یا موضوع",
+  "accountsDocumentAmount": "د سند اندازه",
+  "accountsPosted": "ثبت شوی",
+  "accountsSynchronization": "د همغږۍ حالت",
+  "accountsRecordedBy": "ثبتوونکی",
+  "accountsDescription": "تشریحات",
+  "accountsDocumentDetails": "د سند لنډیز",
+  "accountsDateRange": "د نېټو موده",
+  "accountsCashOnly": "له نغدي حرکت سره",
+  "accountsSearchOperations": "عملیات ولټوئ",
+  "accountsMatchingDocuments": "له چاڼ سره برابر سندونه",
+  "accountsCashReceived": "ترلاسه شوې نغدې پیسې",
+  "accountsCashPaid": "ورکړل شوې نغدې پیسې",
+  "accountsPostedExpenses": "ثبت شوي لګښتونه",
+  "accountsSourceTreasury": "له صندوقه",
+  "accountsDestinationTreasury": "صندوق ته",
+  "accountsNoCashMovement": "بې نغدي حرکته",
+  "freightSettingsTitle": "د بار ثبت تنظیمات",
+  "freightSettingsDescription": "د بار واحدونه، نرخونه او د توکي معلومات",
+  "freightDefaultMethod": "د کرایې تلواله طریقه",
+  "freightMethodFixed": "هوکړه شوې اندازه",
+  "freightMethodAuto": "د توکي د واحد له مخې",
+  "freightMethodTon": "پر ټن",
+  "freightMethodKg": "پر کیلوګرام",
+  "freightMethodItem": "پر توکي",
+  "freightMethodVehicle": "ټول موټر",
+  "freightMethodUnit": "پر واحد",
+  "freightSettingsUnits": "دودیز واحدونه",
+  "freightSettingsRules": "د واحدونو د کرایې اصول",
+  "freightSettingsFields": "د بار د توکي معلومات",
+  "freightDefinitionName": "نوم",
+  "freightDefinitionType": "ډول",
+  "freightUnitLabel": "د توکي واحد",
+  "freightUnitAliases": "نور نومونه (پر هره کرښه یو نوم)",
+  "freightUnitLimit128": "د شرکت تر ۱۲۸ واحدونو پورې خوندي کولای شئ.",
+  "freightUnitConversionLocked": "د ثبت شوي واحد بدلون ثابت پاتې کېږي. د بل وزن لپاره نوی واحد جوړ کړئ.",
+  "freightDefaultRate": "تلواله نرخ (اختیاري)",
+  "freightTypeText": "متن",
+  "freightTypeNumber": "شمېره",
+  "freightTypeDate": "نېټه",
+  "freightTypeChoice": "ټاکنه",
+  "freightDimensionCount": "شمېر",
+  "freightDimensionMass": "وزن",
+  "freightDimensionVolume": "حجم",
+  "freightDimensionLength": "اوږدوالی",
+  "freightDimensionPackaging": "بسته بندي",
+  "freightChoiceOptions": "اختیارونه",
+  "freightDefinitionArchived": "آرشیف شوی",
+  "freightArchiveDefinition": "آرشیف",
+  "freightRestoreDefinition": "بیا فعال کړئ",
+  "freightConfigUnavailable": "اړیکه ټینګه نه شوه. خوندي تنظیمات ساتل شوي.",
+  "freightConfigConflict": "تنظیمات په بل وسیله کې بدل شوي. د سمون لپاره وروستۍ نسخه پرانیزئ.",
+  "freightConfigInvalid": "معلومات، واحدونه او نرخونه وګورئ.",
+  "freightConfigDenied": "تاسو د دې تنظیماتو د بدلولو اجازه نه لرئ.",
+  "freightConfigLoadLatest": "وروستۍ نسخه پرانیزئ",
+  "freightFieldChassis": "چوکاټ شمېره",
+  "freightFieldModel": "ماډل",
+  "freightFieldColor": "رنګ",
+  "freightFieldContainer": "کانتینر شمېره",
+  "freightFieldMoveUp": "پورته کول",
+  "freightFieldMoveDown": "ښکته کول",
+  "upd_windowsUnavailable": "د اوسمهالونو د سمبالولو لپاره ترانسېټي له نصب شوې لنډلارې پرانیزئ.",
+  "upd_windowsDownloading": "اوسمهال ښکته کېږي…",
+  "upd_windowsVerifying": "اوسمهال کره کېږي…",
+  "upd_windowsReady": "اوسمهال چمتو دی.",
+  "upd_windowsDeferred": "بیا پیل وځنډېد. خپل کار بشپړ او بیا هڅه وکړئ.",
+  "upd_windowsRestarting": "بیا پیل ته چمتو کېږي…",
+  "upd_windowsAutomatic": "اوسمهالونه په خپلکار ډول ښکته کړئ",
+  "upd_windowsCheckNow": "اوسمهالونه وګورئ",
+  "upd_windowsRestart": "د اوسمهال لپاره بیا پیل کړئ",
+  "upd_windowsRestartConfirm": "ترانسېټي یوه ځايي بېرته رغولو کاپي ساتي او چې کار مو بشپړ وي بیا پیلېږي.",
+  "documentLayoutCanvasMode": "د طرحې حالت",
+  "documentLayoutMove": "خوځول",
+  "documentLayoutResize": "اندازه بدلول",
+  "documentLayoutPan": "پاڼه خوځول / زوم",
+  "documentLayoutUndo": "بدلون بېرته ګرځول",
+  "documentLayoutRedo": "بدلون بیا کول",
+  "documentLayoutSnap": "دقیق برابرول",
+  "documentLayoutZoom": "لویول",
+  "documentLayoutZoomIn": "لویول",
+  "documentLayoutZoomOut": "کوچنی کول",
+  "documentLayoutFitPage": "ټوله پاڼه ښودل",
+  "documentLayoutLayers": "پوړونه",
+  "documentLayoutLayerActions": "د پوړ کړنې",
+  "documentLayoutLayerEarlier": "یو پړاو شاته",
+  "documentLayoutLayerLater": "یو پړاو مخکې",
+  "documentLayoutDuplicate": "کاپي جوړول",
+  "documentLayoutUngroup": "ډله بېلول",
+  "documentLayoutAutoFlow": "خپلکار ترتیب",
+  "documentLayoutMoveRegion": "برخې ته لېږدول",
+  "documentLayoutGroupWith": "له بل توکي سره ډله…",
+  "documentLayoutCopy": "توکی کاپي کول",
+  "documentLayoutPaste": "توکی نښلول",
+  "documentLayoutTemplates": "بڼې",
+  "documentLayoutSessionOnly": "لنډمهاله · د طراح په بندېدو له منځه ځي",
+  "documentLayoutTemplateLibrary": "زما بڼې",
+  "documentLayoutImportLayout": "راوړل",
+  "documentLayoutExportAi": "وتل / مصنوعي ځیرکتیا",
+  "documentLayoutWorkingDraft": "اوسنۍ طرحه",
+  "documentLayoutKeepTemplate": "د بڼې په توګه ساتل",
+  "documentLayoutNoTemplates": "تر اوسه لنډمهاله بڼه نشته.",
+  "documentLayoutTemplateName": "د بڼې نوم",
+  "documentLayoutTemplateNameError": "له ۱ تر ۶۰ تورو نوم ولیکئ.",
+  "documentLayoutTemplateDuplicateName": "په دې نوم بڼه شته.",
+  "documentLayoutTemplateLimit": "تر ۱۲ لنډمهاله بڼې.",
+  "documentLayoutTemplateAssetLimit": "د بڼو انځورونه له ۱۰ مېګابایټو زیات دي.",
+  "documentLayoutTemplateMissing": "دا بڼه نور نشته.",
+  "documentLayoutTemplateActions": "د بڼې کړنې",
+  "documentLayoutOpenTemplate": "بڼه پرانیستل",
+  "documentLayoutOpenDefault": "اصلي بڼه پرانیستل",
+  "documentLayoutSessionDefault": "لنډمهاله اصلي بڼه",
+  "documentLayoutSetDefault": "لنډمهاله اصلي ټاکل",
+  "documentLayoutClearDefault": "اصلي ټاکنه لرې کول",
+  "documentLayoutRenameTemplate": "نوم بدلول",
+  "documentLayoutReplaceTemplate": "له اوسنۍ طرحې سره بدلول",
+  "documentLayoutReplaceTemplateNote": "لنډمهاله بڼه بدلېږي؛ اوسنۍ طرحه نه بدلېږي.",
+  "documentLayoutRemoveTemplate": "بڼه لرې کول",
+  "documentLayoutRemoveTemplateNote": "یوازې دا لنډمهاله بڼه لرې کېږي؛ اوسنۍ طرحه پاتې کېږي.",
+  "documentLayoutReplaceWorkingNote": "اوسنۍ طرحه بدلېږي. که په تاریخچه کې وي، په بېرته ګرځولو یې راوګرځوئ.",
+  "documentLayoutCancelAction": "لغوه کول",
+  "documentLayoutImportNote": "د ۱، ۲ یا ۳ نسخې یو JSON یا یو JSON کوډ بلاک ونښلوئ؛ تر پلي کولو مخکې مخکتنه وګورئ.",
+  "documentLayoutPortableImportNote": "د ۴ نسخې د بڼې یو JSON یا یو JSON کوډ بلاک ونښلوئ؛ تر پلي کولو مخکې مخکتنه وګورئ.",
+  "documentLayoutImportRejected": "بڼه ونه منل شوه",
+  "documentLayoutImportElement": "توکی",
+  "documentLayoutCopyRepairReport": "د مصنوعي ځیرکتیا لپاره د سمون راپور کاپي کړئ",
+  "documentLayoutImportTooLargeRetry": "متن سم کړئ یا لنډ ځواب ونښلوئ او بیا یې وګورئ.",
+  "documentLayoutImportPreviousSection": "مخکینۍ برخه",
+  "documentLayoutImportNextSection": "راتلونکې برخه",
+  "documentLayoutImportSampleMissing": "نمونوي ارزښت نشته",
+  "documentLayoutImportSampleEmpty": "نمونوي لړلیک تش دی",
+  "documentLayoutImportSampleTruncated": "نمونوي مخکتنه محدوده ده",
+  "documentLayoutImportRule": "منل شوی شرط",
+  "documentLayoutJsonInput": "د بڼې JSON",
+  "documentLayoutPasteJson": "نښلول",
+  "documentLayoutCheckJson": "بڼه کتل",
+  "documentLayoutJsonMalformed": "JSON ناسم دی؛ یوازې یو بشپړ جوړښت یا یو JSON کوډ بلاک بې اضافي متن ونښلوئ.",
+  "documentLayoutJsonTooLarge": "د بڼې اندازه یا د توکو شمېر له حده زیات دی.",
+  "documentLayoutJsonVersion": "یوازې د جوړښت ۱، ۲ او ۳ نسخې منل کېږي.",
+  "documentLayoutPortableJsonVersion": "دا کاري چاپېریال یوازې د جوړښت ۴ نسخه مني.",
+  "documentLayoutJsonUnknownField": "بڼه ناملاتړی ډګر لري.",
+  "documentLayoutJsonInvalid": "د بڼې یو ارزښت ناسم یا له حده بهر دی.",
+  "documentLayoutJsonStructure": "د توکو پېژند، ډلې او منل شوې برخې وګورئ.",
+  "documentLayoutJsonMissingAsset": "یو راجع شوی انځور په اوسنۍ طرحه کې نشته.",
+  "documentLayoutJsonStale": "طرحه یا متن بدل شو؛ بیا یې وګورئ.",
+  "documentLayoutValidPreview": "بڼه وکتل شوه · مخکتنه",
+  "documentLayoutPreviewNote": "یوازې نمونوي مخکتنه ده؛ اندازه او پرې کېدل وګورئ.",
+  "documentLayoutApplyLayout": "بڼه پلي کول",
+  "documentLayoutCopiedText": "کاپي شو",
+  "documentLayoutClipboardError": "د کاپي حافظه نشته؛ بیا هڅه وکړئ.",
+  "documentLayoutClipboardEmpty": "د کاپي حافظه تشه ده.",
+  "documentLayoutExportLayout": "اوسنۍ طرحه ایستل",
+  "documentLayoutExportNote": "JSON طرحه او ثابت متن لري، خو د انځور فایل نه لري. شخصي متن تر شریکولو مخکې وګورئ. انځورونه اصلي سرچینې غواړي.",
+  "documentLayoutCopyJson": "JSON کاپي کول",
+  "documentLayoutAiTemplate": "له مصنوعي ځیرکتیا سره طرحه",
+  "documentLayoutAiNote": "خوندي نمونه د پخوانیو بڼو او نمونوي معلوماتو ملاتړ کوي؛ اوسنۍ طرحه، د شرکت معلومات او انځورونه پکې نشته.",
+  "documentLayoutAiSteps": "پرامپټ کاپي کړئ ← مصنوعي ځیرکتیا ته یې ورکړئ ← د ځواب JSON دلته راوړئ او وګورئ. اتومات اړیکه نشته.",
+  "documentLayoutCopyAiPrompt": "د مصنوعي ځیرکتیا پرامپټ کاپي",
+  "documentLayoutBlankLayout": "نوې تشه طرحه",
+  "documentLayoutGallery": "چمتو بڼې",
+  "documentLayoutClassicManifest": "کلاسیکه بار پاڼه",
+  "documentLayoutModernManifest": "نوې بار پاڼه",
+  "documentLayoutTableReport": "جدولي راپور",
+  "documentLayoutFormalReport": "رسمي راپور",
+  "documentLayoutInventoryList": "د توکو او زېرمې لړلیک",
+  "documentLayoutMinimalDocument": "ساده سند",
+  "documentLayoutSampleCompany": "نمونوي شرکت",
+  "documentLayoutSampleDriver": "نمونوي چلوونکی",
+  "documentLayoutSampleOrigin": "نمونوي پیل ځای",
+  "documentLayoutSampleDestination": "نمونوي منزل",
+  "documentLayoutSampleItemOne": "کارتن",
+  "documentLayoutSampleItemTwo": "بستې",
+  "documentLayoutSampleUnitOne": "دانې",
+  "documentLayoutSampleUnitTwo": "بکس",
+  "documentLayoutSampleDescription": "نمونه",
+  "documentLayoutSampleSubject": "موضوع / مرجع",
+  "documentLayoutSampleNotes": "یادښتونه او څرګندونې",
+  "documentLayoutAdvanced": "نورې امستنې",
+  "documentLayoutSpecimenPreview": "د بڼې مخکتنه",
+  "documentLayoutSpecimenNote": "نوې سمون وړ طرحه، یوازې نمونوي معلومات.",
+  "documentLayoutHeightMode": "د لوړوالي ډول",
+  "documentLayoutFixedHeight": "ثابت لوړوالی",
+  "documentLayoutMinimumHeight": "لږ تر لږه لوړوالی (ملي متر)",
+  "documentLayoutAutoHeight": "د منځپانګې په اندازه",
+  "documentLayoutGap": "د توکو ترمنځ واټن (ملي متر)",
+  "documentLayoutCornerRadius": "د کونجونو ګردوالی (ملي متر)",
+  "documentLayoutCrossAlignment": "عمودي برابرول",
+  "documentLayoutMoveToGroup": "ډلې ته لېږدول",
+  "documentLayoutRootLayer": "د برخې اصلي پوړ",
+  "documentLayoutTypedAuthoringNote": "د نمونوي معلوماتو بڼه؛ بشپړې امستنې په راتلونکي پړاو کې.",
+  "documentLayoutRepeatedSample": "تکراري نمونوي ډله",
+  "documentLayoutDataWarning": "نمونوي معلومات نیمګړي، ناساز یا محدود دي",
+  "documentLayoutDataSource": "د نمونوي معلوماتو سرچینه",
+  "documentLayoutSampleCargo": "د بار توکي",
+  "documentLayoutSampleTransactions": "نمونوي راکړې ورکړې",
+  "documentLayoutSampleSummaries": "نمونوي لنډیزونه",
+  "documentLayoutNoData": "اصلي منځپانګه",
+  "documentLayoutScalarFields": "د سند معلومات",
+  "documentLayoutRowFields": "د هر کتار معلومات",
+  "documentLayoutAuthoringRejected": "دا بدلون د اوسنۍ بڼې لپاره سم نه دی؛ د ډلې یا معلوماتو امستنې وګورئ.",
+  "documentLayoutAddColumn": "ستنه زیاتول",
+  "documentLayoutFixedWidth": "ثابت پلنوالی (ملي متر)",
+  "documentLayoutColumnHeading": "د ستنې سرلیک",
+  "documentLayoutHeaderStyle": "د سرلیک بڼه",
+  "documentLayoutBodyStyle": "د خانې بڼه",
+  "documentLayoutLineHeight": "د کرښو واټن",
+  "documentLayoutWrapText": "اوږد متن په کرښو کې",
+  "documentLayoutMaxLines": "د کرښو زیات حد (۰ = خپلکار)",
+  "documentLayoutOverflowClip": "اضافي متن پرې کول",
+  "documentLayoutOverflowEllipsis": "درې ټکي ښودل",
+  "documentLayoutInheritStyle": "اصلي بڼې ته بېرته تګ",
+  "documentLayoutPageFlow": "د مخونو ترتیب",
+  "documentLayoutKeepTogether": "یوځای وساتئ",
+  "documentLayoutBreakBefore": "له دې مخکې نوی مخ",
+  "documentLayoutBreakAfter": "له دې وروسته نوی مخ",
+  "documentLayoutChangeSource": "نمونوي سرچینه بدلول",
+  "documentLayoutReplaceSourceNote": "د سرچینې بدلون ستنې یا شرطونه بدلوي. بېرته ګرځول پخوانۍ امستنې راولي.",
+  "documentLayoutRepeatColumnNote": "د ډلې د تکرار لپاره لومړی عمودي ترتیب وټاکئ.",
+  "documentLayoutApplyChange": "پلي کول",
+  "documentLayoutInvalidValue": "سم ارزښت ولیکئ",
+  "documentLayoutValueFormat": "د ارزښت ښودنه",
+  "documentLayoutStandardFormat": "عادي",
+  "documentLayoutSignedFormat": "له مثبت/منفي نښې سره",
+  "documentLayoutCodeFormat": "د حالت کوډ",
+  "documentLayoutFontFamily": "لیک: وزیر",
+  "documentLayoutStyleRules": "شرطي بڼه",
+  "documentLayoutAddRule": "شرط زیاتول",
+  "documentLayoutEditRule": "شرط سمول",
+  "documentLayoutEqualTo": "سره برابر",
+  "documentLayoutLessThan": "څخه کم",
+  "documentLayoutGreaterThan": "څخه زیات",
+  "documentLayoutCompareValue": "سره پرتله",
+  "documentLayoutSampleMoneyValue": "نمونوي اندازه (لکه 125.50)",
+  "documentLayoutCurrencyCode": "د اسعارو کوډ (لکه AFN)",
+  "documentLayoutSampleDateValue": "نمونوي نېټه (YYYY-MM-DD)",
+  "documentLayoutRulePriority": "لومړی برابر شرط پلي کېږي.",
+  "documentLayoutLayoutWarnings": "د مخکتنې خبرتیاوې",
+  "documentLayoutIncompatibleSample": "نمونوي ارزښت ناساز دی",
+  "documentLayoutTableTooWide": "ستنې په جدول کې نه ځایېږي",
+  "documentLayoutUnmeasuredContent": "منځپانګه اندازه نه شوه",
+  "documentLayoutRebindFields": "د معلوماتو بیا ټاکل",
+  "documentLayoutRebindNote": "د هر توکي لپاره بدیل معلومات یا اصلي منځپانګه وټاکئ. برابر معلومات او شرطونه ساتل کېږي. ټول بدلونونه یوځای پلي کېږي.",
+  "documentLayoutRebindClear": "اصلي منځپانګې ته بېرته تګ",
+  "documentLayoutRowRebind": "د کتار معلومات",
+  "documentLayoutCurrentField": "اوسني معلومات",
+  "documentLayoutTableHeightNote": "د اوږدې تشریح لپاره د منځپانګې په اندازه لوړوالی وټاکئ.",
+  "documentLayoutGroupDrop": "دې ډلې ته لېږدول",
+  "documentLayoutComplexStatement": "پېچلی نمونوي حساب",
+  "documentLayoutFlowPreviewNote": "یوازې د څرګندو مخ ماتونو مخکتنه؛ اوږده منځپانګه په خپله نه وېشل کېږي. دا چاپ نه دی.",
+  "documentLayoutFlowSection": "برخه",
+  "documentLayoutAiOrientation": "د کاغذ لوری",
+  "documentLayoutAiLanguage": "د بڼې ژبه",
+  "documentLayoutAiBrief": "د طرحې تشریح (اختیاري)",
+  "documentLayoutAiBriefHint": "لکه سرلیک، پنځه ستنې جدول او دوه لنډیز کارتونه",
+  "documentLayoutAiBriefInvalid": "تر ۱۲۰۰ تورو پورې ساده تشریح ولیکئ.",
+  "documentLayoutAiPrivacy": "ستاسې تشریح هماغسې کاپي کېږي. نومونه، حساب معلومات یا حقیقي اسناد مه لیکئ. که اړتیا وي، له شخصي معلوماتو پاک انځور مصنوعي ځیرکتیا ته جلا ورکړئ.",
+  "documentLayoutAiTenantUnavailable": "فعال شرکت نشته؛ د سند طرحه بیا پرانیزئ.",
+  "documentLayoutAiUnderstanding": "ستاسې غوښتنه کتل کېږي…",
+  "documentLayoutAiBuilding": "طرحه چمتو کېږي…",
+  "documentLayoutAiChecking": "طرحه کتل کېږي…",
+  "documentLayoutAiReviewTitle": "وړاندیز شوې طرحه وګورئ",
+  "documentLayoutAiLimited": "طرحه وکتل شوه؛ د نورو سمونونو وخت پای ته ورسېد.",
+  "documentLayoutAiQualityNote": "له پلي کولو مخکې د متن اندازه، لوستلو وړتیا او واټنونه وګورئ.",
+  "documentLayoutAiUnableTitle": "طرحه پلې نه شوه",
+  "documentLayoutAiStale": "سند یا شرکت بدل شوی. له اوسني سند سره بیا پیل وکړئ.",
+  "documentLayoutAiNoBudget": "په ټاکلي وخت کې سمه طرحه چمتو نه شوه؛ ساده غوښتنه ولیکئ.",
+  "documentLayoutAiNeedsReview": "دا غوښتنه نورو معلوماتو یا د مصنوعي ځیرکتیا اړیکې ته اړتیا لري؛ روښانه یې کړئ یا عادي طرحه جوړه کړئ.",
+  "documentLayoutAiFailed": "سمه طرحه چمتو نه شوه؛ ستاسې سند نه دی بدل شوی.",
+  "documentLayoutAiNewDesign": "نوې طرحه",
+  "documentLayoutAiImproveDesign": "اوسنۍ طرحه سمه کړئ",
+  "documentLayoutAiLocalNote": "د ساده طرحې لپاره تشریح تشه پرېږدئ. لومړنۍ طرحه بې انټرنېټه کار کوي؛ پرمختللې غوښتنې اړیکې ته اړتیا لرلای شي.",
+  "documentLayoutAiEditNote": "یو ځانګړی بدلون ولیکئ. تر تایید پورې اوسنۍ طرحه نه بدلېږي.",
+  "documentLayoutAiEditHint": "لکه A5 افقي کاغذ، نښان لرې کړئ",
+  "documentLayoutAiLocalHint": "لکه A5 افقي، ساده طرحه، بې نښان او جدول",
+  "documentLayoutAiSettings": "د طرحې امستنې",
+  "documentLayoutAiDocumentType": "د سند ډول",
+  "documentLayoutAiGeneric": "عمومي سند",
+  "documentLayoutAiInvoice": "د کرایې بل",
+  "documentLayoutAiReport": "راپور",
+  "documentLayoutAiAuto": "اتومات",
+  "documentLayoutAiGenerate": "طرحه جوړه کړئ",
+  "documentLayoutAiRetry": "بیا هڅه وکړئ",
+  "documentLayoutAiDefaultDesign": "ساده عادي طرحه جوړه کړئ",
+  "documentLayoutUnifiedTitle": "د سند مخکتنه",
+  "documentLayoutUnifiedSampleNote": "یوازې نمونه؛ د شرکت اصلي معلومات نه دي. مخکتنه ۹۶ او ازمایښتي PDF ۳۰۰ DPI.",
+  "documentLayoutUnifiedClose": "تړل",
+  "documentLayoutUnifiedError": "مخکتنه پرانیستل نه شوه",
+  "documentLayoutUnifiedThumbnails": "مخونه",
+  "documentLayoutUnifiedJump": "مخ ته تلل",
+  "documentLayoutUnifiedFitWidth": "د پلنوالي ښودل",
+  "documentLayoutUnifiedInvalidPage": "د مخ سمه شمېره ولیکئ",
+  "documentLayoutUnifiedPdfWorking": "ازمایښتي PDF جوړېږي",
+  "documentLayoutUnifiedPdfDone": "ازمایښتي PDF وکتل شو؛ لنډمهالی فایل پاک شو. څه خوندي یا شریک نه شول.",
+  "documentLayoutUnifiedPdf": "ازمایښتي PDF",
+  "documentLayoutUnifiedActions": "د وتنې کړنې",
+  "documentLayoutUnifiedSave": "خوندي کول",
+  "documentLayoutUnifiedShare": "شریکول",
+  "documentLayoutUnifiedPrint": "چاپ",
+  "documentLayoutUnifiedUnavailable": "لا چمتو نه دی",
+  "documentLayoutUnifiedOpen": "رنګول شوي مخونه وګورئ",
+  "documentLayoutOutputCenter": "چاپ او اسناد",
+  "documentLayoutOutputTemplates": "د سند قالبونه",
+  "documentLayoutOutputTemplateNote": "د شرکت د قالبونو اوسنۍ برخه پرانیزئ. د قالبونو زېرمه نه بدلېږي.",
+  "documentLayoutOutputPdfSettings": "د PDF امستنې",
+  "documentLayoutOutputPrinterSettings": "د چاپګر امستنې",
+  "documentLayoutOutputQualityNote": "لوړ DPI د انځور جزئیات ښه کوي او ښايي د فایل حجم او حافظه زیاته کړي. د کاغذ اندازه نه بدلېږي.",
+  "documentLayoutOutputGeneral": "عمومي تلواله",
+  "documentLayoutOutputPdfQuality": "د PDF کیفیت",
+  "documentLayoutOutputPreviewQuality": "د مخکتنې کیفیت",
+  "documentLayoutOutputInherit": "تلواله وکاروئ",
+  "documentLayoutOutputEffective": "اوسنی کیفیت",
+  "documentLayoutOutputReset": "دا برخه تلوالې ته ستنه کړئ",
+  "documentLayoutOutputLoadFailed": "امستنې ونه لوستل شوې یا خوندي نه شوې. بیا هڅه وکړئ.",
+  "documentLayoutOutputPrinterNote": "د چاپګر ټاکنه د همدې وسیلې او حساب لپاره ده. دلته چاپ فعال نه دی.",
+  "documentLayoutOutputPrinterFailed": "د چاپګر موندنه ناکامه شوه.",
+  "documentLayoutOutputSystemPrinter": "دا وسیله د سیستم د چاپ کړکۍ کاروي؛ مستقیم ټاکل نشته.",
+  "documentLayoutOutputNoPrinters": "سیستم هېڅ چاپګر ونه ښود.",
+  "documentLayoutOutputSavedUnavailable": "خوندي چاپګر نشته. بل وټاکئ یا یې پاک کړئ.",
+  "documentLayoutOutputSystemDefault": "د سیستم تلواله",
+  "documentLayoutOutputClearPrinter": "خوندي چاپګر پاک کړئ",
+  "documentLayoutOutputRefreshPrinters": "چاپګرونه تازه کړئ",
+  "documentLayoutOutputDriverNote": "اوسنی API د نسخو شمېر، د حرارتي ډرایور امستنې او د چاپګر DPI نه وړاندې کوي. د PDF DPI د چاپګر DPI نه دی.",
+  "documentLayoutOutputBusinessPrinting": "د لوګو او بارلیک اوسنۍ امستنې",
+  "documentLayoutOutputReceipt": "رسید",
+  "documentLayoutOutputPayment": "تادیه",
+  "documentLayoutOutputExpense": "لګښت",
+  "documentLayoutOutputWaybill": "بارلیک",
+  "documentLayoutOutputInvoice": "د کرایې بل",
+  "documentLayoutOutputStatement": "د شخص حساب",
+  "documentLayoutOutputReport": "راپور",
+  "documentLayoutOutputTrip": "سفر",
+  "documentLayoutOutputOther": "عمومي سند",
+  "documentLayoutOutputSampleOnly": "یوازې نمونه؛ د شرکت اصلي معلومات نه دي.",
+  "wnHealthTitle": "د وینډوز د خبرتیاوو حالت",
+  "wnHealthIntro": "یوازې د وینډوز تنظیمات کتل کېږي؛ هېڅ تنظیم په خپله نه بدلېږي.",
+  "wnHealthApp": "د ترانزیتي خبرتیاوې",
+  "wnHealthAudio": "غږ او د غږ کچه",
+  "wnHealthFocus": "تمرکز او مزاحمت",
+  "wnHealthNotifications": "د خبرتیا ښودلو اجازه",
+  "wnHealthBanners": "پر پرده خبرتیا",
+  "wnHealthCenter": "د خبرتیاوو مرکز",
+  "wnHealthSound": "د خبرتیا غږ",
+  "wnHealthPriority": "لومړیتوب",
+  "wnHealthCount": "د ښودل کېدونکو خبرتیاوو شمېر",
+  "wnHealthFocusAssist": "د تمرکز حالت (Focus Assist)",
+  "wnHealthDnd": "مزاحمت مه کوئ",
+  "wnHealthPriorityList": "د تمرکز پر مهال اجازه لرونکي پروګرامونه",
+  "wnHealthMute": "د سیسټم غږ بندول",
+  "wnHealthVolume": "د سیسټم د غږ کچه",
+  "wnHealthSystemSoundsMute": "د سیسټم غږونه بند",
+  "wnHealthSystemSoundsVolume": "د سیسټم د غږونو کچه",
+  "wnHealthAppMute": "په مکسر کې د پروګرام غږ بند",
+  "wnHealthAppVolume": "په مکسر کې د پروګرام د غږ کچه",
+  "wnHealthUnknown": "نامعلوم",
+  "wnHealthManual": "په وینډوز کې یې وګورئ",
+  "wnHealthUnsupported": "ملاتړ نه لري",
+  "wnHealthBlocked": "د سیسټم د تګلارې له مخې بند",
+  "wnHealthDenied": "لاسرسی رد شو",
+  "wnHealthError": "کتنه ناکامه شوه",
+  "wnHealthEnabled": "فعال",
+  "wnHealthDisabled": "غیرفعال",
+  "wnHealthMuted": "غږ بند دی",
+  "wnHealthUnmuted": "غږ بند نه دی",
+  "wnHealthRefresh": "بیا کتنه",
+  "wnHealthGuide": "د تنظیماتو لارښود",
+  "wnHealthOpenNotifications": "د وینډوز د خبرتیاوو تنظیمات",
+  "wnHealthOpenMixer": "د غږ مکسر",
+  "wnHealthOpenFocus": "د تمرکز تنظیمات",
+  "wnHealthTest": "ازمایښتي خبرتیا",
+  "wnHealthCopy": "د تشخیص معلومات کاپي کړئ",
+  "wnHealthCopied": "معلومات کاپي شول",
+  "wnHealthOpenQuestion": "د وینډوز تنظیمات پرانیستل شي؟",
+  "wnHealthOpenMessage": "یوازې تنظیمات پرانیستل کېږي. که غواړئ، خپله یې بدل کړئ؛ ترانزیتي هېڅ تنظیم نه بدلوي.",
+  "wnHealthOpen": "تنظیمات پرانیستل",
+  "wnHealthCancel": "لغوه کول",
+  "wnHealthClose": "تړل",
+  "wnHealthTestSent": "وینډوز ته واستول شوه؛ ښودنه، غږ او د خبرتیاوو مرکز خپله وګورئ.",
+  "wnHealthTestFailed": "ازمایښتي خبرتیا ونه لېږل شوه.",
+  "wnHealthLaunchFailed": "تنظیمات پرانیستل نه شول؛ له وینډوز څخه یې په خپله پرانیزئ.",
+  "wnHealthAudioNote": "یوازې اصلي غږیزه وسیله کتل کېږي. د پروګرام غږ د خبرتیا له غږ سره یو شان نه دی.",
+  "wnHealthGuideApp": "د وینډوز Settings کې System او Notifications ته لاړ شئ، Transity وټاکئ. که شته وي، پر پرده خبرتیا، مرکز او غږ فعال کړئ. High او ۲۰ یوازې هغه مهال غوره کړئ چې وینډوز یې وړاندې کوي.",
+  "wnHealthGuide10": "وینډوز ۱۰: په Focus Assist کې Priority only او د لومړیتوب لېست وګورئ. که شته وي او غواړئ، ترانزیتي ورزیات کړئ. Alarms only ښايي خبرتیا بنده کړي.",
+  "wnHealthGuide11": "وینډوز ۱۱: په Notifications کې Do Not Disturb او Set priority notifications وګورئ. که شته وي او غواړئ، ترانزیتي ورزیات کړئ. یوازې High لومړیتوب د DND استثنا نه ده.",
+  "wnHealthNoUndo": "خپلواک بدلون یا بېرته ګرځول نشته؛ د وینډوز تنظیماتو بدلونونه هلته بېرته وګرځوئ.",
+  "wnHealthChecking": "وینډوز کتل کېږي…",
+  "wnHealthHigh": "High، که شته وي",
+  "wnHealthCount20": "۲۰، که شته وي",
+  "wnHealthNoSession": "اړونده غږیزه ناسته ونه موندل شوه",
+  "wnHealthNoDevice": "اصلي غږیزه وسیله نشته",
+  "wnHealthUserDisabled": "د وینډوز کارن لپاره غیرفعال دی",
+  "wnHealthAppDisabled": "د ترانزیتي لپاره غیرفعال دی",
+  "wnHealthSenderNotReady": "خبرتیا لېږونکی چمتو نه دی",
+  "officialTemplateLibrarySyntheticPreview": "ازمایښتي مخکتنه",
+  "officialTemplateLibraryClose": "تړل",
+  "officialTemplateLibraryPartyStatement": "د مشتری حساب",
+  "officialTemplateLibraryWaybill": "بارلیک",
+  "officialTemplateLibraryFreightInvoice": "د کرایې بل",
+  "officialTemplateLibraryReceipt": "رسید",
+  "officialTemplateLibraryPayment": "تادیه",
+  "officialTemplateLibraryExpense": "لګښت",
+  "officialTemplateLibraryCompanyReport": "د شرکت راپور",
+  "officialTemplateLibraryLedgerReport": "د حسابونو راپور",
+  "officialTemplateLibraryOperationalReport": "عملياتي راپور",
+  "officialTemplateLibraryAnalysisReport": "تحلیلي راپور",
+  "officialTemplateLibraryOverviewReport": "عمومي راپور",
+  "officialTemplateLibraryUnavailable": "نشته",
+  "officialTemplateLibraryTemplate": "قالب",
+  "officialTemplateLibraryPublished": "خپور شوی",
+  "officialTemplateLibraryRetired": "تقاعد شوی",
+  "officialTemplateLibrarySafetyWithdrawn": "امنیتي لغوه شوی",
+  "officialTemplateLibraryBeta": "ازمایښتي",
+  "officialTemplateLibraryStable": "ثابت",
+  "officialTemplateLibraryNotAvailableForUse": "د کار وړ نه دی",
+  "officialTemplateLibraryPreview": "مخکتنه",
+  "officialTemplateLibraryInstalled": "نصب شوی",
+  "officialTemplateLibraryUpdate": "تازه کول",
+  "officialTemplateLibraryDownload": "ښکته کول",
+  "officialTemplateLibraryTemplates": "قالبونه",
+  "officialTemplateLibraryRefresh": "تازه کول",
+  "officialTemplateLibraryOfficial": "رسمي قالبونه",
+  "officialTemplateLibraryInstalled2": "نصب شوي",
+  "officialTemplateLibrarySearchTemplates": "قالب ولټوئ",
+  "officialTemplateLibraryAllCategories": "ټول وېشونه",
+  "officialTemplateLibraryAllChannels": "ټول چینلونه",
+  "officialTemplateLibraryOfflineLastObservedCatalog": "افلاین: وروستی لېست",
+  "officialTemplateLibraryCouldNotCompleteTheRequest": "غوښتنه بشپړه نه شوه.",
+  "officialTemplateLibraryRetry": "بیا هڅه",
+  "officialTemplateLibraryDownloadingTemplate": "قالب ښکته کېږي",
+  "officialTemplateLibraryCancel": "لغوه",
+  "officialTemplateLibraryNoTemplates": "قالب نشته",
+  "officialTemplateLibraryTryAnotherDocumentTypeOrRefresh": "د سند بل ډول وټاکئ یا تازه یې کړئ.",
+  "officialTemplateLibraryMoreTemplates": "نور قالبونه",
+  "officialTemplateLibraryInstallTheNewVersion": "نوې نسخه نصب شي؟",
+  "officialTemplateLibraryConfirm": "تایید",
+  "officialTemplateLibraryLocalName": "محلي نوم",
+  "officialTemplateLibraryName": "نوم",
+  "officialTemplateLibrarySave": "خوندي کول",
+  "officialTemplateLibraryRestoreThePreviousVersion": "پخوانۍ نسخه بېرته راوستل شي؟",
+  "officialTemplateLibraryRemoveThisTemplateFromThisDevice": "قالب له دې وسیلې لرې شي؟",
+  "officialTemplateLibraryIncompatible": "ناسازګار",
+  "officialTemplateLibraryDefault": "تلواله",
+  "officialTemplateLibraryUpdateAvailable": "نوې نسخه شته",
+  "officialTemplateLibraryCurrentSelection": "ټاکل شوی قالب",
+  "officialTemplateLibraryUseTemplate": "قالب وکاروئ",
+  "officialTemplateLibraryActions": "کړنې",
+  "officialTemplateLibraryTemplateDetails": "د قالب معلومات",
+  "officialTemplateLibraryUseAsDefault": "د تلوالې په توګه وټاکئ",
+  "officialTemplateLibraryRenameLocally": "محلي نوم بدلول",
+  "officialTemplateLibraryRestoreOriginalName": "اصلي نوم بېرته راوستل",
+  "officialTemplateLibraryClearDefault": "تلواله پاکول",
+  "officialTemplateLibraryRestorePreviousVersion": "پخوانۍ نسخه بېرته راوستل",
+  "officialTemplateLibraryRemoveFromDevice": "له وسیلې لرې کول",
+  "officialTemplateLibraryDownloadSize": "د ښکته کولو کچه",
+  "officialTemplateLibraryPreviousVersion": "پخوانۍ نسخه",
+  "officialTemplateLibraryLatestAvailableVersion": "وروستۍ شته نسخه",
+  "officialTemplateLibraryLatestVersionNotChecked": "وروستۍ نسخه نه ده کتل شوې",
+  "officialTemplateLibraryNoNewerCompatibleVersionObserved": "نوې سازګاره نسخه ونه موندل شوه",
+  "officialTemplateLibraryThisTemplateIsNotAvailable": "دا قالب د لاسرسي وړ نه دی.",
+  "officialTemplateLibraryBrowseTemplates": "قالبونه وګورئ",
+  "officialTemplateLibraryDownloadCancelled": "ښکته کول لغوه شول",
+  "officialTemplateLibraryBrowseOfficialTemplates": "رسمي قالبونه وګورئ",
+  "eduTitle": "د ترانزیټي زده کړو مرکز",
+  "eduComingSoon": "زده کړې جوړېږي؛ ډېر ژر به چمتو شي.",
+  "eduSearch": "د زده کړو لټون",
+  "eduAll": "ټول",
+  "eduNoResults": "هیڅ زده کړه ونه موندل شوه.",
+  "eduUnavailable": "د زده کړو لیدلو لپاره انټرنېټ سره وصل شئ یا بیا هڅه وکړئ.",
+  "eduRetry": "بیا هڅه وکړئ",
+  "eduRefresh": "تازه کول",
+  "eduMenu": "مینو پرانیستل",
+  "eduPlaybackError": "ویډیو ونه غږېده. انټرنېټ یا پلیر وګورئ او بیا هڅه وکړئ."
+}

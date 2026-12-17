@@ -1,0 +1,4843 @@
+{
+  "documentLayoutRelativeWidth": "Relative width",
+  "documentLayoutGroup": "Group",
+  "documentLayoutInspectorLayout": "Layout",
+  "documentLayoutWidthMode": "Width mode",
+  "documentLayoutColorCurrent": "Current",
+  "documentLayoutColorNew": "New color",
+  "documentLayoutColorSpectrum": "Color spectrum",
+  "documentLayoutColorHue": "Color hue",
+  "documentLayoutColorSaturation": "Color intensity",
+  "documentLayoutColorBrightness": "Brightness",
+  "documentLayoutAppearance": "Appearance",
+  "documentLayoutContent": "Content",
+  "documentLayoutRegionSettings": "Region settings",
+  "documentLayoutExtent": "Region size (mm)",
+  "documentLayoutFont": "Font size (pt)",
+  "documentLayoutBold": "Bold",
+  "documentLayoutItalic": "Italic",
+  "documentLayoutInk": "Text color",
+  "documentLayoutFill": "Background",
+  "documentLayoutBorderColor": "Border color",
+  "documentLayoutBorder": "Borders (mm)",
+  "documentLayoutPadding": "Inner spacing (mm)",
+  "documentLayoutMargin": "Outer spacing (mm)",
+  "documentLayoutHeight": "Height (mm)",
+  "documentLayoutWidth": "Width (%)",
+  "documentLayoutOpacity": "Opacity (%)",
+  "documentLayoutAlign": "Alignment",
+  "documentLayoutStart": "Start",
+  "documentLayoutCenter": "Center",
+  "documentLayoutEnd": "End",
+  "documentLayoutLiteral": "Fixed text",
+  "documentLayoutBinding": "Data field",
+  "documentLayoutPageNumber": "Page number",
+  "documentLayoutTextValue": "Text",
+  "documentLayoutManifestNumber": "Manifest number",
+  "documentLayoutDriverName": "Driver name",
+  "documentLayoutVehicleNumber": "Vehicle number",
+  "documentLayoutCargoOrigin": "Origin",
+  "documentLayoutCargoDestination": "Destination",
+  "documentLayoutCompanyLogo": "Company logo (sample)",
+  "documentLayoutLocalImage": "Custom image",
+  "documentLayoutImageFit": "Image fit",
+  "documentLayoutContain": "Fit inside",
+  "documentLayoutCover": "Fill and crop",
+  "documentLayoutStretch": "Stretch",
+  "documentLayoutPickImage": "Choose image",
+  "documentLayoutImageError": "Image unavailable or exceeds draft limits (2 MB per image; 10 MB total).",
+  "documentLayoutImageMissing": "No custom image",
+  "documentLayoutClearImage": "Remove image",
+  "documentLayoutHorizontal": "Horizontal",
+  "documentLayoutVertical": "Vertical",
+  "documentLayoutAddChild": "Add to group",
+  "documentLayoutColumns": "Columns",
+  "documentLayoutUnit": "Unit",
+  "documentLayoutDescription": "Description",
+  "documentLayoutHeaderColor": "Table header color",
+  "documentLayoutStriped": "Alternating rows",
+  "documentLayoutGridLines": "Grid lines",
+  "documentLayoutRepeatTableHeader": "Repeat table header",
+  "documentLayoutTop": "Top",
+  "documentLayoutRight": "Right",
+  "documentLayoutBottom": "Bottom",
+  "documentLayoutLeft": "Left",
+  "documentLayoutTransparent": "Transparent",
+  "documentLayoutCustomColor": "Custom color (RRGGBB)",
+  "documentLayoutInvalidColor": "Enter six hexadecimal digits",
+  "documentLayoutApply": "Apply",
+  "documentLayoutClipped": "Content exceeds the preview region",
+  "documentLayoutNone": "None",
+  "documentLayoutBlack": "Black",
+  "documentLayoutWhite": "White",
+  "documentLayoutEmerald": "Emerald",
+  "documentLayoutNavy": "Navy",
+  "documentLayoutGray": "Gray",
+  "documentLayoutRed": "Red",
+  "documentLayoutRepeatNote": "Repeat rules apply when pagination is connected.",
+  "documentLayoutTitle": "Document layouts",
+  "documentLayoutDraft": "Sample draft · not saved",
+  "documentLayoutElements": "Elements",
+  "documentLayoutProperties": "Properties",
+  "documentLayoutPaper": "Paper",
+  "documentLayoutPortrait": "Portrait",
+  "documentLayoutLandscape": "Landscape",
+  "documentLayoutRegions": "Document regions",
+  "documentLayoutAdd": "Add element",
+  "documentLayoutSelectedRegion": "Selected region",
+  "documentLayoutEmpty": "No elements here",
+  "documentLayoutRepeat": "Repeat on pages",
+  "documentLayoutRemove": "Remove element",
+  "documentLayoutSample": "Sample data",
+  "documentLayoutMenu": "Open menu",
+  "documentLayoutLimit": "Draft element limit reached",
+  "documentLayoutCompany": "Company name",
+  "documentLayoutManifest": "Freight manifest",
+  "documentLayoutFieldSample": "Reference · sample",
+  "documentLayoutItem": "Item",
+  "documentLayoutQty": "Quantity",
+  "documentLayoutSignature": "Signature / stamp",
+  "documentLayoutRegionHeader": "Header",
+  "documentLayoutRegionBody": "Body",
+  "documentLayoutRegionFooter": "Footer",
+  "documentLayoutRegionTopEdge": "Top edge",
+  "documentLayoutRegionBottomEdge": "Bottom edge",
+  "documentLayoutRegionLeftEdge": "Left edge",
+  "documentLayoutRegionRightEdge": "Right edge",
+  "documentLayoutElementKindText": "Text",
+  "documentLayoutElementKindField": "Data field",
+  "documentLayoutElementKindImage": "Image / logo",
+  "documentLayoutElementKindTable": "Table",
+  "documentLayoutElementKindLine": "Line",
+  "documentLayoutElementKindBox": "Frame",
+  "documentLayoutElementKindSpacer": "Space",
+  "documentLayoutRepeatFirstPage": "First page",
+  "documentLayoutRepeatEveryPage": "Every page",
+  "documentLayoutRepeatLastPage": "Last page",
+  "@@locale": "en",
+  "portalTrackingTitle": "Transity trip tracking",
+  "portalTrackingText": "Your active trip location is being shared with your company.",
+  "portalFollowVehicle": "Follow vehicle",
+  "portalStopFollowing": "Stop following",
+  "portalStaleLocation": "Location is old",
+  "portalLiveLocation": "Location is current",
+  "portalCurrentSpeed": "Current speed",
+  "portalLastLocationTime": "Last location",
+  "portalMapUnavailable": "Map is available on Android and iOS.",
+  "portalSpeedUnit": "km/h",
+  "portalReceivable": "The company owes you",
+  "portalPayable": "You owe the company",
+  "portalNoBalance": "No balance",
+  "portalHome": "Home",
+  "portalProfile": "Profile",
+  "portalDriver": "Driver",
+  "portalMerchant": "Merchant",
+  "portalUsername": "Username",
+  "portalUsernameAvailable": "Username is available.",
+  "portalUsernameTaken": "This username is taken. Choose another one.",
+  "portalUsernameInvalid": "Use 3–50 letters, digits, dots, dashes or underscores.",
+  "portalUsernameCheckFailed": "Could not check this username. Check your connection and try again.",
+  "portalUsernameRetry": "Check again",
+  "portalAccountEmailTaken": "This email is already in use. Choose another one.",
+  "portalTrackingActive": "GPS tracking is active",
+  "portalTrackingStopped": "GPS tracking is stopped",
+  "portalActiveTrip": "Active trip",
+  "portalActiveShipments": "Current shipments",
+  "portalNoActiveTrip": "No active trip is assigned to you.",
+  "portalNoActiveShipments": "No current shipments.",
+  "portalVehicle": "Vehicle",
+  "portalExpectedArrival": "Expected arrival",
+  "portalAverageSpeed": "Estimated average speed",
+  "portalCargo": "Cargo",
+  "portalTripLegs": "Trip legs",
+  "portalVehicleLocation": "Vehicle location",
+  "adminResetSend": "Email password reset link",
+  "adminResetSent": "A reset link was sent to this user's email.",
+  "adminResetFailed": "Could not send the reset link. Try again.",
+  "abt_appName": "KarSaz",
+  "@abt_appName": {
+    "description": "The name of the application"
+  },
+  "abt_version": "Version",
+  "@abt_version": {
+    "description": "Version label"
+  },
+  
+  "preparingWorkspaceProgress": "Preparing your workspace… {percent}%",
+  "@preparingWorkspaceProgress": {
+    "description": "Progress message shown while preparing the workspace.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorialNext": "Next",
+"tutorialPrevious": "Previous",
+"tutorialFinish": "Finish",
+"tutorialReplay": "Replay",
+"tutorialWaitForAction": "Waiting for your action...",
+"tutorialOfflineAudio": "Offline audio",
+"tutorialExit": "Exit",
+"tutorialConfirm": "Confirm",
+
+  "customization": "Customization",
+  
+  "settingThingsUpProgress": "Setting things up… {percent}%",
+  "@settingThingsUpProgress": {
+    "description": "Progress message shown while the app is being prepared.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "smartAssistantTitle": "Smart Assistant",
+  "@smartAssistantTitle": {"description": "App bar title on the Smart Assistant settings page."},
+
+  "smartAssistantHeroTitle": "Karsaz Smart Assistant",
+  "smartAssistantHeroSubtitle": "Your guide at every step",
+
+  "smartAssistantPreparingAudio": "Preparing audio files…",
+  "smartAssistantAudioReady": "Audio files are ready",
+  "smartAssistantDownloadingAudio": "Downloading audio files…",
+  "smartAssistantPreparingGuide": "Preparing the guide…",
+  "smartAssistantAudioMaybeCached": "The audio may already be downloaded",
+
+  "smartAssistantIntroTitle": "Assistant guide",
+  "smartAssistantReadyTitle": "You're ready!",
+  "smartAssistantStepCounter": "{current}/{total}",
+  "@smartAssistantStepCounter": {
+    "description": "Step counter shown in the intro dialog, e.g. 2/4.",
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "smartAssistantCancel": "Cancel",
+  "smartAssistantContinue": "Continue",
+  "smartAssistantStart": "Start!",
+
+  "smartAssistantEnableCardTitle": "Turn on the assistant",
+  "smartAssistantEnableCardDesc": "Turn the guided assistant on or off",
+  "smartAssistantEnabledLabel": "Assistant is on",
+  "smartAssistantDisabledLabel": "Assistant is off",
+
+  "smartAssistantDownloadCardTitle": "Download tutorials",
+  "smartAssistantDownloadCardDesc": "Download the audio files for offline use",
+  "smartAssistantCancelDownload": "Cancel download",
+  "smartAssistantAudioReadyLine": "Audio tutorials are ready to use",
+  "smartAssistantUpdateTutorials": "Update tutorials",
+  "smartAssistantDownloadCancelled": "Download cancelled",
+  "smartAssistantDownloadError": "Download failed",
+  "smartAssistantResumeDownload": "Resume download",
+  "smartAssistantDownloadTutorials": "Download tutorials",
+  "smartAssistantDownloadDialogTitle": "Download audio tutorials",
+  "smartAssistantDownloadDialogBody": "Allow the tutorial audio files to be saved on this device for offline use?",
+  "smartAssistantDownload": "Download",
+  "smartAssistantDownloadInfoTitle": "Downloading audio files",
+
+  "smartAssistantClearCacheCardTitle": "Clear cached audio",
+  "smartAssistantClearCacheCardDesc": "Delete the downloaded audio files",
+  "smartAssistantClearCacheButton": "Clear cache",
+  "smartAssistantClearCacheDialogTitle": "Clear cached audio",
+  "smartAssistantClearCacheDialogBody": "Are you sure you want to delete all downloaded audio files?\n\nThey'll be downloaded again the next time you need them.",
+  "smartAssistantClearCacheConfirm": "Clear",
+  "smartAssistantClearCacheSuccess": "Cache cleared successfully",
+  "smartAssistantCacheInfoTitle": "Managing storage",
+
+  "smartAssistantGotIt": "Got it",
+
+  "smartAssistantUsageGuideTitle": "How to use it",
+  "smartAssistantUsageStep1": "Double-tap the bar at the top of any screen",
+  "smartAssistantUsageStep2": "That screen's audio guide starts playing",
+  "smartAssistantUsageStep3": "Follow the guide step by step",
+
+  "smartAssistantAppBarDemoTitle": "Try it — double-tap this bar",
+  "smartAssistantAppBarDemoHint": "Double-tap",
+  "smartAssistantAppBarDemoSuccess": "That's it — do this on any screen's app bar",
+
+  "smartAssistantWalkthroughDoneBody": "You're all set! Whenever you need help, double-tap the bar at the top of any screen and I'll guide you.",
+  "smartAssistantCelebrationTitle": "Nicely done!",
+  "smartAssistantCompletionTitle": "Ready to go!",
+  "smartAssistantStartUsing": "Start using the app"
+,
+  "allSet": "All set!"
+,
+  "workspaceReady": "You are ready!"
+,
+  "auth_stepBusiness": "Business",
+  "auth_stepAccount": "Account",
+  "auth_preferences": "Preferences",
+  "auth_alreadyHaveAccount": "Already have an account? "
+,
+  "prof_inventoryCostingMethod": "Inventory Costing Method",
+"inv_costing_average": "Average Cost",
+"inv_costing_last_cost": "Last Cost",
+"inv_costing_fifo": "FIFO",
+ 
+  "journalAlreadyApprovedEdit": "This journal with this type has already been approved and cannot be edited.",
+  "journalAlreadyApprovedDelete": "This journal with this type has already been approved and cannot be deleted."
+,
+  "cashFlowDescription": "Cash received minus cash paid out, across every invoice type."
+,
+  "abt_aboutTitle": "About KarSaz",
+  "@abt_aboutTitle": {
+    "description": "Title for the About page"
+  },
+  "abt_description": "KarSaz is a comprehensive business management application for managing products, sales, purchases, and customer records.",
+  "@abt_description": {
+    "description": "Description of the app on the About page"
+  },
+  "abt_contactSupport": "Contact Support",
+  "@abt_contactSupport": {
+    "description": "Label for contact support"
+  },
+  "abt_developer": "Developed by KarSaz Team",
+  "@abt_developer": {
+    "description": "Label for developer information"
+  },
+  "auth_username": "User Name",
+  "@auth_username": {
+    "description": "Username field label"
+  },
+  "auth_email": "Email",
+  "@auth_email": {
+    "description": "Email field label"
+  },
+  "auth_password": "Password",
+  "@auth_password": {
+    "description": "Password field label"
+  },
+  "auth_confirmPassword": "Confirm Password",
+  "@auth_confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "auth_loginHeroBadge": "TRANSITY FREIGHT WORKSPACE",
+  "@auth_loginHeroBadge": {"description": "Login hero category badge"},
+  "auth_loginHeroHeading": "Move your freight business forward.",
+  "@auth_loginHeroHeading": {"description": "Login hero headline"},
+  "auth_loginHeroDescription": "Manage shipments, trips, drivers and accounts in one place.",
+  "@auth_loginHeroDescription": {"description": "Login hero explanation"},
+  "auth_loginFeatureShipments": "Shipments",
+  "@auth_loginFeatureShipments": {"description": "Login hero shipments feature"},
+  "auth_loginFeatureTrips": "Trips",
+  "@auth_loginFeatureTrips": {"description": "Login hero trips feature"},
+  "auth_loginFeatureAccounts": "Accounts",
+  "@auth_loginFeatureAccounts": {"description": "Login hero accounts feature"},
+  "auth_loginWelcomeBack": "Welcome back",
+  "@auth_loginWelcomeBack": {"description": "Login form welcome-back heading"},
+  "auth_loginPrompt": "Sign in to your راه‌بار account to continue.",
+  "@auth_loginPrompt": {"description": "Login form subtitle"},
+  "auth_loginButton": "Sign in to راه‌بار",
+  "@auth_loginButton": {"description": "Login submit button"},
+  "auth_signIn": "Sign In",
+  "@auth_signIn": {
+    "description": "Sign in button"
+  },
+  "auth_signUp": "Sign Up",
+  "@auth_signUp": {
+    "description": "Sign up button"
+  },
+  "auth_register": "Register",
+  "@auth_register": {
+    "description": "Register button"
+  },
+  "auth_back": "Back",
+  "@auth_back": {
+    "description": "Back button"
+  },
+  "auth_next": "Next",
+  "@auth_next": {
+    "description": "Next button"
+  },
+  "auth_rememberPassword": "Remember email",
+  "@auth_rememberPassword": {
+    "description": "Remember password checkbox"
+  },
+  "auth_forgotPassword": "Forgot Password?",
+  "@auth_forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "auth_businessInfo": "Business Information",
+  "@auth_businessInfo": {
+    "description": "Business information section title"
+  },
+  "auth_registerBusiness": "Register your Business",
+  "@auth_registerBusiness": {
+    "description": "Register your business subtitle"
+  },
+  "auth_companyName": "Company Name",
+  "@auth_companyName": {
+    "description": "Company name field label"
+  },
+  "auth_ownerName": "Owner Name",
+  "@auth_ownerName": {
+    "description": "Owner name field label"
+  },
+  "auth_phone": "Phone number",
+  "@auth_phone": {
+    "description": "Phone field label"
+  },
+  "auth_address": "Address",
+  "@auth_address": {
+    "description": "Address field label"
+  },
+  "auth_language": "Language",
+  "@auth_language": {
+    "description": "Language field label"
+  },
+  "auth_direction": "Direction",
+  "@auth_direction": {
+    "description": "Direction field label"
+  },
+  "auth_dateType": "Date Type",
+  "@auth_dateType": {
+    "description": "Date type field label"
+  },
+  "auth_ltr": "LTR",
+  "@auth_ltr": {
+    "description": "LTR direction label"
+  },
+  "auth_rtl": "RTL",
+  "@auth_rtl": {
+    "description": "RTL direction label"
+  },
+  "auth_gregorian": "Gregorian",
+  "@auth_gregorian": {
+    "description": "Gregorian date type"
+  },
+  "auth_shamsi": "Shamsi",
+  "@auth_shamsi": {
+    "description": "Shamsi date type"
+  },
+  "auth_hijri": "Hijri",
+  "@auth_hijri": {
+    "description": "Hijri date type"
+  },
+  "auth_english": "English",
+  "@auth_english": {
+    "description": "English language label"
+  },
+  "auth_dari": "Dari",
+  "@auth_dari": {
+    "description": "Dari language label"
+  },
+  "auth_pashto": "Pashto",
+  "@auth_pashto": {
+    "description": "Pashto language label"
+  },
+  "auth_welcomeTitle": "Welcome to راه‌بار",
+  "@auth_welcomeTitle": {
+    "description": "Welcome page title"
+  },
+  "auth_welcomeSubtitle": "Manage freight, shipments, trips and accounts in one place.",
+  "@auth_welcomeSubtitle": {
+    "description": "Welcome page description"
+  },
+  "auth_enterEmail": "Enter your email",
+  "@auth_enterEmail": {
+    "description": "Email field hint"
+  },
+  "auth_enterPassword": "Enter your password",
+  "@auth_enterPassword": {
+    "description": "Password field hint"
+  },
+  "auth_invalidEmail": "Invalid email",
+  "@auth_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "auth_passwordTooShort": "Password too short",
+  "@auth_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "auth_offlineLoginFailed": "Offline login failed.",
+  "@auth_offlineLoginFailed": {
+    "description": "Offline login failed error message"
+  },
+  "auth_noInternetConnection": "No internet connection. Trying offline login.",
+  "@auth_noInternetConnection": {
+    "description": "No internet connection error message"
+  },
+  "auth_loginFailed": "Login failed. Please check your credentials.",
+  "@auth_loginFailed": {
+    "description": "Login failed error message"
+  },
+  "auth_registrationSuccessful": "Registration successful",
+  "@auth_registrationSuccessful": {
+    "description": "Registration successful message"
+  },
+  "auth_registrationFailed": "Registration failed.",
+  "@auth_registrationFailed": {
+    "description": "Registration failed error message"
+  },
+  "auth_retypePassword": "Re-type password",
+  "@auth_retypePassword": {
+    "description": "Re-type password field label"
+  },
+  "auth_welcomeToKarSaz": "Welcome to KarSaz",
+  "@auth_welcomeToKarSaz": {
+    "description": "Welcome to KarSaz title"
+  },
+  "auth_karSazDescription": "KarSaz is a simple app for managing product sales, purchases and customer records-all in one place.",
+  "@auth_karSazDescription": {
+    "description": "KarSaz description"
+  },
+  "auth_businessInformation": "Business Information",
+  "@auth_businessInformation": {
+    "description": "Business Information title"
+  },
+  "auth_registerYourBusiness": "Register your Business",
+  "@auth_registerYourBusiness": {
+    "description": "Register your Business subtitle"
+  },
+  "auth_phoneNumber": "Phone number",
+  "@auth_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "auth_createAccount": "Create User Account",
+  "@auth_createAccount": {
+    "description": "Create user account title"
+  },
+  "auth_registerUser": "Register the user who wants to log in to the system here.",
+  "@auth_registerUser": {
+    "description": "Register the user who wants to log in to the system here."
+  },
+  "auth_phoneHint": "Enter your phone number",
+  "@auth_phoneHint": {
+    "description": "Phone number hint"
+  },
+  "auth_countryCode": "93",
+  "@auth_countryCode": {
+    "description": "Country code label"
+  },
+  "auth_userName": "User Name",
+  "@auth_userName": {
+    "description": "User name field label"
+  },
+  "bal_balanceSheet": "Balance Sheet",
+  "@bal_balanceSheet": {
+    "description": "Balance sheet page title"
+  },
+  "bal_summaryByCurrency": "Summary by currency",
+  "@bal_summaryByCurrency": {
+    "description": "Summary by currency section header"
+  },
+  "bal_assets": "Assets",
+  "@bal_assets": {
+    "description": "Assets label"
+  },
+  "bal_liabilities": "Liabilities",
+  "@bal_liabilities": {
+    "description": "Liabilities label"
+  },
+  "bal_equity": "Equity",
+  "@bal_equity": {
+    "description": "Equity label"
+  },
+  "bal_receivables": "Receivables",
+  "@bal_receivables": {
+    "description": "Receivables label"
+  },
+  "bal_payables": "Payables",
+  "@bal_payables": {
+    "description": "Payables label"
+  },
+  "bal_cashBalance": "Cash Balance",
+  "@bal_cashBalance": {
+    "description": "Cash balance label"
+  },
+  "bal_refresh": "Refresh",
+  "@bal_refresh": {
+    "description": "Refresh button"
+  },
+  "bal_noBalanceSheetData": "No balance sheet data",
+  "@bal_noBalanceSheetData": {
+    "description": "Empty balance sheet message"
+  },
+  "bal_errorLoadingBalanceSheet": "Error loading balance sheet",
+  "@bal_errorLoadingBalanceSheet": {
+    "description": "Error loading balance sheet"
+  },
+  "bal_quickLook": "Quick look at balance sheet",
+  "@bal_quickLook": {
+    "description": "Quick look at balance sheet"
+  },
+  "bal_threeIndicators": "Three main balance sheet indicators for quick decision",
+  "@bal_threeIndicators": {
+    "description": "Three main balance sheet indicators for quick decision"
+  },
+  "cat_categories": "Categories",
+  "@cat_categories": {
+    "description": "Categories page title"
+  },
+  "cat_categoryName": "Category Name",
+  "@cat_categoryName": {
+    "description": "Category name field label"
+  },
+  "cat_add": "Add",
+  "@cat_add": {
+    "description": "Add button"
+  },
+  "cat_edit": "Edit",
+  "@cat_edit": {
+    "description": "Edit button"
+  },
+  "cat_save": "Save",
+  "@cat_save": {
+    "description": "Save button"
+  },
+  "cat_cancel": "Cancel",
+  "@cat_cancel": {
+    "description": "Cancel button"
+  },
+  "cat_delete": "Delete",
+  "@cat_delete": {
+    "description": "Delete button"
+  },
+  "cat_actions": "Actions",
+  "@cat_actions": {
+    "description": "Actions column header"
+  },
+  "cat_noItemsFound": "No items found.",
+  "@cat_noItemsFound": {
+    "description": "Empty list message"
+  },
+  "cat_confirmDelete": "Confirm Delete",
+  "@cat_confirmDelete": {
+    "description": "Delete confirmation dialog title"
+  },
+  "cat_confirmDeleteMessage": "Are you sure you want to delete this item?",
+  "@cat_confirmDeleteMessage": {
+    "description": "Delete confirmation dialog message"
+  },
+  "cat_validatorRequired": "is required.",
+  "@cat_validatorRequired": {
+    "description": "Validation error for required fields"
+  },
+  "cat_validatorMustBeNumber": "Must be a number > 0",
+  "@cat_validatorMustBeNumber": {
+    "description": "Validation error for numeric fields"
+  },
+  "common_search": "Search",
+  "@common_search": {
+    "description": "Search bar placeholder"
+  },
+  "common_refresh": "Refresh",
+  "@common_refresh": {
+    "description": "Refresh button"
+  },
+  "common_retry": "Retry",
+  "@common_retry": {
+    "description": "Retry button"
+  },
+  "common_clear": "Clear",
+  "@common_clear": {
+    "description": "Clear button"
+  },
+  "common_apply": "Apply",
+  "@common_apply": {
+    "description": "Apply button"
+  },
+  "common_filter": "Filter",
+  "@common_filter": {
+    "description": "Filter label"
+  },
+  "common_sort": "Sort",
+  "@common_sort": {
+    "description": "Sort label"
+  },
+  "common_date": "Date",
+  "@common_date": {
+    "description": "Date field label"
+  },
+  "common_from": "From",
+  "@common_from": {
+    "description": "From date label"
+  },
+  "common_to": "To",
+  "@common_to": {
+    "description": "To date label"
+  },
+  "common_total": "Total",
+  "@common_total": {
+    "description": "Total label"
+  },
+  "common_discount": "Discount",
+  "@common_discount": {
+    "description": "Discount label"
+  },
+  "common_description": "Description",
+  "@common_description": {
+    "description": "Description label"
+  },
+  "common_note": "Note",
+  "@common_note": {
+    "description": "Note label"
+  },
+  "common_quantity": "Quantity",
+  "@common_quantity": {
+    "description": "Quantity label"
+  },
+  "common_unitPrice": "Unit Price",
+  "@common_unitPrice": {
+    "description": "Unit price label"
+  },
+  "common_amount": "Amount",
+  "@common_amount": {
+    "description": "Amount label"
+  },
+  "common_status": "Status",
+  "@common_status": {
+    "description": "Status label"
+  },
+  "common_active": "Active",
+  "@common_active": {
+    "description": "Active status"
+  },
+  "common_inactive": "Inactive",
+  "@common_inactive": {
+    "description": "Inactive status"
+  },
+  "common_unknown": "Unknown",
+  "@common_unknown": {
+    "description": "Unknown status"
+  },
+  "common_update": "Update",
+  "@common_update": {
+    "description": "Update button"
+  },
+  "common_remove": "Remove",
+  "@common_remove": {
+    "description": "Remove button"
+  },
+  "curr_currencies": "Currencies",
+  "@curr_currencies": {
+    "description": "Currencies page title"
+  },
+  "curr_currencyCode": "Code",
+  "@curr_currencyCode": {
+    "description": "Currency code field label"
+  },
+  "curr_currencyName": "Name",
+  "@curr_currencyName": {
+    "description": "Currency name field label"
+  },
+  "curr_baseCurrency": "Base",
+  "@curr_baseCurrency": {
+    "description": "Base currency label"
+  },
+  "curr_baseCurrencyCannotDelete": "Cannot delete base currency. Set another currency as base first.",
+  "@curr_baseCurrencyCannotDelete": {
+    "description": "Error when deleting base currency"
+  },
+  "curr_exchangeRate": "Currency Exchange",
+  "@curr_exchangeRate": {
+    "description": "Exchange rate page title"
+  },
+  "curr_addExchangeRate": "Add Exchange Rate",
+  "@curr_addExchangeRate": {
+    "description": "Add exchange rate button"
+  },
+  "curr_editExchangeRate": "Edit Exchange Rate",
+  "@curr_editExchangeRate": {
+    "description": "Edit exchange rate button"
+  },
+  "curr_fromCurrency": "From Currency",
+  "@curr_fromCurrency": {
+    "description": "From currency field label"
+  },
+  "curr_toCurrency": "To Currency",
+  "@curr_toCurrency": {
+    "description": "To currency field label"
+  },
+  "curr_rate": "Rate",
+  "@curr_rate": {
+    "description": "Rate field label"
+  },
+  "curr_currency": "Currency",
+  "@curr_currency": {
+    "description": "Currency label"
+  },
+  "curr_allCurrencies": "All currencies",
+  "@curr_allCurrencies": {
+    "description": "All currencies option"
+  },
+  "curr_selectCurrency": "Select currency",
+  "@curr_selectCurrency": {
+    "description": "Select currency hint"
+  },
+  "cus_customerName": "Customer Name",
+  "@cus_customerName": {
+    "description": "Customer name field label"
+  },
+  "cus_customerType": "Customer Type",
+  "@cus_customerType": {
+    "description": "Customer type field label"
+  },
+  "cus_selectCustomerType": "Select type…",
+  "@cus_selectCustomerType": {
+    "description": "Placeholder for customer type dropdown"
+  },
+  "cus_employeeName": "Employee Name",
+  "@cus_employeeName": {
+    "description": "Employee name field label"
+  },
+  "cus_name": "Name",
+  "@cus_name": {
+    "description": "Generic name field label"
+  },
+  "cus_customerTypeName": "Type",
+  "@cus_customerTypeName": {
+    "description": "Customer type name field label"
+  },
+  "cus_customerDetails": "Customer Details",
+  "@cus_customerDetails": {
+    "description": "Customer details page title"
+  },
+  "cus_employeeDetails": "Employee Details",
+  "@cus_employeeDetails": {
+    "description": "Employee details page title"
+  },
+  "cus_selectTargetCurrency": "Select target currency",
+  "@cus_selectTargetCurrency": {
+    "description": "Target currency selector label"
+  },
+  "cus_showEachCurrencySeparately": "Show each currency separately",
+  "@cus_showEachCurrencySeparately": {
+    "description": "Option to show each currency separately"
+  },
+  "cus_baseCurrencyLabel": "Base currency",
+  "@cus_baseCurrencyLabel": {
+    "description": "Base currency indicator"
+  },
+  "cus_currencyExchangeRateMissing": "Exchange rate not available",
+  "@cus_currencyExchangeRateMissing": {
+    "description": "Error when exchange rate missing"
+  },
+  "cus_convertToSelectedCurrency": "To convert to the selected currency, exchange rates for the following currencies are not recorded:",
+  "@cus_convertToSelectedCurrency": {
+    "description": "Explanation for missing exchange rates"
+  },
+  "cus_pleaseRegisterRates": "Please register the rates in the currency management section.",
+  "@cus_pleaseRegisterRates": {
+    "description": "Instruction to register exchange rates"
+  },
+  "cus_later": "Later",
+  "@cus_later": {
+    "description": "Later button"
+  },
+  "cus_goToExchangeRates": "Go to Exchange Rates",
+  "@cus_goToExchangeRates": {
+    "description": "Navigate to exchange rate page"
+  },
+  "cus_balanceSummary": "Balance summary",
+  "@cus_balanceSummary": {
+    "description": "Balance summary label"
+  },
+  "cus_noBalanceRecorded": "No balance recorded",
+  "@cus_noBalanceRecorded": {
+    "description": "No balance recorded message"
+  },
+  "cus_settled": "Settled",
+  "@cus_settled": {
+    "description": "Settled status label"
+  },
+  "cus_debtor": "Debtor",
+  "@cus_debtor": {
+    "description": "Debtor label"
+  },
+  "cus_creditor": "Creditor",
+  "@cus_creditor": {
+    "description": "Creditor label"
+  },
+  "cus_searchTransactions": "Search transactions...",
+  "@cus_searchTransactions": {
+    "description": "Search transactions placeholder"
+  },
+  "cus_all": "All",
+  "@cus_all": {
+    "description": "All filter option"
+  },
+  "cus_sale": "Sale",
+  "@cus_sale": {
+    "description": "Sale label"
+  },
+  "cus_purchase": "Purchase",
+  "@cus_purchase": {
+    "description": "Purchase label"
+  },
+  "cus_receive": "Receive",
+  "@cus_receive": {
+    "description": "Receive label"
+  },
+  "cus_payment": "Payment",
+  "@cus_payment": {
+    "description": "Payment label"
+  },
+  "cus_allCurrenciesBasedOn": "All currencies based on",
+  "@cus_allCurrenciesBasedOn": {
+    "description": "All currencies based on label"
+  },
+  "cus_totalReceived": "Total received",
+  "@cus_totalReceived": {
+    "description": "Total received label"
+  },
+  "cus_totalPaid": "Total paid",
+  "@cus_totalPaid": {
+    "description": "Total paid label"
+  },
+  "cus_debt": "Debt",
+  "@cus_debt": {
+    "description": "Debt label"
+  },
+  "cus_claim": "Claim",
+  "@cus_claim": {
+    "description": "Claim label"
+  },
+  "cus_saleRemaining": "Sale remaining",
+  "@cus_saleRemaining": {
+    "description": "Sale remaining label"
+  },
+  "cus_cashReceived": "Cash received",
+  "@cus_cashReceived": {
+    "description": "Cash received label"
+  },
+  "cus_purchaseRemaining": "Purchase remaining",
+  "@cus_purchaseRemaining": {
+    "description": "Purchase remaining label"
+  },
+  "cus_eachCurrencySeparately": "Each currency separately",
+  "@cus_eachCurrencySeparately": {
+    "description": "Show each currency separately label"
+  },
+  "cus_noTransactionsYet": "No transactions recorded yet",
+  "@cus_noTransactionsYet": {
+    "description": "No transactions yet message"
+  },
+  "cus_noEmployeesFound": "No employees found",
+  "@cus_noEmployeesFound": {
+    "description": "No employees found"
+  },
+  "cus_noCustomersFound": "No customers found",
+  "@cus_noCustomersFound": {
+    "description": "No customers found"
+  },
+  "cus_selectAType": "Select a type",
+  "@cus_selectAType": {
+    "description": "Select a type placeholder"
+  },
+  "cus_pleaseSelectCustomerType": "Please select a customer type",
+  "@cus_pleaseSelectCustomerType": {
+    "description": "Customer type validation message"
+  },
+  "cus_invoiceItems": "Invoice items",
+  "@cus_invoiceItems": {
+    "description": "Invoice items label"
+  },
+  "cus_unknownProduct": "Unknown product",
+  "@cus_unknownProduct": {
+    "description": "Unknown product label"
+  },
+  "cus_noInvoicesFound": "No invoices found",
+  "@cus_noInvoicesFound": {
+    "description": "No invoices found"
+  },
+  "cus_noTransactionsInCategory": "No transactions in this category",
+  "@cus_noTransactionsInCategory": {
+    "description": "No transactions in category"
+  },
+  "cus_partial": "Partial",
+  "@cus_partial": {
+    "description": "Partial status label"
+  },
+  "cus_unpaid": "Unpaid",
+  "@cus_unpaid": {
+    "description": "Unpaid status label"
+  },
+  "cus_receivable": "Receivable",
+  "@cus_receivable": {
+    "description": "Receivable label"
+  },
+  "cus_payable": "Payable",
+  "@cus_payable": {
+    "description": "Payable label"
+  },
+  "cus_dueAmount": "Due amount",
+  "@cus_dueAmount": {
+    "description": "Due amount label"
+  },
+  "cus_paidAmount": "Paid amount",
+  "@cus_paidAmount": {
+    "description": "Paid amount label"
+  },
+  "cus_totalAmount": "Total amount",
+  "@cus_totalAmount": {
+    "description": "Total amount label"
+  },
+  "cus_invoiceNumber": "Invoice number",
+  "@cus_invoiceNumber": {
+    "description": "Invoice number label"
+  },
+  "cus_transactionType": "Transaction type",
+  "@cus_transactionType": {
+    "description": "Transaction type label"
+  },
+  "cus_transactions": "Transactions",
+  "@cus_transactions": {
+    "description": "Transactions label"
+  },
+  "cus_remaining": "Remaining",
+  "@cus_remaining": {
+    "description": "Remaining label"
+  },
+  "cus_noResultsFound": "No results found",
+  "@cus_noResultsFound": {
+    "description": "Empty search results message"
+  },
+  "cus_noResultsFor": "No results for",
+  "@cus_noResultsFor": {
+    "description": "No results for search query"
+  },
+  "cus_errorLoadingData": "Error loading data",
+  "@cus_errorLoadingData": {
+    "description": "Generic error loading data"
+  },
+  "cus_customer": "Customer",
+  "@cus_customer": {
+    "description": "Customer label"
+  },
+  "cus_filterByCustomer": "Filter by Customer",
+  "@cus_filterByCustomer": {
+    "description": "Filter by customer label"
+  },
+  "homeJournalReceivedTotal": "Total received",
+  "homeJournalPaidTotal": "Total paid",
+  "homeJournalExpenseTotal": "Total expenses",
+  "homeJournalAll": "All",
+  "homeJournalReceived": "Received",
+  "homeJournalPaid": "Paid",
+  "homeJournalExpenses": "Expenses",
+  "homeJournalSalary": "Salary",
+  "homeJournalDamage": "Compensation",
+  "homeJournalFreight": "Freight received",
+  "homeJournalInternal": "Transfers and remittances",
+  "homeJournalOther": "Other",
+  "homeJournalToday": "Today",
+  "homeJournalYesterday": "Yesterday",
+  "homeJournalAllDates": "All dates",
+  "homeJournalAllBranches": "All branches",
+  "homeJournalFilters": "Filters",
+  "dash_home": "Home",
+  "@dash_home": {
+    "description": "Home navigation label"
+  },
+  "dash_products": "Products",
+  "@dash_products": {
+    "description": "Products navigation label"
+  },
+  "dash_invoices": "Invoices",
+  "@dash_invoices": {
+    "description": "Invoices navigation label"
+  },
+  "dash_accounting": "Accounting",
+  "@dash_accounting": {
+    "description": "Accounting navigation label"
+  },
+  "dash_settings": "Settings",
+  "@dash_settings": {
+    "description": "Settings navigation label"
+  },
+  "dash_units": "Units",
+  "@dash_units": {
+    "description": "Units navigation label"
+  },
+  "dash_users": "Users",
+  "@dash_users": {
+    "description": "Users navigation label"
+  },
+   "dash_reports": "Reports",
+  "@dash_reports": {
+    "description": "Reports navigation label"
+  },
+  "dash_upgradeSystem": "Upgrade System",
+  "@dash_upgradeSystem": {
+    "description": "Upgrade system navigation label"
+  },
+  "dash_profile": "Profile",
+  "@dash_profile": {
+    "description": "Profile navigation label"
+  },
+  "dash_journal": "Journal",
+  "sub_subscriptionPlans": "Subscription Plans",
+  "@sub_subscriptionPlans": {
+    "description": "Subscription plans page title"
+  },
+  "sub_chooseRightPlan": "Choose the right plan for your business",
+  "@sub_chooseRightPlan": {
+    "description": "Subtitle for subscription plans page"
+  },
+  "sub_upgradeDowngrade": "Upgrade or downgrade anytime",
+  "@sub_upgradeDowngrade": {
+    "description": "Description about plan flexibility"
+  },
+  "sub_monthly": "Monthly",
+  "@sub_monthly": {
+    "description": "Monthly billing cycle label"
+  },
+  "sub_annual": "Annual",
+  "@sub_annual": {
+    "description": "Annual billing cycle label"
+  },
+  "sub_save": "Save",
+  "@sub_save": {
+    "description": "Save badge for annual billing"
+  },
+  "sub_popular": "Popular",
+  "@sub_popular": {
+    "description": "Popular plan badge"
+  },
+  "sub_current": "Current",
+  "@sub_current": {
+    "description": "Current plan badge"
+  },
+  "sub_selectPlan": "Select Plan",
+  "@sub_selectPlan": {
+    "description": "Select plan button"
+  },
+  "sub_currentPlan": "Current Plan",
+  "@sub_currentPlan": {
+    "description": "Current plan button label"
+  },
+  "sub_customPricing": "Custom pricing",
+  "@sub_customPricing": {
+    "description": "Custom pricing label for enterprise"
+  },
+  "sub_recommendedFor": "Recommended for:",
+  "@sub_recommendedFor": {
+    "description": "Recommended for section label"
+  },
+  "sub_featureComparison": "Feature Comparison",
+  "@sub_featureComparison": {
+    "description": "Feature comparison table title"
+  },
+  "sub_feature": "Feature",
+  "@sub_feature": {
+    "description": "Feature column header in comparison table"
+  },
+  "sub_comparePlans": "Compare all plans",
+  "@sub_comparePlans": {
+    "description": "Compare plans button label"
+  },
+  "sub_hideComparison": "Hide comparison",
+  "@sub_hideComparison": {
+    "description": "Hide comparison button label"
+  },
+
+  "sub_plan": "Plan",
+  "@sub_plan": {
+    "description": "Plan label in payment dialog"
+  },
+  "sub_billing": "Billing",
+  "@sub_billing": {
+    "description": "Billing label in payment dialog"
+  },
+  "sub_price": "Price",
+  "@sub_price": {
+    "description": "Price label in payment dialog"
+  },
+  "sub_paymentUrlMessage": "Payment URL would be opened here in production.",
+  "@sub_paymentUrlMessage": {
+    "description": "Payment URL message in dialog"
+  },
+  "sub_close": "Close",
+  "@sub_close": {
+    "description": "Close button"
+  },
+  "sub_enterpriseContact": "For Enterprise plans, please contact our sales team for custom pricing and implementation.",
+  "@sub_enterpriseContact": {
+    "description": "Enterprise contact dialog message"
+  },
+  "sub_planFree": "Free",
+  "@sub_planFree": {
+    "description": "Free plan name"
+  },
+  "sub_planBasic": "Basic",
+  "@sub_planBasic": {
+    "description": "Basic plan name"
+  },
+  "sub_planPro": "Pro",
+  "@sub_planPro": {
+    "description": "Pro plan name"
+  },
+  "sub_planBusiness": "Business",
+  "@sub_planBusiness": {
+    "description": "Business plan name"
+  },
+  "sub_planEnterprise": "Enterprise",
+  "@sub_planEnterprise": {
+    "description": "Enterprise plan name"
+  },
+  "sub_alreadyActivePlan": "You already have an active subscription for this plan",
+  "@sub_alreadyActivePlan": {
+    "description": "Message when user tries to buy their current active plan"
+  },
+  "sub_paymentInitiated": "Payment initiated successfully",
+  "@sub_paymentInitiated": {
+    "description": "Success message when payment is initiated"
+  },
+  "sub_paymentFailed": "Payment failed",
+  "@sub_paymentFailed": {
+    "description": "Payment failed message"
+  },
+  "sub_paymentCancelled": "Payment cancelled or failed",
+  "@sub_paymentCancelled": {
+    "description": "Payment cancelled message"
+  },
+  "sub_confirmPlanTitle": "Confirm Your Plan",
+  "@sub_confirmPlanTitle": {
+    "description": "Confirmation dialog title when selecting a plan"
+  },
+  "sub_confirmPlanMessagePart1": "You have selected the",
+  "@sub_confirmPlanMessagePart1": {
+    "description": "First part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart2": "plan at",
+  "@sub_confirmPlanMessagePart2": {
+    "description": "Second part of confirmation message"
+  },
+  "sub_confirmPlanMessagePart3": "Would you like to proceed with the payment?",
+  "@sub_confirmPlanMessagePart3": {
+    "description": "Third part of confirmation message"
+  },
+
+  "app_settings_title": "Display Settings",
+  "app_settings_loading": "Loading settings…",
+  "app_settings_reset": "Reset to defaults",
+  "app_settings_reset_success": "Settings restored to defaults",
+  "app_settings_reset_dialog_title": "Reset all settings?",
+  "app_settings_reset_dialog_message": "All display settings will return to their default values. This cannot be undone.",
+  "app_settings_cancel": "Cancel",
+  "app_settings_price_section": "Price Display",
+  "app_settings_show_price": "Show Price",
+  "app_settings_show_price_subtitle": "Display the product price on cards",
+  "app_settings_show_stock_multiply": "Show Stock × Purchase Price",
+  "app_settings_show_stock_multiply_subtitle": "Display calculated stock multiplied by purchase price",
+  "app_settings_drawer_section": "Drawer Settings",
+  "app_settings_logout_position": "Show Logout Button",
+  "app_settings_logout_position_subtitle": "Display logout button in drawer",
+  "app_settings_tab_products": "Products",
+  "app_settings_tab_drawer": "Drawer",
+  "no_internet_connection": "No internet connection. Please check your network and try again.",
+  "sub_proceed": "Proceed to Payment",
+  "@sub_proceed": {
+    "description": "Proceed to payment button in confirmation dialog"
+  },
+  "sub_processing": "Processing...",
+  "@sub_processing": {
+    "description": "Processing text shown during payment session creation"
+  },
+  "sub_discountPercentage": "{percent}% off",
+  "@sub_discountPercentage": {
+    "description": "Discount percentage label",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_savePerYear": "Save $amount per year",
+  "@sub_savePerYear": {
+    "description": "Annual savings message with amount placeholder",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sub_perMonth": "/month",
+  "@sub_perMonth": {
+    "description": "Per month price suffix"
+  },
+  "sub_perYear": "/year",
+  "@sub_perYear": {
+    "description": "Per year price suffix"
+  },
+  "sub_featureCustomerManagement": "Customer Management",
+  "@sub_featureCustomerManagement": {
+    "description": "Feature: Customer Management"
+  },
+  "sub_featureSupplierManagement": "Supplier Management",
+  "@sub_featureSupplierManagement": {
+    "description": "Feature: Supplier Management"
+  },
+  "sub_featureProductManagement": "Product Management",
+  "@sub_featureProductManagement": {
+    "description": "Feature: Product Management"
+  },
+  "sub_featureInventory": "Inventory",
+  "@sub_featureInventory": {
+    "description": "Feature: Inventory"
+  },
+  "sub_featureSales": "Sales",
+  "@sub_featureSales": {
+    "description": "Feature: Sales"
+  },
+  "sub_featurePurchases": "Purchases",
+  "@sub_featurePurchases": {
+    "description": "Feature: Purchases"
+  },
+  "sub_featurePayments": "Payments",
+  "@sub_featurePayments": {
+    "description": "Feature: Payments"
+  },
+  "sub_featureReceives": "Receives",
+  "@sub_featureReceives": {
+    "description": "Feature: Receives"
+  },
+  "sub_featureExpenses": "Expenses",
+  "@sub_featureExpenses": {
+    "description": "Feature: Expenses"
+  },
+  "sub_featureCustomerLedger": "Customer Ledger",
+  "@sub_featureCustomerLedger": {
+    "description": "Feature: Customer Ledger"
+  },
+  "sub_featureSupplierLedger": "Supplier Ledger",
+  "@sub_featureSupplierLedger": {
+    "description": "Feature: Supplier Ledger"
+  },
+  "sub_featureDebtors": "Debtors",
+  "@sub_featureDebtors": {
+    "description": "Feature: Debtors"
+  },
+  "sub_featureCreditors": "Creditors",
+  "@sub_featureCreditors": {
+    "description": "Feature: Creditors"
+  },
+  "sub_featureMultiCurrency": "Multi-Currency",
+  "@sub_featureMultiCurrency": {
+    "description": "Feature: Multi-Currency"
+  },
+  "sub_featureBarcode": "Barcode",
+  "@sub_featureBarcode": {
+    "description": "Feature: Barcode"
+  },
+  "sub_featureAdvancedReports": "Advanced Reports",
+  "@sub_featureAdvancedReports": {
+    "description": "Feature: Advanced Reports"
+  },
+  "sub_featureMobileApplication": "Mobile Application",
+  "@sub_featureMobileApplication": {
+    "description": "Feature: Mobile Application"
+  },
+  "sub_featureSynchronization": "Synchronization",
+  "@sub_featureSynchronization": {
+    "description": "Feature: Synchronization"
+  },
+  "sub_featureMultipleUsers": "Multiple Users",
+  "@sub_featureMultipleUsers": {
+    "description": "Feature: Multiple Users"
+  },
+  "sub_featureRolesPermissions": "Roles & Permissions",
+  "@sub_featureRolesPermissions": {
+    "description": "Feature: Roles & Permissions"
+  },
+  "sub_featureMultipleBranches": "Multiple Branches",
+  "@sub_featureMultipleBranches": {
+    "description": "Feature: Multiple Branches"
+  },
+  "sub_featureAutomatedBackup": "Automated Backup",
+  "@sub_featureAutomatedBackup": {
+    "description": "Feature: Automated Backup"
+  },
+  "sub_featureApiIntegration": "API Integration",
+  "@sub_featureApiIntegration": {
+    "description": "Feature: API Integration"
+  },
+  "sub_featureCustomDevelopment": "Custom Development",
+  "@sub_featureCustomDevelopment": {
+    "description": "Feature: Custom Development"
+  },
+  "sub_featurePrioritySupport": "Priority Support",
+  "@sub_featurePrioritySupport": {
+    "description": "Feature: Priority Support"
+  },
+  "sub_featureDedicatedSupport": "Dedicated Support",
+  "@sub_featureDedicatedSupport": {
+    "description": "Feature: Dedicated Support"
+  },
+  "sub_valueBasic": "Basic",
+  "@sub_valueBasic": {
+    "description": "Feature value: Basic"
+  },
+  "sub_valueAdvanced": "Advanced",
+  "@sub_valueAdvanced": {
+    "description": "Feature value: Advanced"
+  },
+  "sub_valueCustom": "Custom",
+  "@sub_valueCustom": {
+    "description": "Feature value: Custom"
+  },
+  "sub_valueLimited": "Limited",
+  "@sub_valueLimited": {
+    "description": "Feature value: Limited"
+  },
+  "@dash_journal": {
+    "description": "Journal navigation label"
+  },
+  "dash_debtorsList": "Debtors List",
+  "@dash_debtorsList": {
+    "description": "Debtors list navigation label"
+  },
+  "dash_creditorsList": "Creditors List",
+  "@dash_creditorsList": {
+    "description": "Creditors list navigation label"
+  },
+  "dash_employee": "Employee",
+  "@dash_employee": {
+    "description": "Employee navigation label"
+  },
+  "dash_pointOfSale": "Point of Sale",
+  "@dash_pointOfSale": {
+    "description": "Point of sale navigation label"
+  },
+  "dash_logout": "Sign out",
+  "@dash_logout": {
+    "description": "Logout navigation label"
+  },
+  "dash_planRestrictionMessage": "You are on the Basic plan and cannot use Sale and Purchase features. Upgrade your plan to access these features.",
+  "@dash_planRestrictionMessage": {
+    "description": "Message shown when basic plan users try to access premium features"
+  },
+  "exp_expense": "Expense",
+  "@exp_expense": {
+    "description": "Expense label"
+  },
+  "exp_expenses": "Expenses",
+  "@exp_expenses": {
+    "description": "Expenses label"
+  },
+  "exp_newExpense": "New Expense",
+  "@exp_newExpense": {
+    "description": "New expense button"
+  },
+  "exp_editExpense": "Edit Expense",
+  "@exp_editExpense": {
+    "description": "Edit expense button"
+  },
+  "exp_deleteExpense": "Delete Expense",
+  "@exp_deleteExpense": {
+    "description": "Delete expense button"
+  },
+  "exp_expenseCategory": "Expense Category",
+  "@exp_expenseCategory": {
+    "description": "Expense category label"
+  },
+  "exp_selectCategory": "Select category",
+  "@exp_selectCategory": {
+    "description": "Select category hint"
+  },
+  "exp_employee": "Employee",
+  "@exp_employee": {
+    "description": "Employee label"
+  },
+  "exp_selectEmployee": "Select employee",
+  "@exp_selectEmployee": {
+    "description": "Select employee hint"
+  },
+  "exp_type_food": "Food",
+  "@exp_type_food": {
+    "description": "Expense type: Food"
+  },
+  "exp_type_rent": "Rent",
+  "@exp_type_rent": {
+    "description": "Expense type: Rent"
+  },
+  "exp_type_salary": "Salary",
+  "@exp_type_salary": {
+    "description": "Expense type: Salary"
+  },
+  "exp_type_electricity": "Electricity",
+  "@exp_type_electricity": {
+    "description": "Expense type: Electricity"
+  },
+  "exp_type_internet": "Internet",
+  "@exp_type_internet": {
+    "description": "Expense type: Internet"
+  },
+  "exp_type_water": "Water",
+  "@exp_type_water": {
+    "description": "Expense type: Water"
+  },
+  "exp_type_other": "Other",
+  "@exp_type_other": {
+    "description": "Expense type: Other"
+  },
+  "flt_filter": "Filter",
+  "@flt_filter": {
+    "description": "Filter label"
+  },
+  "flt_sort": "Sort",
+  "@flt_sort": {
+    "description": "Sort label"
+  },
+  "flt_apply": "Apply",
+  "@flt_apply": {
+    "description": "Apply button"
+  },
+  "flt_clear": "Clear",
+  "@flt_clear": {
+    "description": "Clear button"
+  },
+  "flt_dateRange": "Date Range",
+  "@flt_dateRange": {
+    "description": "Date range label"
+  },
+  "flt_clearAll": "Clear All Filters",
+  "@flt_clearAll": {
+    "description": "Clear all filters button"
+  },
+  "flt_noActiveFilters": "No active filters",
+  "@flt_noActiveFilters": {
+    "description": "No active filters message"
+  },
+  "flt_activeFiltersCount": "Active filters",
+  "@flt_activeFiltersCount": {
+    "description": "Active filters count"
+  },
+  "gen_generalReport": "General Report",
+  "@gen_generalReport": {
+    "description": "General report page title"
+  },
+  "gen_filterReport": "Filter Report",
+  "@gen_filterReport": {
+    "description": "Filter report button"
+  },
+  "gen_applyFilter": "Apply Filter",
+  "@gen_applyFilter": {
+    "description": "Apply filter button"
+  },
+  "gen_clearFilters": "Clear Filters",
+  "@gen_clearFilters": {
+    "description": "Clear filters button"
+  },
+  "gen_profitLoss": "Profit/Loss",
+  "@gen_profitLoss": {
+    "description": "Profit/loss label"
+  },
+  "gen_netProfit": "Net Profit",
+  "@gen_netProfit": {
+    "description": "Net profit label"
+  },
+  "gen_totalSales": "Total Sales",
+  "@gen_totalSales": {
+    "description": "Total sales label"
+  },
+  "gen_totalPurchases": "Total Purchases",
+  "@gen_totalPurchases": {
+    "description": "Total purchases label"
+  },
+  "gen_totalExpenses": "Total Expenses",
+  "@gen_totalExpenses": {
+    "description": "Total expenses label"
+  },
+  "gen_cashFlow": "Cash Flow",
+  "@gen_cashFlow": {
+    "description": "Cash flow label"
+  },
+  "gen_netCashFlow": "Net Cash Flow",
+  "@gen_netCashFlow": {
+    "description": "Net cash flow label"
+  },
+  "gen_salesNet": "Sales Net",
+  "@gen_salesNet": {
+    "description": "Sales net label"
+  },
+  "gen_purchasesNet": "Purchases Net",
+  "@gen_purchasesNet": {
+    "description": "Purchases net label"
+  },
+  "gen_today": "Today",
+  "@gen_today": {
+    "description": "Today date preset"
+  },
+  "gen_yesterday": "Yesterday",
+  "@gen_yesterday": {
+    "description": "Yesterday date preset"
+  },
+  "gen_thisWeek": "This Week",
+  "@gen_thisWeek": {
+    "description": "This week date preset"
+  },
+  "gen_thisMonth": "This Month",
+  "@gen_thisMonth": {
+    "description": "This month date preset"
+  },
+  "gen_lastMonth": "Last Month",
+  "@gen_lastMonth": {
+    "description": "Last month date preset"
+  },
+  "gen_last3Months": "Last 3 Months",
+  "@gen_last3Months": {
+    "description": "Last 3 months date preset"
+  },
+  "gen_last6Months": "Last 6 Months",
+  "@gen_last6Months": {
+    "description": "Last 6 months date preset"
+  },
+  "gen_thisYear": "This Year",
+  "@gen_thisYear": {
+    "description": "This year date preset"
+  },
+  "gen_customDate": "Custom Date",
+  "@gen_customDate": {
+    "description": "Custom date option"
+  },
+  "gen_grossAmount": "Gross Amount",
+  "@gen_grossAmount": {
+    "description": "Gross amount label"
+  },
+  "gen_netAmount": "Net Amount",
+  "@gen_netAmount": {
+    "description": "Net amount label"
+  },
+  "gen_settledAmount": "Settled Amount",
+  "@gen_settledAmount": {
+    "description": "Settled amount label"
+  },
+  "gen_invoiceCount": "Invoice Count",
+  "@gen_invoiceCount": {
+    "description": "Invoice count label"
+  },
+  "jour_journal": "Journal",
+  "@jour_journal": {
+    "description": "Journal label"
+  },
+  "jour_noEntries": "No journal entries found.",
+  "@jour_noEntries": {
+    "description": "No journal entries found"
+  },
+  "lang_english": "English",
+  "@lang_english": {
+    "description": "English language name"
+  },
+  "lang_dari": "Dari",
+  "@lang_dari": {
+    "description": "Dari language name"
+  },
+  "lang_pashto": "Pashto",
+  "@lang_pashto": {
+    "description": "Pashto language name"
+  },
+  "nav_bottomSale": "Sale",
+  "@nav_bottomSale": {
+    "description": "Sale tab label"
+  },
+  "nav_bottomReceive": "Receive",
+  "@nav_bottomReceive": {
+    "description": "Receive tab label"
+  },
+  "nav_bottomPurchase": "Purchase",
+  "@nav_bottomPurchase": {
+    "description": "Purchase tab label"
+  },
+  "nav_bottomExpense": "Expense",
+  "@nav_bottomExpense": {
+    "description": "Expense tab label"
+  },
+  "nav_bottomPos": "Point of Sale",
+  "@nav_bottomPos": {
+    "description": "Point of sale tab label"
+  },
+  "not_pageNotFound": "Page not found",
+  "@not_pageNotFound": {
+    "description": "Page not found title"
+  },
+  "not_pageNotFoundDescription": "The page you are looking for does not exist.",
+  "@not_pageNotFoundDescription": {
+    "description": "Page not found description"
+  },
+  "not_goHome": "Go to home page",
+  "@not_goHome": {
+    "description": "Go to home button"
+  },
+  "pay_payments": "Payments",
+  "@pay_payments": {
+    "description": "Payments label"
+  },
+  "pay_newPayment": "New Payment",
+  "@pay_newPayment": {
+    "description": "New payment button"
+  },
+  "pay_editPayment": "Edit Payment",
+  "@pay_editPayment": {
+    "description": "Edit payment button"
+  },
+  "pay_deletePayment": "Delete Payment",
+  "@pay_deletePayment": {
+    "description": "Delete payment button"
+  },
+  "pay_type_current": "Current",
+  "@pay_type_current": {
+    "description": "Payment type: Current"
+  },
+  "pay_type_previous": "Previous",
+  "@pay_type_previous": {
+    "description": "Payment type: Previous"
+  },
+  "pro_products": "Products",
+  "@pro_products": {
+    "description": "Products label"
+  },
+  "pro_product": "Product",
+  "@pro_product": {
+    "description": "Product label"
+  },
+  "pro_productName": "Product name",
+  "@pro_productName": {
+    "description": "Product name label"
+  },
+  "pro_productSlug": "Product slug",
+  "@pro_productSlug": {
+    "description": "Product slug label"
+  },
+  "pro_barcode": "Barcode",
+  "@pro_barcode": {
+    "description": "Barcode label"
+  },
+  "pro_productType": "Product type",
+  "@pro_productType": {
+    "description": "Product type label"
+  },
+  "pro_productStatus": "Status",
+  "@pro_productStatus": {
+    "description": "Product status label"
+  },
+  "pro_price": "Price",
+  "@pro_price": {
+    "description": "Price label"
+  },
+  "pro_cost": "Cost",
+  "@pro_cost": {
+    "description": "Cost label"
+  },
+  "pro_openingStock": "Opening stock",
+  "@pro_openingStock": {
+    "description": "Opening stock label"
+  },
+  "pro_lowStockAlert": "Low stock alert",
+  "@pro_lowStockAlert": {
+    "description": "Low stock alert label"
+  },
+  "pro_country": "Country",
+  "@pro_country": {
+    "description": "Country label"
+  },
+  "pro_expireDate": "Expire date",
+  "@pro_expireDate": {
+    "description": "Expire date label"
+  },
+  "pro_asset": "Asset",
+  "@pro_asset": {
+    "description": "Asset product type"
+  },
+  "pro_purchasedItems": "Purchased Items",
+  "@pro_purchasedItems": {
+    "description": "Purchased items label"
+  },
+  "pro_soldItems": "Sold Items",
+  "@pro_soldItems": {
+    "description": "Sold items label"
+  },
+  "pro_lowStock": "Low Stock",
+  "@pro_lowStock": {
+    "description": "Low stock label"
+  },
+  "pro_selectProduct": "Select product",
+  "@pro_selectProduct": {
+    "description": "Select product placeholder"
+  },
+  "pro_addItem": "Add item",
+  "@pro_addItem": {
+    "description": "Add item button"
+  },
+  "pro_editItem": "Edit item",
+  "@pro_editItem": {
+    "description": "Edit item button"
+  },
+  "pro_removeItem": "Remove item",
+  "@pro_removeItem": {
+    "description": "Remove item button"
+  },
+  "pro_unit": "Unit",
+  "@pro_unit": {
+    "description": "Unit label"
+  },
+  "pro_unitName": "Unit name",
+  "@pro_unitName": {
+    "description": "Unit name label"
+  },
+  "pro_unknown": "Unknown product",
+  "@pro_unknown": {
+    "description": "Unknown product label"
+  },
+  "pro_stock": "Stock",
+  "@pro_stock": {
+    "description": "Stock label"
+  },
+  "pro_expired": "Expired",
+  "@pro_expired": {
+    "description": "Expired label"
+  },
+  "pro_expiredSoon": "Expiring soon",
+  "@pro_expiredSoon": {
+    "description": "Expiring soon label"
+  },
+  "pro_normal": "Normal",
+  "@pro_normal": {
+    "description": "Normal label"
+  },
+  "pro_outOfStock": "Out of stock",
+  "@pro_outOfStock": {
+    "description": "Out of stock label"
+  },
+  "pro_threshold": "Alert threshold",
+  "@pro_threshold": {
+    "description": "Alert threshold label"
+  },
+  "pro_summary": "Summary",
+  "@pro_summary": {
+    "description": "Summary label"
+  },
+  "pro_history": "History",
+  "@pro_history": {
+    "description": "History label"
+  },
+  "pro_totalRevenue": "Total Revenue",
+  "@pro_totalRevenue": {
+    "description": "Total revenue label"
+  },
+  "pro_totalProfit": "Total Profit",
+  "@pro_totalProfit": {
+    "description": "Total profit label"
+  },
+  "pro_transactionCount": "Transaction Count",
+  "@pro_transactionCount": {
+    "description": "Transaction count label"
+  },
+  "pro_lastSold": "Last Sold",
+  "@pro_lastSold": {
+    "description": "Last sold label"
+  },
+  "prof_profile": "Profile",
+  "@prof_profile": {
+    "description": "Profile label"
+  },
+  "prof_companyName": "Company Name",
+  "@prof_companyName": {
+    "description": "Company name field label"
+  },
+  "prof_ownerName": "Owner Name",
+  "@prof_ownerName": {
+    "description": "Owner name field label"
+  },
+  "prof_phoneNumber": "Phone Number",
+  "@prof_phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "prof_address": "Address",
+  "@prof_address": {
+    "description": "Address field label"
+  },
+  "prof_language": "Language",
+  "@prof_language": {
+    "description": "Language field label"
+  },
+  "prof_direction": "Direction",
+  "@prof_direction": {
+    "description": "Direction field label"
+  },
+  "prof_dateType": "Date Type",
+  "@prof_dateType": {
+    "description": "Date type field label"
+  },
+  "prof_save": "Save",
+  "@prof_save": {
+    "description": "Save button"
+  },
+  "prof_cancel": "Cancel",
+  "@prof_cancel": {
+    "description": "Cancel button"
+  },
+  "prof_updatedSuccessfully": "Updated successfully",
+  "@prof_updatedSuccessfully": {
+    "description": "Profile updated message"
+  },
+  "prof_invalidPhone": "Enter a valid phone number.",
+  "@prof_invalidPhone": {
+    "description": "Invalid phone number message"
+  },
+  "pur_purchase": "Purchase",
+  "@pur_purchase": {
+    "description": "Purchase label"
+  },
+  "pur_purchases": "Purchases",
+  "@pur_purchases": {
+    "description": "Purchases label"
+  },
+  "pur_purchaseInvoices": "Purchase Invoices",
+  "@pur_purchaseInvoices": {
+    "description": "Purchase invoices label"
+  },
+  "pur_newPurchaseInvoice": "New Purchase Invoice",
+  "@pur_newPurchaseInvoice": {
+    "description": "New purchase invoice button"
+  },
+  "pur_editPurchaseInvoice": "Edit Purchase Invoice",
+  "@pur_editPurchaseInvoice": {
+    "description": "Edit purchase invoice button"
+  },
+  "pur_deletePurchaseInvoice": "Delete Purchase Invoice",
+  "@pur_deletePurchaseInvoice": {
+    "description": "Delete purchase invoice button"
+  },
+  "rec_receive": "Receive",
+  "@rec_receive": {
+    "description": "Receive label"
+  },
+  "rec_received": "Received",
+  "@rec_received": {
+    "description": "Received label"
+  },
+  "rec_newReceive": "New Receive",
+  "@rec_newReceive": {
+    "description": "New receive button"
+  },
+  "rec_editReceive": "Edit Receive",
+  "@rec_editReceive": {
+    "description": "Edit receive button"
+  },
+  "rec_deleteReceive": "Delete Receive",
+  "@rec_deleteReceive": {
+    "description": "Delete receive button"
+  },
+  "rec_receivedAmount": "Received Amount",
+  "@rec_receivedAmount": {
+    "description": "Received amount label"
+  },
+  "sale_sale": "Sale",
+  "@sale_sale": {
+    "description": "Sale label"
+  },
+  "sale_sales": "Sales",
+  "@sale_sales": {
+    "description": "Sales label"
+  },
+  "sale_salesInvoices": "Sales invoices label",
+  "@sale_salesInvoices": {
+    "description": "Sales invoices label"
+  },
+  "sale_newSaleInvoice": "New sale invoice button",
+  "@sale_newSaleInvoice": {
+    "description": "New sale invoice button"
+  },
+  "sale_editSaleInvoice": "Edit sale invoice button",
+  "@sale_editSaleInvoice": {
+    "description": "Edit sale invoice button"
+  },
+  "sale_deleteSaleInvoice": "Delete sale invoice button",
+  "@sale_deleteSaleInvoice": {
+    "description": "Delete sale invoice button"
+  },
+  "unit_unit": "Unit",
+  "@unit_unit": {
+    "description": "Unit label"
+  },
+  "unit_unitName": "Unit",
+  "@unit_unitName": {
+    "description": "Unit name label"
+  },
+  "unit_units": "Units",
+  "@unit_units": {
+    "description": "Units label"
+  },
+  "user_user": "User",
+  "@user_user": {
+    "description": "User label"
+  },
+  "user_users": "Users",
+  "@user_users": {
+    "description": "Users label"
+  },
+  "user_userName": "Username",
+  "@user_userName": {
+    "description": "Username label"
+  },
+  "user_name": "Name",
+  "@user_name": {
+    "description": "Name label"
+  },
+  "user_email": "Email",
+  "@user_email": {
+    "description": "Email label"
+  },
+  "user_password": "Password",
+  "@user_password": {
+    "description": "Password label"
+  },
+  "user_role": "Role",
+  "@user_role": {
+    "description": "Role label"
+  },
+  "user_status": "Status",
+  "@user_status": {
+    "description": "Status label"
+  },
+  "user_admin": "Admin",
+  "@user_admin": {
+    "description": "Admin role"
+  },
+  "user_manager": "Manager",
+  "@user_manager": {
+    "description": "Manager role"
+  },
+  "user_cashier": "Cashier",
+  "@user_cashier": {
+    "description": "Cashier role"
+  },
+  "user_accountant": "Accountant",
+  "@user_accountant": {
+    "description": "Accountant role"
+  },
+  "user_active": "Active",
+  "@user_active": {
+    "description": "Active status"
+  },
+  "user_inactive": "Inactive",
+  "@user_inactive": {
+    "description": "Inactive status"
+  },
+  "user_suspended": "Suspended",
+  "@user_suspended": {
+    "description": "Suspended status"
+  },
+  "user_edit": "Edit User",
+  "@user_edit": {
+    "description": "Edit user button"
+  },
+  "user_delete": "Delete User",
+  "@user_delete": {
+    "description": "Delete user button"
+  },
+  "user_add": "Add User",
+  "@user_add": {
+    "description": "Add user button"
+  },
+  "user_noUsers": "No users found",
+  "@user_noUsers": {
+    "description": "No users found"
+  },
+  "user_createdAt": "Creation Date",
+  "@user_createdAt": {
+    "description": "Creation date label"
+  },
+  "user_syncStatus": "Sync Status",
+  "@user_syncStatus": {
+    "description": "Sync status label"
+  },
+  "user_pending": "Pending",
+  "@user_pending": {
+    "description": "Pending sync status"
+  },
+  "user_synced": "Synced",
+  "@user_synced": {
+    "description": "Synced status"
+  },
+  "user_conflict": "Conflict",
+  "@user_conflict": {
+    "description": "Conflict status"
+  },
+  "user_details": "User Details",
+  "@user_details": {
+    "description": "User details label"
+  },
+  "val_required": "This field is required.",
+  "@val_required": {
+    "description": "Required field validation message"
+  },
+  "val_invalidEmail": "Enter a valid email address.",
+  "@val_invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  "val_passwordTooShort": "Password must be at least 6 characters.",
+  "@val_passwordTooShort": {
+    "description": "Password too short validation message"
+  },
+  "val_passwordsDoNotMatch": "Passwords do not match.",
+  "@val_passwordsDoNotMatch": {
+    "description": "Passwords do not match validation message"
+  },
+  "val_invalidPhone": "Enter a valid phone number.",
+  "@val_invalidPhone": {
+    "description": "Invalid phone number validation message"
+  },
+  "val_mustBeNumber": "This field must be a number.",
+  "@val_mustBeNumber": {
+    "description": "Must be a number validation message"
+  },
+  "val_minLength": "Must be at least {min} characters.",
+  "@val_minLength": {
+    "description": "Minimum length validation message",
+     "placeholders": {
+    "min": {
+      "type": "int"
+    }
+  }
+  },
+  "val_maxLength": "Must be at most {max} characters.",
+  "@val_maxLength": {
+    "description": "Maximum length validation message",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "common_items": "Items",
+  "@common_items": {
+    "description": "Generic label for 'items' (plural) used in counts."
+  },
+  "common_noItemsFound": "No items found",
+  "@common_noItemsFound": {
+    "description": "Message shown when a list is empty."
+  },
+  "common_searchHint": "Search by name or phone…",
+  "@common_searchHint": {
+    "description": "Placeholder text in search fields."
+  },
+  "common_loading": "Loading…",
+  "@common_loading": {
+    "description": "Indicates that data is being loaded."
+  },
+  "common_invoice": "Invoice",
+  "@common_invoice": {
+    "description": "Generic label for an invoice document."
+  },
+  "bal_totalDebt": "Total Debt",
+  "@bal_totalDebt": {
+    "description": "Header for total debt amount in balance reports."
+  },
+  "bal_customerCount": "Number of Customers",
+  "@bal_customerCount": {
+    "description": "Label for customer count metric."
+  },
+  "bal_highestDebt": "Highest Debt",
+  "@bal_highestDebt": {
+    "description": "Label for the highest individual debt amount."
+  },
+  "bal_balanceSummaryByCurrency": "Balance summary by currency",
+  "@bal_balanceSummaryByCurrency": {
+    "description": "Heading for a breakdown of balances per currency."
+  },
+  "bal_highest": "Highest",
+  "@bal_highest": {
+    "description": "Short label for the highest value in a summary."
+  },
+  "bal_totalByCurrency": "Total by currency",
+  "@bal_totalByCurrency": {
+    "description": "Heading for total amounts grouped by currency."
+  },
+  "common_noCreditorsFound": "No creditors found",
+  "@common_noCreditorsFound": {
+    "description": "Empty state message for creditors list."
+  },
+  "creditors_emptySub": "Customers with outstanding payables are shown here.",
+  "@creditors_emptySub": {
+    "description": "Subtitle explaining the creditors list."
+  },
+  "common_noDebtorsFound": "No debtors found",
+  "@common_noDebtorsFound": {
+    "description": "Empty state message for debtors list."
+  },
+  "debtors_emptySub": "Customers who owe money are shown here.",
+  "@debtors_emptySub": {
+    "description": "Subtitle explaining the debtors list."
+  },
+  "cus_searchInvoices": "Search invoices…",
+  "@cus_searchInvoices": {
+    "description": "Placeholder for invoice search field in customer detail sheet."
+  }
+
+
+,"common_fillRequiredFields": "Please fill all required fields.",
+"@common_fillRequiredFields": {
+  "description": "General message when form validation fails."
+},
+"exp_dateRequired": "Please select a date.",
+"@exp_dateRequired": {
+  "description": "Validation error for date selection."
+},
+"exp_deleteConfirmation": "Delete expense #{invoice}?",
+"@exp_deleteConfirmation": {
+  "description": "Delete confirmation dialog with invoice number placeholder.",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"exp_filterByEmployee": "Filter by Employee",
+"@exp_filterByEmployee": {
+  "description": "Dropdown hint for employee filter."
+},
+"exp_filterByCurrency": "Filter by Currency",
+"@exp_filterByCurrency": {
+  "description": "Dropdown hint for currency filter."
+}
+,
+
+"jour_currencyLabel": "Currency:",
+"@jour_currencyLabel": {
+  "description": "Label for currency dropdown in journal summary card."
+},
+"jour_allCurrencies": "All currencies",
+"@jour_allCurrencies": {
+  "description": "Option to show all currencies."
+},
+"jour_totalInvoices": "Total Invoices",
+"@jour_totalInvoices": {
+  "description": "Summary tile label for total invoices."
+},
+"jour_count": "Count",
+"@jour_count": {
+  "description": "Summary tile for number of items."
+},
+"jour_emptyReceive": "No receive transactions",
+"@jour_emptyReceive": {
+  "description": "Empty state title for receive tab."
+},
+"jour_emptyReceiveSub": "Receive transactions will appear here.",
+"@jour_emptyReceiveSub": {
+  "description": "Empty state subtitle for receive tab."
+},
+"jour_emptyPayment": "No payment transactions",
+"@jour_emptyPayment": {
+  "description": "Empty state title for payment tab."
+},
+"jour_emptyPaymentSub": "Payment transactions will appear here.",
+"@jour_emptyPaymentSub": {
+  "description": "Empty state subtitle for payment tab."
+},
+"jour_emptySale": "No sales",
+"@jour_emptySale": {
+  "description": "Empty state title for sales tab."
+},
+"jour_emptySaleSub": "Sale transactions will appear here.",
+"@jour_emptySaleSub": {
+  "description": "Empty state subtitle for sales tab."
+},
+"jour_emptyPurchase": "No purchases",
+"@jour_emptyPurchase": {
+  "description": "Empty state title for purchase tab."
+},
+"jour_emptyPurchaseSub": "Purchase transactions will appear here.",
+"@jour_emptyPurchaseSub": {
+  "description": "Empty state subtitle for purchase tab."
+},
+"jour_emptyExpense": "No expenses",
+"@jour_emptyExpense": {
+  "description": "Empty state title for expense tab."
+},
+"jour_emptyExpenseSub": "Expense transactions will appear here.",
+"@jour_emptyExpenseSub": {
+  "description": "Empty state subtitle for expense tab."
+},
+"jour_emptyDefault": "No transactions yet",
+"@jour_emptyDefault": {
+  "description": "Default empty state title."
+},
+"jour_emptyDefaultSub": "All activity will appear here.",
+"@jour_emptyDefaultSub": {
+  "description": "Default empty state subtitle."
+},
+"jour_filterByCurrency": "Filter by Currency",
+"@jour_filterByCurrency": {
+  "description": "Hint for currency filter dropdown."
+},
+"unit_selectUnitTitle": "Select Unit",
+"@unit_selectUnitTitle": {
+  "description": "Title for unit selection dialog"
+},
+"unit_changeUnitTitle": "Change Product Unit",
+"@unit_changeUnitTitle": {
+  "description": "Title for unit change confirmation"
+},
+"unit_changeUnitConfirmation": "Are you sure you want to change the product unit from",
+"@unit_changeUnitConfirmation": {
+  "description": "Unit change confirmation text"
+},
+"inv_changeUnitPriceTitle": "Change Unit Price",
+"@inv_changeUnitPriceTitle": {
+  "description": "Title for price change confirmation"
+},
+"inv_changeUnitPriceConfirmation": "Are you sure you want to change the unit price?",
+"@inv_changeUnitPriceConfirmation": {
+  "description": "Price change confirmation text"
+},
+"common_yes": "Yes",
+"@common_yes": {
+  "description": "Affirmative button"
+},
+"common_no": "No",
+"@common_no": {
+  "description": "Negative button"
+},
+"common_none": "None",
+"@common_none": {
+  "description": "Option for no selection"
+},
+"common_optional": "optional",
+"@common_optional": {
+  "description": "Indicates optional field"
+},
+"jour_deleteInvoice": "Delete Invoice",
+"@jour_deleteInvoice": {
+  "description": "Delete dialog title"
+},
+"jour_deleteConfirmation": "Are you sure you want to delete invoice #{invoice}? This action cannot be undone.",
+"@jour_deleteConfirmation": {
+  "description": "Delete confirmation message with invoice number placeholder",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"jour_editJournalEntry": "Edit Journal Entry",
+"@jour_editJournalEntry": {
+  "description": "Form title for editing"
+},
+"jour_newJournalEntry": "New Journal Entry",
+"@jour_newJournalEntry": {
+  "description": "Form title for creating"
+},
+"jour_invoiceType": "Invoice Type",
+"@jour_invoiceType": {
+  "description": "Dropdown label"
+},
+"jour_transactionType": "Transaction Type",
+"@jour_transactionType": {
+  "description": "Dropdown label"
+},
+"jour_receiverType": "Receiver Type",
+"@jour_receiverType": {
+  "description": "Dropdown label"
+},
+"jour_previousBalance": "Previous Balance",
+"@jour_previousBalance": {
+  "description": "Input field label"
+},
+"pro_profit": "Profit",
+"@pro_profit": {
+  "description": "Profit label"
+},
+"pro_currencyNotice": "Product pricing: {productCurr} | Invoice: {invoiceCurr}",
+"@pro_currencyNotice": {
+  "description": "Cross-currency notice with placeholders",
+  "placeholders": {
+    "productCurr": {
+      "type": "String"
+    },
+    "invoiceCurr": {
+      "type": "String"
+    }
+  }
+},
+"jour_currencyOfInvoice": "Currency of this invoice: {currCode}",
+"@jour_currencyOfInvoice": {
+  "description": "Label showing invoice currency (non‑base)",
+   "placeholders": {
+      "currCode": {
+      "type": "String"
+    }
+   }
+},
+"jour_currencyOfInvoiceBase": "Currency of this invoice: {currCode} (Base currency)",
+"@jour_currencyOfInvoiceBase": {
+  "description": "Label showing invoice currency when it's the base",
+  "placeholders": {
+    "currCode": {
+      "type": "String"
+    }
+  }
+},
+"jour_loadingProducts": "Loading products...",
+"@jour_loadingProducts": {
+  "description": "Loading text for product list"
+},
+"jour_products": "Products",
+"@jour_products": {
+  "description": "Heading for product list"
+},
+"jour_noProductsFound": "No products found",
+"@jour_noProductsFound": {
+  "description": "Empty state for product list"
+},
+"jour_quickActions": "Quick actions",
+"@jour_quickActions": {
+  "description": "Section heading for action buttons"
+},
+"gen_from": "From",
+"@gen_from": {
+  "description": "From date label"
+},
+"gen_to": "To",
+"@gen_to": {
+  "description": "To date label"
+},
+"gen_periodReport": "Period Report",
+"@gen_periodReport": {
+  "description": "Title for period report section"
+},
+"gen_period": "Period",
+"@gen_period": {
+  "description": "Period label"
+},
+"gen_separateCurrencyReport": "Separate report for each currency",
+"@gen_separateCurrencyReport": {
+  "description": "Subtitle indicating currency breakdown"
+},
+"gen_netCash": "Net Cash",
+"@gen_netCash": {
+  "description": "Label for net cash balance"
+},
+"gen_receivables": "Receivables",
+"@gen_receivables": {
+  "description": "Label for receivables"
+},
+"gen_currentInventory": "Current Inventory",
+"@gen_currentInventory": {
+  "description": "Label for current inventory value"
+},
+"gen_fixedAssets": "Fixed Assets",
+"@gen_fixedAssets": {
+  "description": "Label for fixed assets"
+},
+"gen_totalAssets": "Total Assets",
+"@gen_totalAssets": {
+  "description": "Label for total assets"
+},
+"gen_claimsFromPeople": "Claims from People",
+"@gen_claimsFromPeople": {
+  "description": "Label for claims from people"
+},
+"gen_totalLiabilities": "Total Liabilities",
+"@gen_totalLiabilities": {
+  "description": "Label for total liabilities"
+},
+"gen_remainingAfterLiabilities": "Remaining after deducting liabilities",
+"@gen_remainingAfterLiabilities": {
+  "description": "Label for remaining balance"
+},
+"gen_timePeriod": "Time Period",
+"@gen_timePeriod": {
+  "description": "Filter section title for time period"
+},
+"gen_orCustomDate": "Or Custom Date",
+"@gen_orCustomDate": {
+  "description": "Label for custom date option"
+},
+"gen_currencyType": "Currency Type",
+"@gen_currencyType": {
+  "description": "Filter section title for currency type"
+},
+"gen_netProfitPeriod": "Net Profit for Period",
+"@gen_netProfitPeriod": {
+  "description": "Label for net profit banner"
+},
+"gen_netLossPeriod": "Net Loss for Period",
+"@gen_netLossPeriod": {
+  "description": "Label for net loss banner"
+},
+"gen_receivableBalance": "Receivable Balance",
+"@gen_receivableBalance": {
+  "description": "KPI label for receivable balance"
+},
+"gen_payableBalance": "Payable Balance",
+"@gen_payableBalance": {
+  "description": "KPI label for payable balance"
+},
+"gen_noDataForSelection": "No data found for the selected period and currency.",
+"@gen_noDataForSelection": {
+  "description": "Empty state message when no data matches filters"
+},
+"pay_selectCustomer": "Select Customer",
+"@pay_selectCustomer": {
+  "description": "Hint for customer dropdown in payment form"
+},
+"pay_customerSelected": "Customer (selected)",
+"@pay_customerSelected": {
+  "description": "Label when customer is locked/selected in payment form"
+},
+"pay_deleteConfirmation": "Delete payment #{invoice}?",
+"@pay_deleteConfirmation": {
+  "description": "Delete confirmation message with invoice number placeholder",
+    "placeholders": {
+      "invoice": {
+      "type": "int"
+    }
+   }
+},
+"pay_filterByCustomer": "Filter by Customer",
+"@pay_filterByCustomer": {
+  "description": "Hint for customer filter in payment list"
+},
+"pro_allProducts": "All Products",
+"@pro_allProducts": {
+  "description": "Filter option label"
+},
+"pro_today": "Today",
+"@pro_today": {
+  "description": "Expiry label for today"
+},
+"pro_daysRemaining": "{days} days",
+"@pro_daysRemaining": {
+  "description": "Days remaining with placeholder",
+    "placeholders": {
+      "days": {
+      "type": "int"
+    }
+   }
+},
+"pro_itemsCount": "{count} items",
+"@pro_itemsCount": {
+  "description": "Results count",
+     "placeholders": {
+      "count": {
+      "type": "int"
+    }
+   }
+},
+"pro_noProductsFound": "No products found",
+"@pro_noProductsFound": {
+  "description": "Empty state for all products"
+},
+"pro_noExpiredProducts": "No expired products",
+"@pro_noExpiredProducts": {
+  "description": "Empty state for expired"
+},
+"pro_noExpiringSoonProducts": "No products expiring soon",
+"@pro_noExpiringSoonProducts": {
+  "description": "Empty state for expiring soon"
+},
+"pro_allStockHealthy": "All stock levels are healthy",
+"@pro_allStockHealthy": {
+  "description": "Empty state for low stock"
+},
+"pro_stockSummary": "Stock Summary",
+"@pro_stockSummary": {
+  "description": "History sheet title"
+},
+"pro_netChange": "Net Change",
+"@pro_netChange": {
+  "description": "Summary row label"
+},
+"pro_currentStock": "Current Stock",
+"@pro_currentStock": {
+  "description": "Stock label"
+},
+"pro_productDetails": "Product Details",
+"@pro_productDetails": {
+  "description": "Section title"
+},
+"pro_noCategory": "No category",
+"@pro_noCategory": {
+  "description": "Fallback when no category"
+},
+"pro_loadingHistoryFailed": "Failed to load history",
+"@pro_loadingHistoryFailed": {
+  "description": "Error message"
+},
+"pro_stockFormulaNote": "Stock = Opening Stock + Purchases − Sales.",
+"@pro_stockFormulaNote": {
+  "description": "Info note"
+},
+"pro_statusActive": "Active",
+"@pro_statusActive": {
+  "description": "Status label"
+},
+"pro_statusInactive": "Inactive",
+"@pro_statusInactive": {
+  "description": "Status label"
+},
+"pro_statusExpired": "Expired",
+"@pro_statusExpired": {
+  "description": "Status label"
+}
+,"pro_addProduct": "Add Product",
+"@pro_addProduct": {
+  "description": "Title for add form"
+},
+"pro_editProduct": "Edit Product",
+"@pro_editProduct": {
+  "description": "Title for edit form"
+},
+"pro_basicInformation": "Basic Information",
+"@pro_basicInformation": {
+  "description": "Section header"
+},
+"pro_pricingStock": "Pricing & Stock",
+"@pro_pricingStock": {
+  "description": "Section header"
+},
+"pro_additionalInformation": "Additional Information",
+"@pro_additionalInformation": {
+  "description": "Section header"
+},
+"pro_slug": "Product Slug",
+"@pro_slug": {
+  "description": "Field label"
+},
+
+"pro_salePrice": "Sale Price",
+"@pro_salePrice": {
+  "description": "Detail label"
+},
+"pro_purchasePrice": "Purchase Price (Cost)",
+"@pro_purchasePrice": {
+  "description": "Detail label"
+},
+"pro_priceLabel": "Price:",
+"@pro_priceLabel": {
+  "description": "Card label"
+},
+"pro_expireDateLabel": "Expiry:",
+"@pro_expireDateLabel": {
+  "description": "Card label"
+},
+"pro_createdAt": "Created At",
+"@pro_createdAt": {
+  "description": "Detail label"
+},
+"pro_updatedAt": "Last Updated",
+"@pro_updatedAt": {
+  "description": "Detail label"
+},
+"pur_purchasedItems": "Purchased Items",
+"@pur_purchasedItems": {
+  "description": "AppBar title"
+},
+"pur_summaryTab": "Summary",
+"@pur_summaryTab": {
+  "description": "Tab label"
+},
+"pur_historyTab": "History",
+"@pur_historyTab": {
+  "description": "Tab label"
+},
+"pur_currencyLabel": "Currency:",
+"@pur_currencyLabel": {
+  "description": "Currency dropdown label"
+},
+"pur_searchHint": "Search product or invoice number…",
+"@pur_searchHint": {
+  "description": "Search bar hint"
+},
+"pur_selectCurrencyHint": "Select a currency to view totals",
+"@pur_selectCurrencyHint": {
+  "description": "Hint when no currency selected"
+},
+"pur_totalSpend": "Total Spend",
+"@pur_totalSpend": {
+  "description": "KPI label"
+},
+"pur_inventoryValue": "Inventory Value",
+"@pur_inventoryValue": {
+  "description": "KPI label"
+},
+"pur_totalSpendShort": "Spend",
+"@pur_totalSpendShort": {
+  "description": "Short badge label"
+},
+"pur_inventoryValueShort": "Inventory",
+"@pur_inventoryValueShort": {
+  "description": "Short badge label"
+},
+"pur_sortBy": "Sort by:",
+"@pur_sortBy": {
+  "description": "Sort label"
+},
+"pur_sortName": "Name",
+"@pur_sortName": {
+  "description": "Sort field"
+},
+"pur_sortQty": "Quantity",
+"@pur_sortQty": {
+  "description": "Sort field"
+},
+"pur_sortSpend": "Spend",
+"@pur_sortSpend": {
+  "description": "Sort field"
+},
+
+
+
+
+
+
+
+
+
+"pur_transactionCount": "{count} purchases",
+"@pur_transactionCount": {
+  "description": "Tiny pill with placeholder",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"pur_transactionsShort": "Transactions",
+"@pur_transactionsShort": {
+  "description": "Short stat label"
+},
+"pur_totalPurchased": "Total Purchased",
+"@pur_totalPurchased": {
+  "description": "Stat label"
+},
+"pur_noPurchasesYet": "No products have been purchased yet",
+"@pur_noPurchasesYet": {
+  "description": "Empty state"
+},
+"pur_noPurchaseHistory": "No purchase history found",
+"@pur_noPurchaseHistory": {
+  "description": "Empty state"
+},
+"pur_noHistoryForProduct": "No purchase history for this product",
+"@pur_noHistoryForProduct": {
+  "description": "Empty state"
+},
+"pur_invoiceLabel": "Invoice {id}",
+"@pur_invoiceLabel": {
+  "description": "Invoice label with placeholder",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"pur_purchaseHistory": "Purchase History",
+"@pur_purchaseHistory": {
+  "description": "Sheet header"
+},
+"pur_loadingFailed": "Failed to load",
+"@pur_loadingFailed": {
+  "description": "Error message"
+},
+"sale_soldItems": "Sold Items",
+"@sale_soldItems": {
+  "description": "AppBar title"
+},
+"sale_summaryTab": "Summary",
+"@sale_summaryTab": {
+  "description": "Tab label"
+},
+"sale_historyTab": "History",
+"@sale_historyTab": {
+  "description": "Tab label"
+},
+"sale_currencyLabel": "Currency:",
+"@sale_currencyLabel": {
+  "description": "Currency dropdown label"
+},
+"sale_searchHint": "Search product or invoice number…",
+"@sale_searchHint": {
+  "description": "Search bar hint"
+},
+"sale_selectCurrencyHint": "Select a currency to view totals",
+"@sale_selectCurrencyHint": {
+  "description": "Hint when no currency selected"
+},
+"sale_totalRevenue": "Total Revenue",
+"@sale_totalRevenue": {
+  "description": "KPI label"
+},
+"sale_totalProfit": "Total Profit",
+"@sale_totalProfit": {
+  "description": "KPI label"
+},
+"sale_revenueShort": "Revenue",
+"@sale_revenueShort": {
+  "description": "Short badge label"
+},
+"sale_profitShort": "Profit",
+"@sale_profitShort": {
+  "description": "Short badge label"
+},
+"sale_sortBy": "Sort by:",
+"@sale_sortBy": {
+  "description": "Sort label"
+},
+"sale_sortName": "Name",
+"@sale_sortName": {
+  "description": "Sort field"
+},
+"sale_sortQty": "Quantity",
+"@sale_sortQty": {
+  "description": "Sort field"
+},
+"sale_sortRevenue": "Revenue",
+"@sale_sortRevenue": {
+  "description": "Sort field"
+},
+"sale_sortProfit": "Profit",
+"@sale_sortProfit": {
+  "description": "Sort field"
+},
+"sale_transactionCount": "{count} sales",
+"@sale_transactionCount": {
+  "description": "Tiny pill with placeholder",
+  "placeholders": {
+    "count": {
+      "type": "int"
+    }
+  }
+},
+"sale_transactionsShort": "Transactions",
+"@sale_transactionsShort": {
+  "description": "Short stat label"
+},
+"sale_totalSold": "Total Sold",
+"@sale_totalSold": {
+  "description": "Stat label"
+},
+"sale_noSalesYet": "No products have been sold yet",
+"@sale_noSalesYet": {
+  "description": "Empty state"
+},
+"sale_noSaleHistory": "No sale history found",
+"@sale_noSaleHistory": {
+  "description": "Empty state"
+},
+"sale_noHistoryForProduct": "No sale history for this product",
+"@sale_noHistoryForProduct": {
+  "description": "Empty state"
+},
+"sale_invoiceLabel": "Invoice {id}",
+"@sale_invoiceLabel": {
+  "description": "Invoice label with placeholder",
+  "placeholders": {
+    "id": {
+      "type": "int"
+    }
+  }
+},
+"sale_salesHistory": "Sales History",
+"@sale_salesHistory": {
+  "description": "Sheet header"
+},
+"sale_loadingFailed": "Failed to load",
+"@sale_loadingFailed": {
+  "description": "Error message"
+},
+"prof_tenantNotFound": "Tenant not found",
+"@prof_tenantNotFound": {
+  "description": "Message shown when tenant data is missing"
+},
+"pur_selectCustomer": "Select Customer",
+"@pur_selectCustomer": {
+  "description": "Hint for customer dropdown"
+},
+"pur_selectCurrency": "Select Currency",
+"@pur_selectCurrency": {
+  "description": "Hint for currency dropdown"
+},
+"pur_quantityRequired": "Item quantity must be greater than zero.",
+"@pur_quantityRequired": {
+  "description": "Validation error for quantity"
+},
+"pur_deleteItemTitle": "Delete Item?",
+"@pur_deleteItemTitle": {
+  "description": "Dialog title for deleting item"
+},
+"pur_deleteItemContent": "\"{productName}\" will be removed from the invoice.",
+"@pur_deleteItemContent": {
+  "description": "Dialog content with product name placeholder",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},
+"pur_noItemsAdded": "No items added yet",
+"@pur_noItemsAdded": {
+  "description": "Empty state message"
+},
+"pur_addedSuccessfully": "Added successfully",
+"@pur_addedSuccessfully": {
+  "description": "Toast message for creation"
+},
+"pur_updatedSuccessfully": "Updated successfully",
+"@pur_updatedSuccessfully": {
+  "description": "Toast message for update"
+},
+"pur_editPurchaseItem": "Edit Purchase Item",
+"@pur_editPurchaseItem": {
+  "description": "AppBar title for editing"
+},
+"pur_selectProductRequired": "Please select a product.",
+"@pur_selectProductRequired": {
+  "description": "Snackbar message when product is not selected"
+},
+"pur_productRequired": "Product selection is required",
+"@pur_productRequired": {
+  "description": "Validator message for product dropdown"
+},
+"pur_invalidQuantity": "Invalid quantity",
+"@pur_invalidQuantity": {
+  "description": "Validator message for quantity"
+},
+"pur_unitCost": "Unit Cost",
+"@pur_unitCost": {
+  "description": "Placeholder label for cost field"
+},
+"pur_lineTotal": "Line Total",
+"@pur_lineTotal": {
+  "description": "Label for line total"
+},
+"pur_saveChanges": "Save Changes",
+"@pur_saveChanges": {
+  "description": "Button text for editing"
+},
+"pur_deleteItemConfirmation": "This item will be removed from the invoice. Are you sure?",
+"@pur_deleteItemConfirmation": {
+  "description": "Delete confirmation dialog content"
+},
+"pur_filterByCustomer": "Filter by Customer",
+"@pur_filterByCustomer": {
+  "description": "Hint for customer filter in bottom sheet"
+},
+"rec_selectCustomer": "Select Customer",
+"@rec_selectCustomer": {
+  "description": "Hint for customer dropdown in received form"
+},
+"rec_customerSelected": "Customer (selected)",
+"@rec_customerSelected": {
+  "description": "Label when customer is locked/selected"
+},
+"rec_amountRequired": "Amount must be greater than zero",
+"@rec_amountRequired": {
+  "description": "Validation error for amount"
+},
+"rec_saveReceived": "Save Received",
+"@rec_saveReceived": {
+  "description": "Button text for creation"
+},
+"rec_filterByCustomer": "Filter by Customer",
+"@rec_filterByCustomer": {
+  "description": "Hint for customer filter in list"
+},
+"rec_filterByCurrency": "Filter by Currency",
+"@rec_filterByCurrency": {
+  "description": "Hint for currency filter in list"
+},
+"rec_deleteConfirmation": "Delete received #{invoice}?",
+"@rec_deleteConfirmation": {
+  "description": "Delete confirmation with invoice placeholder",
+  "placeholders": {
+    "invoice": {
+      "type": "int"
+    }
+  }
+},
+"user_role_user": "User",
+"@user_role_user": {
+  "description": "Display label for 'user' role"
+},
+"user_newPasswordOptional": "New password (optional)",
+"@user_newPasswordOptional": {
+  "description": "Hint for password field when editing"
+},
+"user_passwordRequired": "Password is required",
+"@user_passwordRequired": {
+  "description": "Error when creating a user without password"
+},
+"user_operationSuccess": "Operation successful",
+"@user_operationSuccess": {
+  "description": "Toast message for user operations"
+},
+"unit_operationSuccess": "Operation successful",
+"@unit_operationSuccess": {
+  "description": "Toast message for unit operations"
+},
+"inv_selectProductRequired": "Please select a product.",
+"@inv_selectProductRequired": {
+  "description": "Snackbar when no product chosen"
+},
+"inv_quantityRequired": "Quantity must be greater than zero.",
+"@inv_quantityRequired": {
+  "description": "Snackbar for invalid quantity"
+},
+"inv_deleteItemTitle": "Delete Item?",
+"@inv_deleteItemTitle": {
+  "description": "Delete dialog title"
+},
+"inv_deleteItemContent": "This item will be removed from the invoice. Are you sure?",
+"@inv_deleteItemContent": {
+  "description": "Delete dialog content"
+},
+"inv_editItem": "Edit Item",
+"@inv_editItem": {
+  "description": "AppBar title for editing"
+},
+"inv_productRequired": "Product selection is required",
+"@inv_productRequired": {
+  "description": "Validator message"
+},
+"inv_invalidQuantity": "Invalid quantity",
+"@inv_invalidQuantity": {
+  "description": "Validator message"
+},
+"inv_lineTotalLabel": "Line Total",
+"@inv_lineTotalLabel": {
+  "description": "Label for line total display"
+},
+"inv_saveChanges": "Save Changes",
+"@inv_saveChanges": {
+  "description": "Button text for editing"
+},
+"inv_updateProductPriceTitle": "Update Product Price?",
+"@inv_updateProductPriceTitle": {
+  "description": "Price-change dialog title"
+},
+"inv_priceChangedNotice": "The unit price for this item has changed.",
+"@inv_priceChangedNotice": {
+  "description": "Price-change dialog notice"
+},
+"inv_oldPriceLabel": "Old",
+"@inv_oldPriceLabel": {
+  "description": "Label for old price"
+},
+"inv_newPriceLabel": "New",
+"@inv_newPriceLabel": {
+  "description": "Label for new price"
+},
+"inv_updateBasePriceQuestion": "Should the product's base price also be updated?",
+"@inv_updateBasePriceQuestion": {
+  "description": "Question in dialog"
+},
+"inv_yesUpdate": "Yes, update",
+"@inv_yesUpdate": {
+  "description": "Affirmative button"
+},
+
+"sale_addedSuccessfully": "Added successfully",
+"@sale_addedSuccessfully": {
+  "description": "Toast message for creation"
+},
+"sale_updatedSuccessfully": "Updated successfully",
+"@sale_updatedSuccessfully": {
+  "description": "Toast message for update"
+},
+"sale_deleteItemContent": "\"{productName}\" will be removed from the invoice.",
+"@sale_deleteItemContent": {
+  "description": "Delete confirmation with product name placeholder",
+  "placeholders": {
+    "productName": {
+      "type": "String"
+    }
+  }
+},
+"common_employees": "Employees",
+"@common_employees": {
+  "description": "Label for employees list"
+},
+"common_customers": "Customers",
+"@common_customers": {
+  "description": "Label for customers list"
+},
+"dash_customers": "Customers",
+"@dash_customers": {
+  "description": "Navigation label for Customers section"
+},
+"common_theme": "Theme",
+"@common_theme": {
+  "description": "Label for theme selection or theme setting"
+},
+
+"flt_selectDate": "Select date",
+"@flt_selectDate": {
+  "description": "Date picker placeholder"
+}
+,
+"sync_inProgress": "Syncing...",
+"@sync_inProgress": {
+  "description": "Dialog title when sync is in progress"
+},
+"sync_success": "Sync Successful",
+"@sync_success": {
+  "description": "Dialog title when sync succeeds"
+},
+"sync_failure": "Sync Failed",
+"@sync_failure": {
+  "description": "Dialog title when sync fails"
+},
+"sync_status": "Sync Status",
+"@sync_status": {
+  "description": "Dialog title for default state"
+},
+"sync_retry": "Retry",
+"@sync_retry": {
+  "description": "Button label to retry sync"
+},
+"sync_close": "Close",
+"@sync_close": {
+  "description": "Button label to close dialog"
+},
+"sync_inProgressMessage": "Syncing...",
+"@sync_inProgressMessage": {
+  "description": "Status message during sync"
+},
+"sync_lastSync": "Last sync",
+"@sync_lastSync": {
+  "description": "Label for last sync time"
+},
+"sync_failureMessage": "Sync failed",
+"@sync_failureMessage": {
+  "description": "Message shown on sync failure"
+},
+"sync_justNow": "Just now",
+"@sync_justNow": {
+  "description": "Relative time label"
+},
+"sync_minutesAgo": "{minutes} minutes ago",
+"@sync_minutesAgo": {
+  "description": "Relative time with placeholder",
+  "placeholders": {
+    "minutes": {
+      "type": "String"
+    }
+  }
+},
+"sync_hoursAgo": "{hours} hours ago",
+"@sync_hoursAgo": {
+  "description": "Relative time with placeholder",
+  "placeholders": {
+    "hours": {
+      "type": "String"
+    }
+  }
+},
+"sync_daysAgo": "{days} days ago",
+"@sync_daysAgo": {
+  "description": "Relative time with placeholder",
+  "placeholders": {
+    "days": {
+      "type": "String"
+    }
+  }
+},
+"sync_pending": "Pending",
+"@sync_pending": {
+  "description": "Label for pending items"
+},
+"sync_pleaseWait": "Please wait",
+"@sync_pleaseWait": {
+  "description": "Subtitle during sync"
+},
+"sync_ready": "Ready to sync",
+"@sync_ready": {
+  "description": "Status when ready"
+},
+
+"not_404": "404",
+"@not_404": {
+  "description": "The 404 status code (HTTP error code)"
+},
+"not_pageNotFoundTitle": "The requested page was not found!",
+"@not_pageNotFoundTitle": {
+  "description": "Main heading on the 404 page"
+},
+"not_pageNotFoundExtended": "Sorry, the page you are looking for does not exist.\nThe page may have been deleted or the address entered is incorrect.",
+"@not_pageNotFoundExtended": {
+  "description": "Extended description on the 404 page"
+},
+  "cus_customersCategory": "Customers Category",
+  "@cus_customersCategory": {
+    "description": "Label for the customers category section or field"
+  }
+,
+
+  "bal_displayCurrency": "Display currency:",
+  "@bal_displayCurrency": {
+    "description": "Label shown before the currency dropdown in the balance sheet dashboard"
+  },
+  "bal_currencyCount": "{count} currencies",
+  "@bal_currencyCount": {
+    "description": "Badge showing how many currencies are available, e.g. '3 currencies'",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+
+  "welcome_welcome": "Welcome 👋",
+  "@welcome_welcome": { "description": "Welcome greeting on the dashboard card" },
+  "welcome_planType": "Plan type:",
+  "@welcome_planType": { "description": "Label before the plan badge" },
+  "welcome_freePlan": "Free Plan",
+  "@welcome_freePlan": { "description": "Shown when no plan is assigned" },
+  "welcome_expireDate": "Expiry date",
+  "@welcome_expireDate": { "description": "Label before the expiry date" },
+  "welcome_start": "Start",
+  "@welcome_start": { "description": "Default label for the start of the plan" },
+  "welcome_expiry": "Expiry",
+  "@welcome_expiry": { "description": "Default label for the end of the plan" },
+  "welcome_noExpiryDate": "No expiry date",
+  "@welcome_noExpiryDate": { "description": "Shown when there is no expiry date set" },
+  "welcome_planExpired": "Plan expired",
+  "@welcome_planExpired": { "description": "Shown when the plan has already expired" },
+  "welcome_endsToday": "Plan ends today",
+  "@welcome_endsToday": { "description": "Shown when the plan expires today" },
+  "welcome_daysLeft": "{days} days left",
+  "@welcome_daysLeft": {
+    "description": "Days remaining for the plan",
+    "placeholders": {
+      "days": { "type": "String" }
+    }
+  }
+,
+"common_type_deal":"Deal type",
+
+
+  "welcome_expiredDialogTitle": "Subscription Expired",
+  "welcome_expiredDialogMessage": "Your subscription has expired. You must quit the application.",
+  "welcome_expiredDialogQuit": "Quit",
+
+  "welcome_expiringDialogTitle": "Subscription Expiring Soon",
+  "welcome_expiringDialogMessage": "Your subscription will expire in {daysLeft} days. Please renew to avoid interruption.",
+  "@welcome_expiringDialogMessage": {
+    "description": "Warning message when the subscription is about to expire",
+    "placeholders": {
+      "daysLeft": {
+        "type": "String"
+      }
+    }
+  },
+  "welcome_expiringDialogDismiss": "Dismiss"
+,
+
+  "signOut_title": "Sign Out",
+  "signOut_subtitle": "Please choose how you'd like to sign out.",
+  "signOut_cancel": "Cancel",
+  "signOut_retry": "Retry",
+
+  "signOut_pendingWarning": "You have unsynced data. We recommend syncing before signing out.",
+
+  "signOut_option_syncTitle": "Sync & Sign Out",
+  "signOut_option_syncSubtitle": "Sync your data to the server, back it up, then sign out. (recommended)",
+
+  "signOut_option_skipTitle": "Sign Out Without Syncing",
+  "signOut_option_skipSubtitle": "Your local data will be backed up but unsynced changes will be lost.",
+
+  "signOut_syncingMessage": "Syncing your data…",
+  "signOut_syncingSubMessage": "This may take up to 30 seconds.",
+
+  "signOut_backingUpMessage": "Creating backup…",
+  "signOut_backingUpSubMessage": "Saving your data before signing out.",
+
+  "signOut_clearingMessage": "Clearing local data…",
+  "signOut_clearingSubMessage": "Almost done!",
+
+  "signOut_doneMessage": "Signed out successfully.",
+
+  "signOut_noInternetTitle": "No Internet Connection",
+  "signOut_noInternetMessage": "An internet connection is required to sign out. Please check your connection and try again.",
+
+  "signOut_errorTitle": "Something Went Wrong",
+  "bal_receivablesSubtitle": "Claims from customers",
+  "@bal_receivablesSubtitle": {
+    "description": "Subtitle for the receivables metric row"
+  },
+  "bal_payablesSubtitle": "Debts to suppliers",
+  "@bal_payablesSubtitle": {
+    "description": "Subtitle for the payables metric row"
+  },
+  "bal_cashIn": "Cash In",
+  "@bal_cashIn": {
+    "description": "Label for the cash inflow metric"
+  },
+  "bal_cashInSubtitle": "Total cash receipts",
+  "@bal_cashInSubtitle": {
+    "description": "Subtitle for the cash inflow metric row"
+  },
+  "bal_cashOut": "Cash Out",
+  "@bal_cashOut": {
+    "description": "Label for the cash outflow metric"
+  },
+  "bal_cashOutSubtitle": "Total cash payments",
+  "@bal_cashOutSubtitle": {
+    "description": "Subtitle for the cash outflow metric row"
+  },
+  "bal_netCash": "Net Cash",
+  "@bal_netCash": {
+    "description": "Label for the net cash balance (cash in - cash out)"
+  },
+  "bal_netEquity": "Net Equity",
+  "@bal_netEquity": {
+    "description": "Label for the net equity value"
+  },
+  "bal_noBalanceSheetDataDescription": "After recording the first transaction, the balance sheet will be displayed here by currency.",
+  "@bal_noBalanceSheetDataDescription": {
+    "description": "Subtitle shown when no balance sheet data exists"
+  }
+,
+"sync_offline": "Offline",
+"sync_offlineMessage": "No internet connection. Changes will sync when you're back online.",
+"sync_tapToRetry": "Tap to retry",
+"sync_progressMessage": "Syncing {current} of {total}",
+"@sync_progressMessage": {
+  "placeholders": {
+    "current": { "type": "int" },
+    "total":   { "type": "int" }
+  }
+},
+"sync_successWithFailures": "{count} items failed",
+"@sync_successWithFailures": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_itemsStillFailing": "{count} items still need attention",
+"@sync_itemsStillFailing": {
+  "placeholders": { "count": { "type": "int" } }
+},
+"sync_viewQueue": "View unsynced",
+"sync_queueTitle": "Sync Queue",
+"sync_queueEmpty": "Everything is synced",
+"sync_queueEmptySubtitle": "No pending or failed items.",
+"cus_createdAt": "Created",
+"@cus_createdAt": {
+  "description": "Label for the creation date of the customer"
+},
+"cus_salaryPayment": "Salary Payment",
+"@cus_salaryPayment": {
+  "description": "Label for salary payment action in the FAB for employees"
+},
+"cus_missingRatesWarning": "Some rates are missing",
+"@cus_missingRatesWarning": {
+  "description": "Warning shown when some exchange rates are not available"
+},
+"cus_noCurrencyAvailable": "No currency available to select",
+"@cus_noCurrencyAvailable": {
+  "description": "Error message when no currencies exist in the system"
+},
+"curr_currencyLabel": "Currency:",
+"@curr_currencyLabel": {
+  "description": "Label for currency dropdown in the journal summary card"
+},
+"curr_currencyHasJournalEntries": "This currency is used in existing journal entries and cannot be deleted.",
+"@curr_currencyHasJournalEntries": {
+  "description": "Error message shown when trying to delete a currency that is referenced in journal entries"
+}
+
+
+
+
+
+
+,
+  "sync_dashboard_title": "Sync Dashboard",
+  "sync_overview": "Overview",
+  "sync_queue": "Queue",
+  "sync_units": "Units",
+  "sync_currencies": "Currencies",
+  "sync_categories": "Categories",
+  "sync_customerTypes": "Customer Types",
+  "sync_users": "Users",
+  "sync_customers": "Customers",
+  "sync_products": "Products",
+  "sync_sales": "Sales",
+  "sync_purchases": "Purchases",
+  "sync_receives": "Receives",
+  "sync_payments": "Payments",
+  "sync_expenses": "Expenses",
+  "sync_entity_breakdown": "Entity Breakdown",
+ 
+  "sync_failed": "Failed",
+  "sync_conflict": "Conflict",
+  "sync_synced": "Synced",
+  "sync_in_queue": "In Queue",
+  "sync_retry_all": "Retry All",
+  "sync_clear_failed": "Clear Failed",
+  "sync_export_json": "Export JSON",
+  "sync_queue_empty": "Queue is empty",
+  "sync_queue_filter_all": "All",
+  "sync_queue_filter_pending": "Pending",
+  "sync_queue_filter_failed": "Failed",
+  "sync_retries": "retries",
+  "sync_remove": "Remove",
+ 
+  "sync_info": "Info",
+  "sync_payload": "Payload",
+  "sync_actions": "Actions",
+  "sync_copy": "Copy",
+  "sync_force_mark_synced": "Force Mark Synced",
+  "sync_copy_uuid": "Copy UUID",
+  "sync_remove_from_queue": "Remove from Queue",
+  "sync_reset_retry": "Reset & Retry",
+ 
+  "sync_idle": "Sync idle",
+  "sync_syncing": "Syncing",
+ 
+  "sync_error": "Sync error",
+  "sync_last_sync": "Last sync",
+  "sync_retry_all_failed": "Retrying {count} failed items…",
+  "sync_clear_all_failed_confirm": "Clear all permanently failed items from the queue?",
+  "sync_cleared_failed": "{count} failed items cleared.",
+  "sync_queue_json_copied": "Queue JSON copied to clipboard.",
+  "sync_sync_started": "Sync started…",
+  "sync_no_items": "Nothing to show",
+  "sync_error_loading": "Something went wrong",
+  "sync_refresh": "Refresh",
+  "sync_start_sync": "Start sync",
+  "sync_confirm_title": "Confirm",
+  "sync_confirm": "Confirm",
+  "sync_cancel": "Cancel",
+  "sync_status_pending": "Pending",
+  "sync_status_failed": "Failed",
+  "sync_status_conflict": "Conflict",
+  "sync_status_synced": "Synced",
+  "sync_status_deleted": "Deleted",
+  "sync_entity": "Entity",
+  "sync_uuid": "UUID",
+  "sync_local_id": "Local ID",
+  "sync_server_id": "Server ID",
+  "sync_sync_action": "Sync Action",
+  "sync_updated_at": "Updated At",
+  "sync_deleted_at": "Deleted At",
+  "sync_queue_entry": "Queue Entry",
+  "sync_queue_id": "Queue ID",
+  "sync_queue_status": "Queue Status",
+  "sync_operation": "Operation",
+  "sync_retry_count": "Retry Count",
+  "sync_last_attempt": "Last Attempt",
+  "sync_created_at": "Created At",
+  "sync_error_message": "Error Message",
+  "sync_entity_type": "Entity Type",
+  "sync_id": "ID",
+  "sync_payload_copied": "Payload copied",
+  "sync_json_copied": "Full item JSON copied",
+  "sync_copy_json": "Copy JSON",
+  "sync_uuid_copied": "UUID copied",
+  "sync_soft_deleted": "Soft Deleted"
+
+
+
+
+
+,
+  "sync_activity": "Activity",
+  "sync_diagnostics": "Diagnostics",
+  "sync_performance": "Performance",
+  "sync_storage": "Storage",
+  "sync_settings": "Settings"
+
+
+
+,
+    "pro_pleaseSelectCategory": "Please select a category",
+    "pro_pleaseSelectUnit": "Please select a unit",
+    "pro_pleaseSelectCurrency": "Please select a currency"
+
+
+
+,
+"val_cannotDeleteProductSale": "Cannot delete product: \"{productName}\" is used in {count} active sale invoice(s).",
+"@val_cannotDeleteProductSale": {
+  "description": "Error when deleting a product referenced in sale invoices",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteProductPurchase": "Cannot delete product: \"{productName}\" is used in {count} active purchase invoice(s).",
+"@val_cannotDeleteProductPurchase": {
+  "description": "Error when deleting a product referenced in purchase invoices",
+  "placeholders": {
+    "productName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCategory": "\"{categoryName}\" has {count} product(s) assigned. Remove or reassign them first.",
+"@val_cannotDeleteCategory": {
+  "description": "Error when deleting a category that has products assigned",
+  "placeholders": {
+    "categoryName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUnit": "\"{unitName}\" is assigned to {count} product(s) and cannot be deleted.",
+"@val_cannotDeleteUnit": {
+  "description": "Error when deleting a unit that is assigned to products",
+  "placeholders": {
+    "unitName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyProduct": "\"{currencyCode}\" is used by {count} product(s). Change their currency first.",
+"@val_cannotDeleteCurrencyProduct": {
+  "description": "Error when deleting a currency used by products",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyJournal": "\"{currencyCode}\" is used in {count} invoice(s) and cannot be deleted.",
+"@val_cannotDeleteCurrencyJournal": {
+  "description": "Error when deleting a currency used in journal entries",
+  "placeholders": {
+    "currencyCode": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteCurrencyExchange": "\"{currencyCode}\" is used in exchange rate records and cannot be deleted.",
+"@val_cannotDeleteCurrencyExchange": {
+  "description": "Error when deleting a currency that has exchange rates",
+  "placeholders": {
+    "currencyCode": { "type": "String" }
+  }
+},
+"val_cannotDeleteCustomer": "\"{customerName}\" has {count} invoice(s) and cannot be deleted.",
+"@val_cannotDeleteCustomer": {
+  "description": "Error when deleting a customer with invoices",
+  "placeholders": {
+    "customerName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedSale": "Invoice \"{invoiceNumber}\" has {count} synced sale item(s). Contact admin to void this invoice.",
+"@val_cannotDeleteJournalSyncedSale": {
+  "description": "Error when deleting a sale invoice with synced items",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteJournalSyncedPurchase": "Invoice \"{invoiceNumber}\" has {count} synced purchase item(s). Contact admin to void this invoice.",
+"@val_cannotDeleteJournalSyncedPurchase": {
+  "description": "Error when deleting a purchase invoice with synced items",
+  "placeholders": {
+    "invoiceNumber": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteUserInvoices": "\"{userName}\" has created {count} invoice(s) and cannot be deleted.",
+"@val_cannotDeleteUserInvoices": {
+  "description": "Error when deleting a user who has created invoices",
+  "placeholders": {
+    "userName": { "type": "String" },
+    "count": { "type": "int" }
+  }
+},
+"val_cannotDeleteOnlyUser": "Cannot delete the only remaining user.",
+"@val_cannotDeleteOnlyUser": {
+  "description": "Error when trying to delete the last active user"
+},
+"val_cannotDeleteAdminUser": "Admin users cannot be deleted.",
+"@val_cannotDeleteAdminUser": {
+  "description": "Error when trying to delete an admin user"
+},
+"val_cannotDeleteTenant": "\"{tenantName}\" has active data and cannot be deleted. Remove all records first.",
+"@val_cannotDeleteTenant": {
+  "description": "Error when deleting a tenant with active data",
+  "placeholders": {
+    "tenantName": { "type": "String" }
+  }
+
+}
+
+
+,
+
+  "pro_resolvedCost": "Resolved Cost",
+  "@pro_resolvedCost": {
+    "description": "Label for the calculated inventory cost of a product based on the store's costing method (FIFO, Average, or Last Cost). Shown alongside the costing method name, e.g. 'Resolved Cost (FIFO)'."
+  }
+,
+  "pur_paidAmountExceedsTotal": "Paid amount cannot be greater than the total amount",
+  "@pur_paidAmountExceedsTotal": {
+    "description": "Error shown when the paid amount entered on an invoice (sale or purchase) exceeds the invoice's total amount"
+  }
+,
+
+  
+  "notif_title": "Notifications",
+  "notif_statusEnabled": "Enabled — tap to disable",
+  "notif_statusDenied": "Disabled — tap to enable",
+  "notif_statusBlocked": "Blocked — tap to open Settings",
+  "notif_dialogEnableTitle": "Enable Notifications",
+  "notif_dialogEnableContent": "Enable notifications to stay informed about your latest activity?",
+  "notif_dialogDisableTitle": "Disable Notifications",
+  "notif_dialogDisableContent": "To turn off notifications, open App Settings and disable them there.",
+  "notif_dialogBlockedTitle": "Permission Blocked",
+  "notif_dialogBlockedContent": "Notifications are permanently blocked.\n\nOpen App Settings to allow them.",
+  "notif_snackEnabled": "Notifications enabled ✓",
+  "notif_snackDisabled": "Notifications remain disabled",
+  "notif_btnEnable": "Enable",
+  "notif_btnDisable": "Disable",
+  "notif_btnCancel": "Cancel",
+  "notif_btnNotNow": "Not Now",
+  "notif_btnOpenSettings": "Open Settings",
+  "notif_tooltipEnabled": "Notifications enabled — tap to disable",
+  "notif_tooltipBlocked": "Notifications blocked — tap to fix",
+  "notif_tooltipDenied": "Tap to enable notifications",
+  "notif_tooltipDefault": "Notifications"
+,
+
+
+
+
+
+
+
+ "upd_appBarTitle": "App Update",
+  "upd_appBarTitleForced": "Mandatory Update",
+  "upd_checking": "Checking for update…",
+  "upd_checkFailedTitle": "Update check failed",
+  "upd_retry": "Retry",
+  "upd_upToDate": "App is up to date",
+  "upd_noApkForArch": "No APK file is available for your device architecture.",
+  "upd_versionCurrent": "Version {code}",
+  "@upd_versionCurrent": {
+    "placeholders": {"code": {"type": "int"}}
+  },
+  "upd_versionTarget": "Version {name} ({code})",
+  "@upd_versionTarget": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "code": {"type": "int"}
+    }
+  },
+  "upd_badgeForced": "Mandatory",
+  "upd_badgeStable": "Stable",
+  "upd_badgeOptional": "Optional",
+  "upd_updateNowButton": "Update Now",
+  "upd_forceFooterNote": "You cannot use the app without updating.",
+  "upd_forceSubtitle": "Version {version} is required to continue.",
+  "@upd_forceSubtitle": {
+    "placeholders": {"version": {"type": "String"}}
+  },
+  "upd_moreChanges": "+ {count} more changes",
+  "@upd_moreChanges": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "upd_optionalSubtitle": "Version {version} is available",
+  "@upd_optionalSubtitle": {
+    "placeholders": {"version": {"type": "String"}}
+  },
+  "upd_labelCurrent": "Current",
+  "upd_labelNew": "New",
+  "upd_whatsNew": "What's new",
+  "upd_viewAllChanges": "View all {count} changes →",
+  "@upd_viewAllChanges": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "upd_later": "Later",
+  "upd_updateButton": "Update",
+  "upd_catFix": "Bug fix",
+  "upd_catImprovement": "Improvement",
+  "upd_catSecurity": "Security",
+  "upd_catBreaking": "Breaking change",
+  "upd_catFeature": "Feature",
+  "upd_translating": "Translating…"
+
+
+
+
+,
+  "dailyProfitTitle": "Daily Profit Report",
+  "@dailyProfitTitle": { "description": "Screen title" },
+  "summaryLabel": "Summary",
+  "@summaryLabel": {},
+  "transactionsLabel": "Transactions",
+  "@transactionsLabel": {},
+  "profitLabel": "Profit",
+  "@profitLabel": {},
+  "lossLabel": "Loss",
+  "@lossLabel": {},
+  "profitableLabel": "Profitable",
+  "@profitableLabel": {},
+  "netProfitLabel": "Net Profit",
+  "@netProfitLabel": {},
+  "saleProfitLabel": "Sale Profit",
+  "@saleProfitLabel": {},
+  "dailyExpenseLabel": "Daily Expense",
+  "@dailyExpenseLabel": {},
+  "fixedExpenseLabel": "Fixed Expense",
+  "@fixedExpenseLabel": {},
+  "totalNetLabel": "Total Net",
+  "@totalNetLabel": {},
+  "profitableDaysLabel": "Profitable Days",
+  "@profitableDaysLabel": {},
+  "lossDaysLabel": "Loss Days",
+  "@lossDaysLabel": {},
+  "daysUnit": "days",
+  "@daysUnit": {},
+  "refreshTooltip": "Refresh",
+  "@refreshTooltip": {},
+  "retryButton": "Retry",
+  "@retryButton": {},
+  "errorTitle": "An Error Occurred",
+  "@errorTitle": {},
+  "noDataMessage": "No data available",
+  "@noDataMessage": {}
+
+
+
+
+
+,
+
+
+  "@@last_modified": "2026-08-28",
+
+  "scannerTitle": "Smart Scanner",
+  "@scannerTitle": { "description": "Title shown on the scanner screen" },
+
+  "scannerBarcodeModeLabel": "Barcode",
+  "@scannerBarcodeModeLabel": { "description": "Mode selector: barcode scanning" },
+
+  "scannerOcrModeLabel": "Text",
+  "@scannerOcrModeLabel": { "description": "Mode selector: OCR / text recognition" },
+
+  "scannerSmartModeLabel": "Smart",
+  "@scannerSmartModeLabel": { "description": "Mode selector: auto-detect" },
+
+  "scannerTorchOnTooltip": "Turn torch on",
+  "@scannerTorchOnTooltip": { "description": "Tooltip for torch button (off state)" },
+
+  "scannerTorchOffTooltip": "Turn torch off",
+  "@scannerTorchOffTooltip": { "description": "Tooltip for torch button (on state)" },
+
+  "scannerFlipCameraTooltip": "Flip camera",
+  "@scannerFlipCameraTooltip": { "description": "Tooltip for camera flip button" },
+
+  "scannerHistoryTooltip": "Scan history",
+  "@scannerHistoryTooltip": { "description": "Tooltip for history button" },
+
+  "scannerCloseTooltip": "Close scanner",
+  "@scannerCloseTooltip": { "description": "Tooltip for close button" },
+
+  "scannerGalleryLabel": "Gallery",
+  "@scannerGalleryLabel": { "description": "Label for gallery button" },
+
+  "scannerOcrCaptureLabel": "Capture",
+  "@scannerOcrCaptureLabel": { "description": "Label for OCR shutter button" },
+
+  "scannerHintBarcode": "Point at any barcode or QR code",
+  "@scannerHintBarcode": { "description": "Hint text shown below scan window in barcode mode" },
+
+  "scannerHintOcr": "Tap the shutter to capture text",
+  "@scannerHintOcr": { "description": "Hint text shown below scan window in OCR mode" },
+
+  "scannerHintSmart": "Auto-detects barcodes and text",
+  "@scannerHintSmart": { "description": "Hint text shown below scan window in smart mode" },
+
+  "scannerZoomLabel": "Zoom",
+  "@scannerZoomLabel": { "description": "Zoom slider accessibility label" },
+
+  "scannerProcessingLabel": "Processing…",
+  "@scannerProcessingLabel": { "description": "Processing overlay text" },
+
+  "scannerResultTitle": "Scan Result",
+  "@scannerResultTitle": { "description": "Title of the result bottom sheet" },
+
+  "scannerResultTypeLabel": "Type",
+  "@scannerResultTypeLabel": { "description": "Label for barcode type chip" },
+
+  "scannerResultValueLabel": "Value",
+  "@scannerResultValueLabel": { "description": "Label above the scanned value" },
+
+  "scannerResultOcrLabel": "Recognized Text",
+  "@scannerResultOcrLabel": { "description": "Label above OCR text result" },
+
+  "scannerCopyLabel": "Copy",
+  "@scannerCopyLabel": { "description": "Copy to clipboard action" },
+
+  "scannerShareLabel": "Share",
+  "@scannerShareLabel": { "description": "Share result action" },
+
+  "scannerOpenLabel": "Open",
+  "@scannerOpenLabel": { "description": "Open URL action" },
+
+  "scannerCopiedMessage": "Copied to clipboard",
+  "@scannerCopiedMessage": { "description": "Snackbar shown after copying" },
+
+  "scannerSearchProductTitle": "Search Product",
+  "@scannerSearchProductTitle": { "description": "Title in product search card" },
+
+  "scannerSearchProductSubtitle": "Look up locally & online",
+  "@scannerSearchProductSubtitle": { "description": "Subtitle in product search card" },
+
+  "scannerSearchLabel": "Search",
+  "@scannerSearchLabel": { "description": "Search button label" },
+
+  "scannerScanAgainLabel": "Scan Again",
+  "@scannerScanAgainLabel": { "description": "Scan again button" },
+
+  "scannerHistoryTitle": "Scan History",
+  "@scannerHistoryTitle": { "description": "Title of the history bottom sheet" },
+
+  "scannerHistoryFilterAll": "All",
+  "@scannerHistoryFilterAll": { "description": "Filter chip: all items" },
+
+  "scannerHistoryFilterBarcodes": "Barcodes",
+  "@scannerHistoryFilterBarcodes": { "description": "Filter chip: barcodes only" },
+
+  "scannerHistoryFilterText": "Text (OCR)",
+  "@scannerHistoryFilterText": { "description": "Filter chip: OCR results only" },
+
+  "scannerHistoryFilterFavorites": "Favorites",
+  "@scannerHistoryFilterFavorites": { "description": "Filter chip: starred items" },
+
+  "scannerHistoryEmptyTitle": "No scans yet",
+  "@scannerHistoryEmptyTitle": { "description": "Empty state title in history" },
+
+  "scannerHistoryClearTooltip": "Clear all history",
+  "@scannerHistoryClearTooltip": { "description": "Clear history icon button tooltip" },
+
+  "scannerHistoryClearDialogTitle": "Clear history?",
+  "@scannerHistoryClearDialogTitle": { "description": "Confirmation dialog title" },
+
+  "scannerHistoryClearDialogBody": "All scan records will be permanently deleted.",
+  "@scannerHistoryClearDialogBody": { "description": "Confirmation dialog body" },
+
+  "scannerHistoryClearConfirm": "Clear",
+  "@scannerHistoryClearConfirm": { "description": "Confirm clear button" },
+
+  "scannerHistoryCancelLabel": "Cancel",
+  "@scannerHistoryCancelLabel": { "description": "Cancel button" },
+
+  "scannerHistoryJustNow": "just now",
+  "@scannerHistoryJustNow": { "description": "Relative time: just scanned" },
+
+  "scannerHistoryMinutesAgo": "{n}m ago",
+  "@scannerHistoryMinutesAgo": {
+    "description": "Relative time: minutes ago",
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "scannerHistoryHoursAgo": "{n}h ago",
+  "@scannerHistoryHoursAgo": {
+    "description": "Relative time: hours ago",
+    "placeholders": { "n": { "type": "int" } }
+  },
+
+  "scannerGalleryLabel2": "Gallery",
+  "@scannerGalleryLabel2": { "description": "Gallery source label" },
+
+  "scannerPermissionDeniedMessage": "Camera permission is required. Please grant access in settings.",
+  "@scannerPermissionDeniedMessage": { "description": "Error shown when camera permission is denied" },
+
+  "scannerOpenSettingsLabel": "Settings",
+  "@scannerOpenSettingsLabel": { "description": "Label for open settings action" },
+
+  "scannerNoTextFound": "No text was detected in the image.",
+  "@scannerNoTextFound": { "description": "Error when OCR finds nothing" },
+
+  "scannerNoBarcodeFound": "No barcode was detected in the image.",
+  "@scannerNoBarcodeFound": { "description": "Error when barcode scan finds nothing" },
+
+  "scannerNothingDetected": "Nothing was detected. Try a different image or mode.",
+  "@scannerNothingDetected": { "description": "Generic detection failure message" },
+
+  "scannerRetryLabel": "Retry",
+  "@scannerRetryLabel": { "description": "Retry action label" },
+
+  "scannerFormatLabel": "Format",
+  "@scannerFormatLabel": { "description": "Label for barcode format field" },
+
+  "scannerDateLabel": "Scanned",
+  "@scannerDateLabel": { "description": "Label for scan date field" }
+
+
+,
+
+  "invoice_fac_invoice_screen_title": "Invoice",
+  "invoice_fac_preview_title": "Invoice Preview",
+  "invoice_fac_settings_title": "Invoice Settings",
+  "invoice_fac_debt_your_history": "Your Historical Debt",
+  "invoice_fac_remaining_your_history": "Your Historical Remaining Balance",
+  "invoice_fac_current_debt": "Current Debt",
+  "invoice_fac_current_remaining": "Current Remaining Balance",
+  "invoice_fac_tab_sections": "Sections",
+  "invoice_fac_tab_paper": "Paper",
+  "invoice_fac_tab_number": "Number",
+  "invoice_fac_drag_to_reorder_hint": "Hold and drag to reorder",
+  "invoice_fac_section_header": "Header",
+  "invoice_fac_section_meta": "Information",
+  "invoice_fac_section_items_table": "Items Table",
+  "invoice_fac_section_totals": "Totals",
+  "invoice_fac_section_footer": "Footer",
+  "invoice_fac_visibility_shown": "Shown",
+  "invoice_fac_visibility_hidden": "Hidden",
+  "invoice_fac_paper_58mm_label": "58mm — Pocket / Mobile (2 inch)",
+  "invoice_fac_paper_80mm_label": "80mm — Standard Retail (3 inch)",
+  "invoice_fac_paper_custom_label": "Custom Width",
+  "invoice_fac_paper_preferred_label": "Preferred",
+  "invoice_fac_paper_width_mm_label": "Width (mm)",
+  "invoice_fac_paper_selected_size_label": "Selected Size",
+  "invoice_fac_paper_display_width_label": "Display Width",
+  "invoice_fac_paper_actual_width_label": "Actual Paper Width",
+  "invoice_fac_number_preview_title": "Invoice Number Preview",
+  "invoice_fac_device_id_label": "Device ID:",
+  "invoice_fac_loading_device_id": "Loading device ID...",
+  "invoice_fac_prefix_label": "Prefix",
+  "invoice_fac_separator_label": "Separator",
+  "invoice_fac_pad_length_label": "Number Length (Zero Pad)",
+  "invoice_fac_device_id_suffix_toggle": "Unique Device ID as Suffix",
+  "invoice_fac_receiving_device_id": "Receiving...",
+  "invoice_fac_custom_suffix_label": "Custom Suffix",
+  "invoice_fac_sample_format_label": "Sample Format",
+  "invoice_fac_suffix_label": "Suffix",
+  "invoice_fac_no_suffix": "(No suffix)",
+  "invoice_fac_tooltip_58mm": "58mm Pocket",
+  "invoice_fac_tooltip_80mm": "80mm Standard",
+  "invoice_fac_print": "Print",
+  "invoice_fac_settings": "Settings",
+  "invoice_fac_customize_fab": "Customize",
+  "invoice_fac_print_preparing": "Preparing...",
+  "invoice_fac_print_success_template": "Invoice successfully sent to {printer} ✓",
+  "invoice_fac_retry": "Retry",
+  "invoice_fac_bill_number_label": "Bill :",
+  "invoice_fac_operator_label": "Operator:",
+  "invoice_fac_customer_label": "Customer",
+  "invoice_fac_phone_label": "Phone",
+  "invoice_fac_items_table_product": "Product",
+  "invoice_fac_items_table_quantity": "Quantity",
+  "invoice_fac_items_table_total": "Total",
+  "invoice_fac_subtotal_label": "Subtotal",
+  "invoice_fac_received_label": "Received",
+  "invoice_fac_previous_balance_label": "Previous Balance",
+  "invoice_fac_balance_label": "Balance",
+  "nav_cargo": "Cargo management",
+  "nav_people_vehicles": "People and vehicles",
+  "nav_documents_tracking": "Documents and tracking",
+  "nav_finance": "Accounting and finance",
+  "nav_people": "People",
+  "nav_vehicles": "Vehicles",
+  "nav_drivers": "Drivers",
+  "nav_assignments": "Vehicle assignments",
+  "nav_shipments": "Shipments",
+  "nav_cargo_items": "Cargo items",
+  "nav_trips": "Trips",
+  "nav_loading": "Loading",
+  "nav_workers": "Loading workers",
+  "nav_documents": "Freight documents",
+  "nav_statuses": "Shipment statuses",
+  "nav_history": "Status history",
+  "nav_accounts": "Accounts",
+  "nav_currencies": "Currencies",
+  "nav_exchange_rates": "Exchange rates",
+  "nav_payments": "Payments",
+  "nav_receipts": "Receipts",
+  "nav_expenses": "Expenses",
+  "profile_title": "Organization details",
+  "profile_open": "View and edit details",
+  "profile_identity": "Identity and contact",
+  "profile_name": "Organization name",
+  "profile_owner": "Owner / contact person",
+  "profile_phone": "Phone number",
+  "profile_email": "Email",
+  "profile_address": "Address",
+  "profile_settings": "Application settings",
+  "profile_language": "Language",
+  "profile_dari": "Dari (Persian)",
+  "profile_pashto": "Pashto",
+  "profile_english": "English",
+  "profile_calendar": "Calendar",
+  "profile_shamsi": "Solar Hijri",
+  "profile_gregorian": "Gregorian",
+  "profile_lunar": "Lunar Hijri",
+  "profile_direction": "Display direction",
+  "profile_direction_help": "Display direction is independent of the language.",
+  "profile_rtl": "Right to left",
+  "profile_ltr": "Left to right",
+  "profile_save": "Save changes",
+  "profile_cancel": "Cancel",
+  "profile_required": "Enter the organization name.",
+  "profile_too_long": "This value is too long.",
+  "profile_invalid_phone": "Enter a valid phone number.",
+  "profile_invalid_email": "Enter a valid email address.",
+  "profile_saved": "Changes saved on this device; awaiting sync.",
+  "profile_synced": "Synchronized",
+  "profile_pending": "Saved on this device; awaiting sync",
+  "profile_sync_failed": "Sync failed. Changes remain saved on this device.",
+  "profile_save_failed": "Changes could not be saved. Review the fields and try again.",
+  "profile_network_error": "Connection unavailable. Your saved information is still available.",
+  "profile_server_error": "The server could not update the details. Your local changes are preserved.",
+  "profile_permission_error": "Your session does not allow this change. Sign in again.",
+  "profile_unsaved_title": "Unsaved changes",
+  "profile_unsaved_message": "Discard changes to the organization details?",
+  "profile_continue": "Continue editing",
+  "profile_discard": "Discard changes",
+  "profile_retry": "Retry",
+  "profile_refresh": "Refresh details",
+  "drawer_close": "Close menu",
+  "drawer_theme": "Switch appearance",
+  "logout_title": "Sign out",
+  "logout_message": "Sign out on this device? Saved offline data will be kept.",
+  "logout_failed": "Could not sign out. Try again.",
+  "vehicle_plate": "Plate number",
+  "vehicle_code": "Registration code",
+  "vehicle_owner": "Vehicle owner",
+  "vehicle_type": "Vehicle type",
+  "vehicle_unknown": "Vehicle",
+  "vehicle_truck": "Cargo truck",
+  "vehicle_trailer": "Trailer",
+  "vehicle_tanker": "Tanker",
+  "vehicle_van": "Cargo van",
+  "vehicle_pickup": "Pickup",
+  "vehicle_tractor": "Tractor head",
+  "vehicle_container": "Container truck",
+  "vehicle_flatbed": "Flatbed",
+  "vehicle_other": "Other",
+  "vehicle_search": "Search plate, registration code or vehicle type",
+  "vehicle_load_error": "Vehicles could not be loaded. Try again.",
+  "vehicle_missing": "Saved vehicle",
+  "assignment_add_driver": "+ Add driver",
+  "inspector_title": "Synchronization status",
+  "inspector_access_title": "Developer diagnostics",
+  "inspector_access_message": "Enter the existing developer password to inspect synchronization details.",
+  "inspector_password": "Developer password",
+  "inspector_unlock": "Open inspector",
+  "inspector_wrong_password": "Incorrect password",
+  "inspector_relationships": "Related records",
+  "inspector_parent": "Parent record",
+  "inspector_children": "Child records",
+  "inspector_ack": "Queue acknowledgment only; related records have their own sync status.",
+  "inspector_aggregate_ready": "All supported related records are synchronized.",
+  "inspector_aggregate_pending": "Some related records still need synchronization or review.",
+  "inspector_missing": "Related record is missing locally",
+  "inspector_search": "Search entity, name or identifier",
+  "inspector_remove_confirm": "Remove this failed queue operation? Its local record will be kept.",
+  "inspector_last_success": "Last successful run",
+  "inspector_live_unavailable": "Live server verification was not performed.",
+  "sessionDevicesTitle": "Devices & Active Sessions",
+  "recoveryForgotPassword": "Forgot password?",
+  "recoveryTitle": "Account recovery",
+  "recoveryRequest": "Forgot your password?",
+  "recoveryRequestHint": "Enter your account email to request a reset link.",
+  "recoveryEmail": "Account email",
+  "recoveryInvalidEmail": "Enter a valid email address.",
+  "recoverySend": "Send reset link",
+  "recoverySent": "Check your email",
+  "recoverySentHint": "If this email belongs to an eligible account, recovery instructions will arrive. Check your spam folder too.",
+  "recoveryNewPassword": "Create a new password",
+  "recoveryPasswordHint": "Choose a strong, unique password.",
+  "recoveryPassword": "New password",
+  "recoveryConfirm": "Confirm password",
+  "recoveryTooShort": "Use at least 12 characters.",
+  "recoveryMismatch": "The passwords must match.",
+  "recoverySave": "Save new password",
+  "recoverySuccess": "Password changed",
+  "recoverySuccessHint": "You can now sign in with your new password.",
+  "recoveryExpired": "This link is invalid or expired",
+  "recoveryExpiredHint": "Request a new link to continue.",
+  "recoveryUnavailable": "Email is temporarily unavailable. Try again later.",
+  "recoveryLimit": "You can change your password only three times per day.",
+  "recoveryFailed": "The request could not be completed. Try again.",
+  "recoveryTryAgain": "Request a new link",
+  "recoveryBack": "Back to sign in",
+  "sessionCurrentDevice": "Current device",
+  "sessionLastActive": "Last active",
+  "sessionSignedIn": "Signed in",
+  "sessionTerminate": "Terminate session",
+  "sessionTerminateOthers": "Terminate other sessions",
+  "sessionTerminateUser": "Sign out this user everywhere",
+  "sessionConfirmUser": "Sign out this user on all devices?",
+  "sessionConfirmTerminate": "Sign out this device?",
+  "sessionConfirmOthers": "Sign out all other devices?",
+  "sessionNoDevices": "No sessions found.",
+  "sessionLoadFailed": "Could not load sessions.",
+  "sessionRetry": "Try again",
+  "sessionUnknownDevice": "Unknown device",
+  "sessionAndroidDevice": "Android device",
+  "sessionWindowsComputer": "Windows computer",
+  "sessionAppleDevice": "Apple device",
+  "sessionWebBrowser": "Web browser",
+  "sessionActive": "Active",
+  "sessionExpired": "Expired",
+  "sessionRevoked": "Signed out",
+  "sessionTenantTitle": "Company devices",
+  "sessionNoTenant": "No company sessions found.",
+  "sessionMore": "Show more",
+  "sessionActionFailed": "Could not sign out this device. Try again.",
+  "sessionCancel": "Cancel",
+  "sessionConfirm": "Sign out",
+  "sessionTerminateCompany": "Sign out all company devices",
+  "sessionConfirmCompany": "Sign out everyone in this company?",
+  "sessionPassword": "Your password",
+  "inviteTitle": "User invitations",
+  "inviteNew": "Invite a user",
+  "inviteSend": "Send invitation",
+  "inviteEmpty": "No invitations yet.",
+  "inviteLoadFailed": "Could not load invitations.",
+  "inviteActionFailed": "Could not complete this action. Try again.",
+  "invitePending": "Pending",
+  "inviteAccepted": "Accepted",
+  "inviteDeclined": "Declined",
+  "inviteExpired": "Expired",
+  "inviteCanceled": "Canceled",
+  "inviteDate": "Invited",
+  "inviteDeliveryFailed": "Email delivery failed. You can resend the invitation.",
+  "inviteResend": "Resend",
+  "inviteCancel": "Cancel invitation",
+  "inviteConfirmCancel": "Cancel invitation?",
+  "inviteConfirmCancelHint": "This link will stop working.",
+  "inviteNameRequired": "Enter a name.",
+  "inviteRoleRequired": "Choose a role.",
+  "inviteParty": "Linked party (optional)",
+  "inviteNoParty": "No linked party",
+  "passwordChangeTitle": "Change password",
+  "passwordChangeHint": "Confirm your current password, then enter the code sent to your email.",
+  "passwordCurrent": "Current password",
+  "passwordCurrentRequired": "Enter your current password.",
+  "passwordSendCode": "Send verification code",
+  "passwordCodeSent": "A six-digit code was sent to your verified email.",
+  "passwordCode": "Email code",
+  "passwordCodeRequired": "Enter the six-digit code.",
+  "passwordCodeInvalid": "The code is invalid or expired.",
+  "passwordCurrentOrEmailInvalid": "Check your current password and email verification.",
+  "passwordWait": "Please wait before trying again.",
+  "verifyEmailTitle": "Verify email",
+  "verifyEmailHint": "Enter the six-digit code sent to your email to continue.",
+  "verifyEmailExpired": "This verification expired. Sign in again to get a new code.",
+  "verifyEmailContinue": "Verify and continue",
+  "verifyEmailResend": "Resend code",
+  "authGoogleSignIn": "Sign in with Google",
+  "authGoogleAccount": "Google account",
+  "authGoogleLinked": "Your Google account is connected.",
+  "authGoogleUnlinked": "Connect a Google account for faster sign-in.",
+  "authGoogleFailed": "Could not update the Google connection. Try again.",
+  "authGooglePasswordInvalid": "Current password is incorrect. Try again.",
+  "authGoogleUnavailable": "Google connection is temporarily unavailable. Try again later.",
+  "authGoogleEmailUnavailable": "Could not send the security email. Try again later.",
+  "authGoogleAccountDenied": "This Google account cannot be connected. Check that its email matches your verified account email.",
+  "authGoogleAlreadyLinked": "This Google account is already connected to another account.",
+  "authGoogleSignInFailed": "Google sign-in did not finish. Try again.",
+  "authGoogleNetworkFailed": "Could not reach the service. Check your connection and try again.",
+  "authGoogleConnect": "Connect Google",
+  "authGoogleDisconnect": "Disconnect Google",
+  "designAiTitle": "Design AI",
+  "designAiBrief": "Describe the design",
+  "designAiBriefHint": "For example, use subtle shadows and more space between cards.",
+  "designAiPrivate": "Use appearance details only. The description is sent to TypeSafe.",
+  "designAiGenerate": "Generate design",
+  "designAiApproved": "Approved baseline",
+  "designAiCandidate": "Proposed design",
+  "designAiPreview": "Preview in app",
+  "designAiPreviewing": "Design preview",
+  "designAiStop": "End preview",
+  "designAiApply": "Publish design",
+  "designAiApplyMessage": "Everyone in this company will see the new design after refreshing.",
+  "designAiRestore": "Restore design",
+  "designAiRestoreMessage": "Restore this design for the whole company?",
+  "designAiVersions": "Saved versions",
+  "designAiCurrent": "Current design",
+  "designAiExport": "Copy configuration",
+  "designAiCopied": "Design configuration copied",
+  "designAiDiscard": "Discard proposal",
+  "designAiProtected": "Financial operation colors are protected.",
+  "designAiAdjusted": "Some settings were adjusted to keep controls and cards readable.",
+  "designAiUncertain": "The approved settings were kept where Jev was uncertain.",
+  "designAiUnavailable": "Design AI is unavailable. Refresh and try again.",
+  "designAiBriefError": "Enter a short description of the design.",
+  "designAiPrivateError": "Remove contact details, identifiers or credentials from the description.",
+  "designAiUnclear": "Describe the colors, spacing or other visual details you want.",
+  "designAiLimit": "Generation limit reached. Try again later.",
+  "designAiExpired": "This proposal is out of date. Refresh and generate a new design.",
+  "designAiDenied": "Only the company owner can publish designs.",
+  "designAiSampleForm": "Sample form",
+  "designAiSampleName": "Name",
+  "designAiSamplePhone": "Phone",
+  "designAiSampleSave": "Save",
+  "designAiSampleReceived": "Money received",
+  "designAiSamplePaid": "Money paid",
+  "designAiSampleExpense": "Expense",
+  "reportFamilyOperations": "Operations",
+  "reportFamilyFinance": "Finance",
+  "reportFamilyManagement": "Management and analysis",
+  "reportFamilyWorkforce": "Salaries and workers",
+  "reportFamilySpecialist": "Specialist accounting",
+  "reportTitleCustody": "Cargo in company custody by owner",
+  "reportTitleShipment": "Shipment statement",
+  "reportTitleAgreements": "Freight and shipment agreements",
+  "reportTitleCargoCosts": "Shipment costs",
+  "reportTitleDeliveries": "Deliveries, loss and damage",
+  "reportTitleTrip": "Trip details",
+  "reportTitleTripMoney": "Trip income and expenses",
+  "reportTitleSharedCosts": "Shared trip and shipment costs",
+  "reportTitleMonthCash": "This month’s cash and current balance",
+  "reportTitleTreasury": "Cashboxes and banks",
+  "reportTitleIncome": "Company income and expenses",
+  "reportTitleCategories": "Income and expenses by category",
+  "reportTitlePositions": "Receivables and debts",
+  "reportTitleExecutive": "Company overview",
+  "reportTitleParties": "People and companies",
+  "reportTitleFleet": "Drivers and vehicles",
+  "reportTitleRoutes": "Route analysis",
+  "reportTitleExceptions": "Items to review",
+  "reportTitleSalaries": "Salary report",
+  "reportTitleWorkers": "Operational worker report",
+  "reportTitleLedger": "Journal, general ledger and trial balance",
+  "jevPersonalTitle": "Personal Jev / TypeSafe AI token",
+  "jevMode": "Generation mode",
+  "jevServerMode": "Company server",
+  "jevPersonalMode": "Personal token on this device",
+  "jevToken": "Personal token",
+  "jevReplacement": "Replacement token",
+  "jevShow": "Show entered token",
+  "jevHide": "Hide entered token",
+  "jevSave": "Save token",
+  "jevTest": "Test connection",
+  "jevDelete": "Delete token",
+  "jevMissing": "Save a personal token to continue.",
+  "jevSaved": "Token saved on this device",
+  "jevConnected": "TypeSafe AI connection verified",
+  "jevInvalidToken": "The token format is invalid.",
+  "jevAuthentication": "TypeSafe AI rejected the token. Replace it and try again.",
+  "jevRateLimit": "TypeSafe AI reached its request limit. Try again later.",
+  "jevNetwork": "Could not reach TypeSafe AI. Check your connection.",
+  "jevResponse": "TypeSafe AI returned an unsupported response.",
+  "jevInvalidDesign": "The proposed design did not pass validation.",
+  "jevStorage": "This device could not access secure storage.",
+  "jevApply": "Apply on this device",
+  "jevApplyMessage": "Apply this design on your device only?",
+  "jevLocalActive": "A local design is active on this device.",
+  "jevRestore": "Restore previous device design",
+  "jevReset": "Reset personal Jev settings",
+  "jevResetMessage": "Clear the personal token and saved device designs?",
+  "fleetLiveLocations": "Live fleet locations",
+  "fleetNoActiveTrips": "No active vehicles yet",
+  "fleetLoadFailed": "Could not refresh vehicle locations.",
+  "fleetLastSeen": "Last seen",
+  "fleetStale": "Location is old",
+  "fleetOpenTrip": "Open trip",
+  "portalTripDetails": "Trip details",
+  "portalStatusHistory": "Shipment progress",
+  "portalReceipts": "Receipts",
+  "portalReceipt": "Receipt",
+  "partyImportedHistorySeparate": "Show in a separate tab",
+  "partyShowDocumentCreator": "Show document creator",
+  "partyImportedPreferenceSaveFailed": "Could not save this preference. Try again.",
+  "partyShareBalance": "Share balance",
+  "partyEditShareGreeting": "Edit share greeting",
+  "partyShareDetails": "Share details",
+  "partyShareGreetingTitle": "Share greeting",
+  "partyShareGreetingLabel": "Greeting",
+  "partyShareGreetingSaveFailed": "Could not save the greeting.",
+  "partyImportedAccountHistory": "Imported account history",
+  "partyBalanceTheyOwe": "Balance (they owe us)",
+  "partyBalanceWeOwe": "Balance (we owe them)",
+  "partyTheyOweUs": "They owe us",
+  "partyWeOweThem": "We owe them",
+  "partyShareDetailsLabel": "Details",
+  "partyShareBalanceLabel": "Balance",
+  "partyShareDear": "Dear {name}",
+  "@partyShareDear": {"placeholders": {"name": {"type": "String"}}},
+  "branchLabel": "Branch",
+  "branchMain": "Main branch",
+  "branchManagement": "Branch management",
+  "branchCreate": "Create branch",
+  "branchRename": "Rename branch",
+  "branchArchive": "Archive branch",
+  "branchArchiveConfirm": "Archive this branch?",
+  "branchInUse": "A branch with users, pending invitations or financial records cannot be archived.",
+  "branchName": "Branch name",
+  "branchSwitch": "Switch active branch",
+  "branchTransferUser": "Transfer to another branch",
+  "branchTransferPrompt": "This user will sign in again to work in the new branch.",
+  "branchCommandFailed": "Could not complete the request. Check your connection and try again.",
+  "branchRemittances": "Inter-branch remittances",
+  "branchSendRemittance": "Send remittance",
+  "branchReceiveRemittance": "Confirm receipt",
+  "branchReturnRemittance": "Confirm return of funds",
+  "branchConfirmPhysicalReceipt": "Confirm that the money has arrived in the selected treasury.",
+  "branchConfirmPhysicalReturn": "Confirm that the money has returned to this branch.",
+  "branchRemittancePending": "Pending receipt",
+  "branchRemittanceReceived": "Received",
+  "branchRemittanceReturned": "Returned",
+  "branchRemittanceEmpty": "No inter-branch remittances",
+  "branchDestination": "Destination branch",
+  "treasuryCurrencyConversion": "Currency conversion",
+  "treasurySourceAmount": "Source amount",
+  "treasuryReceivedAmount": "Received amount",
+  "treasuryTransactionRate": "Conversion rate",
+  "branchCompanyReports": "Consolidated company reports",
+  "branchView": "View branches",
+  "branchRemittanceView": "View inter-branch remittances",
+  "financeEditedLabel": "Edited",
+  "financeEditHistoryTitle": "Edit history",
+  "financeOriginalVersion": "Original",
+  "financeUpdatedVersion": "Updated",
+  "toastSuccessTitle": "Completed",
+  "toastErrorTitle": "Something went wrong",
+  "toastInfoTitle": "Update",
+  "toastWarningTitle": "Needs your attention",
+  "toastLoadingTitle": "Working on it…",
+  "documentOpenFailedToast": "Could not open the document",
+  "documentSaveFailedToast": "Could not save the document",
+  "documentSavedToast": "Document saved in the application files.",
+  "financeFullRefund": "Refund",
+  "financeVoid": "Void document",
+  "financeRefundTo": "Refund to {name}",
+  "@financeRefundTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "financeRefundFrom": "Refund from {name}",
+  "@financeRefundFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "financeActionReason": "Reason (required)",
+  "financeActionReview": "Review account changes",
+  "financeActionConfirmation": "Type «تایید» to confirm",
+  "financeRefundSaved": "Refund recorded",
+  "financeVoidSaved": "Document voided",
+  "financeVoidStatus": "Voided",
+  "financeActionTreasuryImpact": "Cash and bank balances",
+  "financeActionPartyImpact": "Party balance",
+  "financeActionNoBalanceChange": "No party or treasury balance changes",
+  "desktopTitleBarSubtitle": "Transit and accounting management",
+  "desktopWindowMinimize": "Minimize",
+  "desktopWindowMaximize": "Maximize",
+  "desktopWindowRestore": "Restore",
+  "desktopWindowClose": "Close",
+  "desktopShortcutsTitle": "Keyboard shortcuts",
+  "desktopShortcutsDescription": "These keys use their physical keyboard positions, so they also work with Dari and Pashto layouts.",
+  "desktopShortcutNewParty": "Create a party",
+  "desktopShortcutSearchParties": "Search parties",
+  "desktopShortcutLeftPanel": "Show or hide the left panel",
+  "desktopShortcutRightPanel": "Show or hide the right panel",
+  "desktopShortcutBottomPanel": "Show or hide the bottom panel",
+  "desktopShortcutZenMode": "Focus mode",
+  "desktopShortcutResetLayout": "Reset workspace layout",
+  "desktopShortcutSaveFailed": "Could not save shortcut settings. Try again.",
+  "desktopPartyOpenFullDetails": "Open full details",
+  "accountsTreasuryBalance": "Cash and bank balance",
+  "accountsBalanceUnavailable": "Balance unavailable",
+  "accountsOwesUs": "Owed to us",
+  "accountsWeOwe": "We owe",
+  "accountsShowAll": "Show all",
+  "accountsTreasuries": "Cash and banks",
+  "accountsCashBox": "Cash box",
+  "accountsTreasuryTotal": "Total balance",
+  "accountsCounterparties": "Counterparties",
+  "accountsLatestOperations": "Latest operations",
+  "accountsActivityDenied": "You do not have permission to view recent operations.",
+  "accountsActivityLoading": "Loading operations…",
+  "accountsMoneyReceived": "Money received",
+  "accountsMoneyPaid": "Money paid",
+  "accountsMoneySpent": "Expense",
+  "accountsTransferTreasuries": "Transfer between treasuries",
+  "accountsMoreActions": "More actions",
+  "accountsOpenFullAccount": "Open full account",
+  "accountsPartyRole": "Role",
+  "accountsCounterpartyDetails": "Account summary",
+  "accountsReset": "Reset",
+  "accountsSearchCounterparties": "Search counterparties",
+  "accountsNoOutstandingBalances": "No outstanding balances",
+  "accountsColumns": "Columns",
+  "accountsRows": "Rows",
+  "accountsOf": "of",
+  "accountsSelected": "selected",
+  "accountsNothingToShow": "Nothing to show",
+  "accountsChangeFilters": "Change the search or filters.",
+  "accountsCouldNotLoad": "Could not load this view",
+  "accountsPossiblyOutdated": "Local data may be outdated",
+  "accountsMetadataUnavailable": "Information unavailable",
+  "accountsRowActions": "Actions",
+  "accountsOpenDocument": "Open document",
+  "accountsOperationType": "Operation",
+  "accountsSubject": "Party or subject",
+  "accountsDocumentAmount": "Document amount",
+  "accountsPosted": "Posted",
+  "accountsSynchronization": "Sync status",
+  "accountsRecordedBy": "Recorded by",
+  "accountsDescription": "Description",
+  "accountsDocumentDetails": "Document summary",
+  "accountsDateRange": "Date range",
+  "accountsCashOnly": "With cash movement",
+  "accountsSearchOperations": "Search operations",
+  "accountsMatchingDocuments": "Matching documents",
+  "accountsCashReceived": "Cash received",
+  "accountsCashPaid": "Cash paid",
+  "accountsPostedExpenses": "Posted expenses",
+  "accountsSourceTreasury": "From",
+  "accountsDestinationTreasury": "To",
+  "accountsNoCashMovement": "No cash movement",
+  "freightSettingsTitle": "Freight settings",
+  "freightSettingsDescription": "Cargo units, rates and item fields",
+  "freightDefaultMethod": "Default pricing method",
+  "freightMethodFixed": "Agreed amount",
+  "freightMethodAuto": "By cargo unit",
+  "freightMethodTon": "Per metric ton",
+  "freightMethodKg": "Per kilogram",
+  "freightMethodItem": "Per item",
+  "freightMethodVehicle": "Whole vehicle",
+  "freightMethodUnit": "Per unit",
+  "freightSettingsUnits": "Custom units",
+  "freightSettingsRules": "Unit pricing rules",
+  "freightSettingsFields": "Item fields",
+  "freightDefinitionName": "Name",
+  "freightDefinitionType": "Type",
+  "freightUnitLabel": "Cargo unit",
+  "freightUnitAliases": "Other names (one per line)",
+  "freightUnitLimit128": "You can save up to 128 company units.",
+  "freightUnitConversionLocked": "An issued unit keeps its conversion. Add a new unit for a different weight.",
+  "freightDefaultRate": "Default rate (optional)",
+  "freightTypeText": "Text",
+  "freightTypeNumber": "Number",
+  "freightTypeDate": "Date",
+  "freightTypeChoice": "Choice",
+  "freightDimensionCount": "Count",
+  "freightDimensionMass": "Mass",
+  "freightDimensionVolume": "Volume",
+  "freightDimensionLength": "Length",
+  "freightDimensionPackaging": "Packaging",
+  "freightChoiceOptions": "Options",
+  "freightDefinitionArchived": "Archived",
+  "freightArchiveDefinition": "Archive",
+  "freightRestoreDefinition": "Enable again",
+  "freightConfigUnavailable": "Could not connect. Saved settings are kept.",
+  "freightConfigConflict": "Settings changed on another device. Load the latest to edit again.",
+  "freightConfigInvalid": "Check the fields, units and rates.",
+  "freightConfigDenied": "You do not have permission to change these settings.",
+  "freightConfigLoadLatest": "Load latest",
+  "freightFieldChassis": "Chassis number",
+  "freightFieldModel": "Model",
+  "freightFieldColor": "Color",
+  "freightFieldContainer": "Container number",
+  "freightFieldMoveUp": "Move up",
+  "freightFieldMoveDown": "Move down",
+  "upd_windowsUnavailable": "Open Transity from its installed shortcut to manage updates.",
+  "upd_windowsDownloading": "Downloading update…",
+  "upd_windowsVerifying": "Verifying update…",
+  "upd_windowsReady": "Update is ready.",
+  "upd_windowsDeferred": "Restart was deferred. Finish your work and try again.",
+  "upd_windowsRestarting": "Preparing to restart…",
+  "upd_windowsAutomatic": "Automatically download updates",
+  "upd_windowsCheckNow": "Check for updates",
+  "upd_windowsRestart": "Restart to update",
+  "upd_windowsRestartConfirm": "Transity will save a local recovery copy and restart when your work is finished.",
+  "documentLayoutCanvasMode": "Canvas mode",
+  "documentLayoutMove": "Move",
+  "documentLayoutResize": "Resize",
+  "documentLayoutPan": "Pan / zoom",
+  "documentLayoutUndo": "Undo",
+  "documentLayoutRedo": "Redo",
+  "documentLayoutSnap": "Snap to alignment",
+  "documentLayoutZoom": "Zoom",
+  "documentLayoutZoomIn": "Zoom in",
+  "documentLayoutZoomOut": "Zoom out",
+  "documentLayoutFitPage": "Fit page",
+  "documentLayoutLayers": "Layers",
+  "documentLayoutLayerActions": "Layer actions",
+  "documentLayoutLayerEarlier": "Move earlier / behind",
+  "documentLayoutLayerLater": "Move later / forward",
+  "documentLayoutDuplicate": "Duplicate",
+  "documentLayoutUngroup": "Ungroup",
+  "documentLayoutAutoFlow": "Return to automatic flow",
+  "documentLayoutMoveRegion": "Move to region",
+  "documentLayoutGroupWith": "Group with…",
+  "documentLayoutCopy": "Copy element",
+  "documentLayoutPaste": "Paste element",
+  "documentLayoutTemplates": "Templates",
+  "documentLayoutSessionOnly": "Temporary · lost when the designer closes",
+  "documentLayoutTemplateLibrary": "My templates",
+  "documentLayoutImportLayout": "Import",
+  "documentLayoutExportAi": "Export / AI",
+  "documentLayoutWorkingDraft": "Current draft",
+  "documentLayoutKeepTemplate": "Keep as template",
+  "documentLayoutNoTemplates": "No temporary templates yet.",
+  "documentLayoutTemplateName": "Template name",
+  "documentLayoutTemplateNameError": "Enter a name of 1–60 characters.",
+  "documentLayoutTemplateDuplicateName": "A template already has this name.",
+  "documentLayoutTemplateLimit": "Up to 12 temporary templates.",
+  "documentLayoutTemplateAssetLimit": "Template images exceed the 10 MB session limit.",
+  "documentLayoutTemplateMissing": "This template is no longer available.",
+  "documentLayoutTemplateActions": "Template actions",
+  "documentLayoutOpenTemplate": "Open template",
+  "documentLayoutOpenDefault": "Open default",
+  "documentLayoutSessionDefault": "Session default",
+  "documentLayoutSetDefault": "Set temporary default",
+  "documentLayoutClearDefault": "Clear default",
+  "documentLayoutRenameTemplate": "Rename",
+  "documentLayoutReplaceTemplate": "Replace with current draft",
+  "documentLayoutReplaceTemplateNote": "The stored temporary snapshot will be replaced. This does not change the current draft.",
+  "documentLayoutRemoveTemplate": "Remove template",
+  "documentLayoutRemoveTemplateNote": "Only this temporary template is removed; the current draft stays unchanged.",
+  "documentLayoutReplaceWorkingNote": "This replaces the working draft. Use Undo to recover the previous draft if it remains in history.",
+  "documentLayoutCancelAction": "Cancel",
+  "documentLayoutImportNote": "Paste one version 1, 2 or 3 JSON object or a single JSON code block. Check the preview before applying.",
+  "documentLayoutPortableImportNote": "Paste one version 4 layout JSON object or a single JSON code block. Check the preview before applying.",
+  "documentLayoutImportRejected": "Layout not accepted",
+  "documentLayoutImportElement": "Element",
+  "documentLayoutCopyRepairReport": "Copy AI repair report",
+  "documentLayoutImportTooLargeRetry": "Edit the text or paste a smaller response to check again.",
+  "documentLayoutImportPreviousSection": "Previous section",
+  "documentLayoutImportNextSection": "Next section",
+  "documentLayoutImportSampleMissing": "Sample value unavailable",
+  "documentLayoutImportSampleEmpty": "Sample list is empty",
+  "documentLayoutImportSampleTruncated": "Sample preview is limited",
+  "documentLayoutImportRule": "Allowed rule",
+  "documentLayoutJsonInput": "Layout JSON",
+  "documentLayoutPasteJson": "Paste",
+  "documentLayoutCheckJson": "Check layout",
+  "documentLayoutJsonMalformed": "Invalid JSON. Paste exactly one complete object or one JSON code block without extra text.",
+  "documentLayoutJsonTooLarge": "Layout exceeds the size or element limit.",
+  "documentLayoutJsonVersion": "Only schema versions 1, 2 and 3 are supported.",
+  "documentLayoutPortableJsonVersion": "This workspace accepts only schema version 4.",
+  "documentLayoutJsonUnknownField": "Layout contains an unsupported field.",
+  "documentLayoutJsonInvalid": "A layout value is invalid or outside its range.",
+  "documentLayoutJsonStructure": "Check element IDs, groups and allowed regions.",
+  "documentLayoutJsonMissingAsset": "An image reference is unavailable in the current draft.",
+  "documentLayoutJsonStale": "The draft or input changed. Check again.",
+  "documentLayoutValidPreview": "Layout verified · preview",
+  "documentLayoutPreviewNote": "Sample preview only; review sizes and clipping before applying.",
+  "documentLayoutApplyLayout": "Apply layout",
+  "documentLayoutCopiedText": "Copied to clipboard",
+  "documentLayoutClipboardError": "Clipboard unavailable. Try again.",
+  "documentLayoutClipboardEmpty": "Clipboard is empty.",
+  "documentLayoutExportLayout": "Export current layout",
+  "documentLayoutExportNote": "JSON contains layout and literal text, but no image bytes. Review private text before sharing. Image references need their original local assets.",
+  "documentLayoutCopyJson": "Copy JSON",
+  "documentLayoutAiTemplate": "Design with AI",
+  "documentLayoutAiNote": "The safe prompt supports legacy and typed sample layouts. Your draft, company data and images are not included.",
+  "documentLayoutAiSteps": "Copy prompt → paste into your AI → copy its JSON → import and review here. No automatic connection.",
+  "documentLayoutCopyAiPrompt": "Copy AI prompt",
+  "documentLayoutBlankLayout": "New blank layout",
+  "documentLayoutGallery": "Sample templates",
+  "documentLayoutClassicManifest": "Classic freight manifest",
+  "documentLayoutModernManifest": "Modern freight manifest",
+  "documentLayoutTableReport": "Tabular report",
+  "documentLayoutFormalReport": "Formal report",
+  "documentLayoutInventoryList": "Inventory list",
+  "documentLayoutMinimalDocument": "Minimal document",
+  "documentLayoutSampleCompany": "Sample company",
+  "documentLayoutSampleDriver": "Sample driver",
+  "documentLayoutSampleOrigin": "Sample origin",
+  "documentLayoutSampleDestination": "Sample destination",
+  "documentLayoutSampleItemOne": "Cartons",
+  "documentLayoutSampleItemTwo": "Packages",
+  "documentLayoutSampleUnitOne": "pcs",
+  "documentLayoutSampleUnitTwo": "box",
+  "documentLayoutSampleDescription": "Sample",
+  "documentLayoutSampleSubject": "Subject / reference",
+  "documentLayoutSampleNotes": "Notes and remarks",
+  "documentLayoutAdvanced": "Advanced",
+  "documentLayoutSpecimenPreview": "Preview template",
+  "documentLayoutSpecimenNote": "A new editable draft with sample data only.",
+  "documentLayoutHeightMode": "Height mode",
+  "documentLayoutFixedHeight": "Fixed height",
+  "documentLayoutMinimumHeight": "Minimum height (mm)",
+  "documentLayoutAutoHeight": "Fit content",
+  "documentLayoutGap": "Gap (mm)",
+  "documentLayoutCornerRadius": "Corner radius (mm)",
+  "documentLayoutCrossAlignment": "Vertical alignment",
+  "documentLayoutMoveToGroup": "Move into group",
+  "documentLayoutRootLayer": "Region root",
+  "documentLayoutTypedAuthoringNote": "Typed sample layout. Full data and style editing is planned for the next editor stage.",
+  "documentLayoutRepeatedSample": "Repeated sample group",
+  "documentLayoutDataWarning": "Sample data missing, incompatible or limited",
+  "documentLayoutDataSource": "Sample source",
+  "documentLayoutSampleCargo": "Cargo items",
+  "documentLayoutSampleTransactions": "Sample transactions",
+  "documentLayoutSampleSummaries": "Sample summaries",
+  "documentLayoutNoData": "Original content",
+  "documentLayoutScalarFields": "Document fields",
+  "documentLayoutRowFields": "Fields in each row",
+  "documentLayoutAuthoringRejected": "This change is not valid for the current layout. Check the group or data settings.",
+  "documentLayoutAddColumn": "Add column",
+  "documentLayoutFixedWidth": "Fixed width (mm)",
+  "documentLayoutColumnHeading": "Column title",
+  "documentLayoutHeaderStyle": "Header appearance",
+  "documentLayoutBodyStyle": "Cell appearance",
+  "documentLayoutLineHeight": "Line spacing",
+  "documentLayoutWrapText": "Wrap long text",
+  "documentLayoutMaxLines": "Maximum lines (0 = automatic)",
+  "documentLayoutOverflowClip": "Clip extra text",
+  "documentLayoutOverflowEllipsis": "Show ellipsis",
+  "documentLayoutInheritStyle": "Reset to original style",
+  "documentLayoutPageFlow": "Page arrangement",
+  "documentLayoutKeepTogether": "Keep together",
+  "documentLayoutBreakBefore": "New page before",
+  "documentLayoutBreakAfter": "New page after",
+  "documentLayoutChangeSource": "Replace sample source",
+  "documentLayoutReplaceSourceNote": "Changing this source replaces its column setup or conditions. Undo restores the previous setup.",
+  "documentLayoutRepeatColumnNote": "Choose vertical arrangement before repeating this group.",
+  "documentLayoutApplyChange": "Apply",
+  "documentLayoutInvalidValue": "Enter a valid value",
+  "documentLayoutValueFormat": "Value display",
+  "documentLayoutStandardFormat": "Standard",
+  "documentLayoutSignedFormat": "With plus/minus",
+  "documentLayoutCodeFormat": "Status code",
+  "documentLayoutFontFamily": "Font: Vazir",
+  "documentLayoutStyleRules": "Conditional appearance",
+  "documentLayoutAddRule": "Add rule",
+  "documentLayoutEditRule": "Edit rule",
+  "documentLayoutEqualTo": "Equals",
+  "documentLayoutLessThan": "Less than",
+  "documentLayoutGreaterThan": "Greater than",
+  "documentLayoutCompareValue": "Compare with",
+  "documentLayoutSampleMoneyValue": "Sample amount (e.g. 125.50)",
+  "documentLayoutCurrencyCode": "Currency code (e.g. AFN)",
+  "documentLayoutSampleDateValue": "Sample date (YYYY-MM-DD)",
+  "documentLayoutRulePriority": "The first matching rule is used.",
+  "documentLayoutLayoutWarnings": "Preview notices",
+  "documentLayoutIncompatibleSample": "Incompatible sample value",
+  "documentLayoutTableTooWide": "Columns do not fit",
+  "documentLayoutUnmeasuredContent": "Content could not be measured",
+  "documentLayoutRebindFields": "Choose replacement fields",
+  "documentLayoutRebindNote": "Choose a field for each affected item, or restore its original content. Compatible fields and conditions are kept. Apply changes together, or cancel.",
+  "documentLayoutRebindClear": "Restore original content",
+  "documentLayoutRowRebind": "Row field",
+  "documentLayoutCurrentField": "Current field",
+  "documentLayoutTableHeightNote": "Use fit content for rows that grow with long descriptions.",
+  "documentLayoutGroupDrop": "Move inside this group",
+  "documentLayoutComplexStatement": "Complex sample statement",
+  "documentLayoutFlowPreviewNote": "Preview of explicit page breaks only. Long content is not automatically split; this is not print output.",
+  "documentLayoutFlowSection": "Section",
+  "documentLayoutAiOrientation": "Paper orientation",
+  "documentLayoutAiLanguage": "Template language",
+  "documentLayoutAiBrief": "Design description (optional)",
+  "documentLayoutAiBriefHint": "For example: a header, five-column table and two summary cards",
+  "documentLayoutAiBriefInvalid": "Use up to 1200 characters of plain design description.",
+  "documentLayoutAiPrivacy": "Your description is copied verbatim. Do not enter names, account details or real records. Attach a redacted reference image in your AI separately if needed.",
+  "documentLayoutAiTenantUnavailable": "No active company. Open the designer again.",
+  "documentLayoutAiUnderstanding": "Checking your request…",
+  "documentLayoutAiBuilding": "Preparing the layout…",
+  "documentLayoutAiChecking": "Checking the layout…",
+  "documentLayoutAiReviewTitle": "Review the proposed design",
+  "documentLayoutAiLimited": "The design was checked, but further improvements stopped at the limit.",
+  "documentLayoutAiQualityNote": "Check text size, contrast and spacing before applying.",
+  "documentLayoutAiUnableTitle": "Design not applied",
+  "documentLayoutAiStale": "The document or company changed. Start again with the current document.",
+  "documentLayoutAiNoBudget": "No checked design was ready within the limit. Try a simpler request.",
+  "documentLayoutAiNeedsReview": "This request needs more detail or an AI connection. Try a clearer request or a default design.",
+  "documentLayoutAiFailed": "We could not prepare a checked design. Your document is unchanged.",
+  "documentLayoutAiNewDesign": "New design",
+  "documentLayoutAiImproveDesign": "Improve current design",
+  "documentLayoutAiLocalNote": "Leave the description empty for a simple design. Basic design works offline; advanced requests may need a connection.",
+  "documentLayoutAiEditNote": "Describe a specific change. The current design stays unchanged until you apply the preview.",
+  "documentLayoutAiEditHint": "For example: make the paper A5 landscape, remove the logo",
+  "documentLayoutAiLocalHint": "For example: A5 landscape, simple design, no logo or table",
+  "documentLayoutAiSettings": "Design settings",
+  "documentLayoutAiDocumentType": "Document type",
+  "documentLayoutAiGeneric": "General document",
+  "documentLayoutAiInvoice": "Freight invoice",
+  "documentLayoutAiReport": "Report",
+  "documentLayoutAiAuto": "Automatic",
+  "documentLayoutAiGenerate": "Prepare design",
+  "documentLayoutAiRetry": "Try again",
+  "documentLayoutAiDefaultDesign": "Prepare simple default design",
+  "documentLayoutUnifiedTitle": "Document preview",
+  "documentLayoutUnifiedSampleNote": "Sample only · not real company data. Preview 96 DPI; test PDF 300 DPI.",
+  "documentLayoutUnifiedClose": "Close",
+  "documentLayoutUnifiedError": "Preview could not open",
+  "documentLayoutUnifiedThumbnails": "Pages",
+  "documentLayoutUnifiedJump": "Go to page",
+  "documentLayoutUnifiedFitWidth": "Fit width",
+  "documentLayoutUnifiedInvalidPage": "Enter a valid page number",
+  "documentLayoutUnifiedPdfWorking": "Preparing sample PDF",
+  "documentLayoutUnifiedPdfDone": "Sample PDF verified; temporary file removed. Nothing saved or shared.",
+  "documentLayoutUnifiedPdf": "Test PDF",
+  "documentLayoutUnifiedActions": "Output actions",
+  "documentLayoutUnifiedSave": "Save",
+  "documentLayoutUnifiedShare": "Share",
+  "documentLayoutUnifiedPrint": "Print",
+  "documentLayoutUnifiedUnavailable": "Not available yet",
+  "documentLayoutUnifiedOpen": "View rendered pages",
+  "documentLayoutOutputCenter": "Print & documents",
+  "documentLayoutOutputTemplates": "Document templates",
+  "documentLayoutOutputTemplateNote": "Open the existing company template workspace. Template storage is unchanged.",
+  "documentLayoutOutputPdfSettings": "PDF settings",
+  "documentLayoutOutputPrinterSettings": "Printer settings",
+  "documentLayoutOutputQualityNote": "Higher DPI improves raster detail and may increase file size and memory use. Paper size stays unchanged.",
+  "documentLayoutOutputGeneral": "General default",
+  "documentLayoutOutputPdfQuality": "PDF quality",
+  "documentLayoutOutputPreviewQuality": "Preview quality",
+  "documentLayoutOutputInherit": "Use inherited default",
+  "documentLayoutOutputEffective": "Effective quality",
+  "documentLayoutOutputReset": "Reset this selection",
+  "documentLayoutOutputLoadFailed": "Settings could not be loaded or saved. Try again.",
+  "documentLayoutOutputPrinterNote": "Printer selection is local to this device and account. Printing is not enabled here.",
+  "documentLayoutOutputPrinterFailed": "Printer discovery failed.",
+  "documentLayoutOutputSystemPrinter": "This platform uses the system print dialog; direct selection is unavailable.",
+  "documentLayoutOutputNoPrinters": "No printers reported by the system.",
+  "documentLayoutOutputSavedUnavailable": "The saved printer is not available. Select another or clear it.",
+  "documentLayoutOutputSystemDefault": "System default",
+  "documentLayoutOutputClearPrinter": "Clear saved printer",
+  "documentLayoutOutputRefreshPrinters": "Refresh printers",
+  "documentLayoutOutputDriverNote": "Copies, thermal driver settings and hardware DPI are not exposed by the current API. PDF DPI is not printer hardware DPI.",
+  "documentLayoutOutputBusinessPrinting": "Existing logo and waybill settings",
+  "documentLayoutOutputReceipt": "Receipt",
+  "documentLayoutOutputPayment": "Payment",
+  "documentLayoutOutputExpense": "Expense",
+  "documentLayoutOutputWaybill": "Waybill",
+  "documentLayoutOutputInvoice": "Freight invoice",
+  "documentLayoutOutputStatement": "Party statement",
+  "documentLayoutOutputReport": "Report",
+  "documentLayoutOutputTrip": "Trip",
+  "documentLayoutOutputOther": "Other / generic",
+  "documentLayoutOutputSampleOnly": "Sample only; not actual company data.",
+  "wnHealthTitle": "Windows notification health",
+  "wnHealthIntro": "Read-only check. Windows controls delivery; nothing is changed automatically.",
+  "wnHealthApp": "Transity alerts",
+  "wnHealthAudio": "Sound and volume",
+  "wnHealthFocus": "Focus and interruptions",
+  "wnHealthNotifications": "Notification permission",
+  "wnHealthBanners": "Banner",
+  "wnHealthCenter": "Notification center",
+  "wnHealthSound": "Notification sound",
+  "wnHealthPriority": "Priority",
+  "wnHealthCount": "Visible notification count",
+  "wnHealthFocusAssist": "Focus Assist",
+  "wnHealthDnd": "Do Not Disturb",
+  "wnHealthPriorityList": "Allowed apps during focus",
+  "wnHealthMute": "System mute",
+  "wnHealthVolume": "System volume",
+  "wnHealthSystemSoundsMute": "System sounds muted",
+  "wnHealthSystemSoundsVolume": "System sounds volume",
+  "wnHealthAppMute": "App mixer mute",
+  "wnHealthAppVolume": "App mixer volume",
+  "wnHealthUnknown": "Unknown",
+  "wnHealthManual": "Check in Windows",
+  "wnHealthUnsupported": "Unavailable",
+  "wnHealthBlocked": "Blocked by system policy",
+  "wnHealthDenied": "Access denied",
+  "wnHealthError": "Check failed",
+  "wnHealthEnabled": "On",
+  "wnHealthDisabled": "Off",
+  "wnHealthMuted": "Muted",
+  "wnHealthUnmuted": "Not muted",
+  "wnHealthRefresh": "Refresh",
+  "wnHealthGuide": "Settings guide",
+  "wnHealthOpenNotifications": "Windows notifications",
+  "wnHealthOpenMixer": "Volume mixer",
+  "wnHealthOpenFocus": "Focus settings",
+  "wnHealthTest": "Test notification",
+  "wnHealthCopy": "Copy diagnostics",
+  "wnHealthCopied": "Diagnostics copied",
+  "wnHealthOpenQuestion": "Open Windows Settings?",
+  "wnHealthOpenMessage": "Only Settings will open. Change the options yourself if you wish; Transity will not write any settings.",
+  "wnHealthOpen": "Open Settings",
+  "wnHealthCancel": "Cancel",
+  "wnHealthClose": "Close",
+  "wnHealthTestSent": "Sent to Windows. Check the banner, sound and notification center yourself.",
+  "wnHealthTestFailed": "Test notification could not be sent.",
+  "wnHealthLaunchFailed": "Settings could not be opened. Open Windows Settings manually.",
+  "wnHealthAudioNote": "Default audio device only. App mixer sound is not the same as toast sound.",
+  "wnHealthGuideApp": "In Windows Settings > System > Notifications, select Transity. Enable banners, notification center and sound if available. Review priority and count; choose High or 20 only if those options are offered.",
+  "wnHealthGuide10": "Windows 10: in Focus Assist, check Priority only and its priority list. Add Transity if offered and desired. Alarms only may still suppress it.",
+  "wnHealthGuide11": "Windows 11: in Notifications, review Do Not Disturb and Set priority notifications. Add Transity if offered and desired. High app priority alone is not a DND exemption.",
+  "wnHealthNoUndo": "No automatic change or undo is available. Changes made in Windows Settings must be undone there.",
+  "wnHealthChecking": "Checking Windows…",
+  "wnHealthHigh": "High, if offered",
+  "wnHealthCount20": "20, if offered",
+  "wnHealthNoSession": "No matching audio session",
+  "wnHealthNoDevice": "No default audio device",
+  "wnHealthUserDisabled": "Disabled for Windows user",
+  "wnHealthAppDisabled": "Disabled for Transity",
+  "wnHealthSenderNotReady": "Notification sender not ready",
+  "officialTemplateLibrarySyntheticPreview": "Synthetic preview",
+  "officialTemplateLibraryClose": "Close",
+  "officialTemplateLibraryPartyStatement": "Party statement",
+  "officialTemplateLibraryWaybill": "Waybill",
+  "officialTemplateLibraryFreightInvoice": "Freight invoice",
+  "officialTemplateLibraryReceipt": "Receipt",
+  "officialTemplateLibraryPayment": "Payment",
+  "officialTemplateLibraryExpense": "Expense",
+  "officialTemplateLibraryCompanyReport": "Company report",
+  "officialTemplateLibraryLedgerReport": "Ledger report",
+  "officialTemplateLibraryOperationalReport": "Operational report",
+  "officialTemplateLibraryAnalysisReport": "Analysis report",
+  "officialTemplateLibraryOverviewReport": "Overview report",
+  "officialTemplateLibraryUnavailable": "Unavailable",
+  "officialTemplateLibraryTemplate": "Template",
+  "officialTemplateLibraryPublished": "Published",
+  "officialTemplateLibraryRetired": "Retired",
+  "officialTemplateLibrarySafetyWithdrawn": "Safety withdrawn",
+  "officialTemplateLibraryBeta": "Beta",
+  "officialTemplateLibraryStable": "Stable",
+  "officialTemplateLibraryNotAvailableForUse": "Not available for use",
+  "officialTemplateLibraryPreview": "Preview",
+  "officialTemplateLibraryInstalled": "Installed",
+  "officialTemplateLibraryUpdate": "Update",
+  "officialTemplateLibraryDownload": "Download",
+  "officialTemplateLibraryTemplates": "Templates",
+  "officialTemplateLibraryRefresh": "Refresh",
+  "officialTemplateLibraryOfficial": "Official",
+  "officialTemplateLibraryInstalled2": "Installed",
+  "officialTemplateLibrarySearchTemplates": "Search templates",
+  "officialTemplateLibraryAllCategories": "All categories",
+  "officialTemplateLibraryAllChannels": "All channels",
+  "officialTemplateLibraryOfflineLastObservedCatalog": "Offline: last observed catalog",
+  "officialTemplateLibraryCouldNotCompleteTheRequest": "Could not complete the request.",
+  "officialTemplateLibraryRetry": "Retry",
+  "officialTemplateLibraryDownloadingTemplate": "Downloading template",
+  "officialTemplateLibraryCancel": "Cancel",
+  "officialTemplateLibraryNoTemplates": "No templates",
+  "officialTemplateLibraryTryAnotherDocumentTypeOrRefresh": "Try another document type or refresh.",
+  "officialTemplateLibraryMoreTemplates": "More templates",
+  "officialTemplateLibraryInstallTheNewVersion": "Install the new version?",
+  "officialTemplateLibraryConfirm": "Confirm",
+  "officialTemplateLibraryLocalName": "Local name",
+  "officialTemplateLibraryName": "Name",
+  "officialTemplateLibrarySave": "Save",
+  "officialTemplateLibraryRestoreThePreviousVersion": "Restore the previous version?",
+  "officialTemplateLibraryRemoveThisTemplateFromThisDevice": "Remove this template from this device?",
+  "officialTemplateLibraryIncompatible": "Incompatible",
+  "officialTemplateLibraryDefault": "Default",
+  "officialTemplateLibraryUpdateAvailable": "Update available",
+  "officialTemplateLibraryCurrentSelection": "Current selection",
+  "officialTemplateLibraryUseTemplate": "Use template",
+  "officialTemplateLibraryActions": "Actions",
+  "officialTemplateLibraryTemplateDetails": "Template details",
+  "officialTemplateLibraryUseAsDefault": "Use as default",
+  "officialTemplateLibraryRenameLocally": "Rename locally",
+  "officialTemplateLibraryRestoreOriginalName": "Restore original name",
+  "officialTemplateLibraryClearDefault": "Clear default",
+  "officialTemplateLibraryRestorePreviousVersion": "Restore previous version",
+  "officialTemplateLibraryRemoveFromDevice": "Remove from device",
+  "officialTemplateLibraryDownloadSize": "Download size",
+  "officialTemplateLibraryPreviousVersion": "Previous version",
+  "officialTemplateLibraryLatestAvailableVersion": "Latest available version",
+  "officialTemplateLibraryLatestVersionNotChecked": "Latest version not checked",
+  "officialTemplateLibraryNoNewerCompatibleVersionObserved": "No newer compatible version observed",
+  "officialTemplateLibraryThisTemplateIsNotAvailable": "This template is not available.",
+  "officialTemplateLibraryBrowseTemplates": "Browse templates",
+  "officialTemplateLibraryDownloadCancelled": "Download cancelled",
+  "officialTemplateLibraryBrowseOfficialTemplates": "Browse official templates",
+  "eduTitle": "Transity Learning Center",
+  "eduComingSoon": "We are creating tutorials. They will be available soon.",
+  "eduSearch": "Search tutorials",
+  "eduAll": "All",
+  "eduNoResults": "No matching tutorials.",
+  "eduUnavailable": "Connect to the internet to view tutorials, or try again.",
+  "eduRetry": "Try again",
+  "eduRefresh": "Refresh",
+  "eduMenu": "Open menu",
+  "eduPlaybackError": "The video could not play. Check your internet connection or video player and try again."
+}
