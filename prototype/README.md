@@ -1,4 +1,4 @@
-# Transit Simple — TS-P02
+# Transit Simple — TS-P03
 
 Static HTML/CSS/ES modules, no runtime dependencies. Run from repository root:
 ```sh
@@ -11,6 +11,8 @@ Vercel: import yasersabri580-oss/transit-simple, production branch main, Root Di
 
 GitHub Pages alternative: Settings > Pages > Deploy from a branch > main > / (root) > Save. Open the project's /prototype/ URL. Only use fictional demo information: Pages may be public.
 
-Company, persons, receipts, payments, four cashboxes, incomes and expenses are editable. Dashboard balances are calculated from active records. Other routes remain explicit placeholders. Documents are interactive previews only, not production printing. All data is browser-local; no sync or backup, no guarantee of offline reload. Logo must be PNG/JPEG/WebP up to 2 MB. Browser storage quota may be lower. Use only fictional information in this prototype.
+Company, persons, receipts, payments, four cashboxes, incomes and expenses are editable. Dashboard balances are calculated from active records. Vehicles, direct expenses and independent waybills are editable. Border cargo and reports remain explicit placeholders. Documents are interactive previews only, not production printing. All data is browser-local; no sync or backup, no guarantee of offline reload. Logo must be PNG/JPEG/WebP up to 2 MB. Browser storage quota may be lower. Use only fictional information in this prototype.
 
 Money is represented by integer minor-unit strings in JSON and BigInt for calculations: AFN/IRT scale 0, USD/EUR scale 2. All fourteen logical collections use one atomic versioned snapshot; preferences use a separate key. Financial logic uses a common ledger with stable registration order, active revisions and tenant-scoped ownership. Category defaults are added idempotently to existing snapshots without clearing preferences or company data.
+
+Waybill weights are entered directly in metric tons, stored as integer millionths of a ton (one gram), and quantities as integer millionths of the selected unit. Input beyond six fractional digits is rejected unless the excess digits are zero. Rate is in currency minor units per ton; final freight is rounded half-up once to currency minor units. Waybill headers and cargo rows are saved in one snapshot; logical ID remains stable across revisions. Deleted drivers and owners remain historical references, not owners of those documents. No financial entries are created by waybills.
