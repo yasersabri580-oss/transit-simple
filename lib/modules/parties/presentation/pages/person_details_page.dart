@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import '../../../../core/widgets/primitives/app_surfaces.dart';
 import '../../../../core/widgets/primitives/app_button.dart';
-import '../../../../core/widgets/compact_list_controls.dart';
+import '../../../../core/widgets/compact_list_controls.dart' hide AppSearchField;
+import '../../../../core/widgets/compound/app_input_fields.dart' show AppSearchField;
+import '../../../../core/widgets/compound/app_dialogs.dart' show AppBottomSheet;
 import '../../../local_finance/presentation/cash_journal_card.dart';
 import '../person_view_data.dart';
 
@@ -27,9 +29,9 @@ class PersonDetailsPage extends StatelessWidget {
 
   Future<void> _filters(BuildContext context) async {
     var draft = query;
-    final result = await showModalBottomSheet<PersonHistoryQuery>(
-      context: context, useSafeArea: true, isScrollControlled: true,
-      builder: (context) => StatefulBuilder(builder: (context, setSheetState) {
+    final result = await AppBottomSheet.show<PersonHistoryQuery>(context,
+      title: listText(context, 'فیلتر معاملات', 'د معاملو چاڼ'), expand: false,
+      body: StatefulBuilder(builder: (context, setSheetState) {
         Future<void> pick(bool from) async {
           final initial = (from ? draft.from : draft.to) ?? DateTime.now();
           final picked = await showDatePicker(context: context, initialDate: initial,
@@ -45,8 +47,6 @@ class PersonDetailsPage extends StatelessWidget {
         return Directionality(textDirection: TextDirection.rtl,
           child: SafeArea(child: SingleChildScrollView(padding: const EdgeInsets.all(16),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Text(listText(context, 'فیلتر معاملات', 'د معاملو چاڼ'),
-                style: Theme.of(context).textTheme.titleMedium),
               Wrap(spacing: 8, children: [
                 ChoiceChip(label: Text(listText(context, 'همه', 'ټول')),
                   selected: draft.kind == null,
@@ -168,7 +168,7 @@ class PersonDetailsPage extends StatelessWidget {
               ],
             ]),
             const SizedBox(height: 4),
-            AppSearchField(value: query.search, activeFilters: query.activeFilters,
+            AppSearchField(initialValue: query.search, hint: listText(context, 'جستجو', 'لټون'), compact: true, debounce: Duration.zero,
               onChanged: (value) => onQueryChanged(query.copyWith(search: value)),
               onFilterPressed: () => _filters(context)),
           ]),
