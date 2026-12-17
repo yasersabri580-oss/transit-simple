@@ -1,4 +1,4 @@
-name: TS-P01 acceptance
+name: TS-P01 and TS-P02 acceptance
 on:
   push:
     branches: [main]
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test prototype/tests/core.test.mjs
+      - run: node --test prototype/tests/*.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -27,3 +27,4 @@ jobs:
           python -m http.server 8000 --bind 127.0.0.1 --directory prototype &
           for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           python prototype/tests/browser_test.py
+          python prototype/tests/financial_browser_test.py
