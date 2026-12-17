@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../person_view_data.dart';
+import '../../../../core/widgets/primitives/app_surfaces.dart';
 import '../../../local_finance/presentation/cash_journal_card.dart';
 
 /// New card, faithful to Simple prototype fin-row: identity and balance only.
@@ -12,7 +13,7 @@ class PersonCard extends StatelessWidget {
     final color = balanceColor(context, person.status);
     final surface = Theme.of(context).brightness == Brightness.dark
         ? Theme.of(context).colorScheme.surfaceContainerLow : Colors.white;
-    return FinanceSurface(onTap: onTap, child: Row(children: [
+    return AppCard(onTap: onTap, child: Row(children: [
       Expanded(flex: 3, child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
