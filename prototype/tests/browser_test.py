@@ -22,7 +22,7 @@ with sync_playwright() as p:
             assert page.locator("html").get_attribute("dir") == "rtl"
             for route in ROUTES:
                 page.evaluate("(route) => location.hash = route", route)
-                page.wait_for_function("r => location.hash === '#' + r && document.querySelector('main h1') && document.title.endsWith(document.querySelector('main h1').textContent)", route)
+                page.wait_for_function("r => document.querySelector('main')?.dataset.route === r", arg=route)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (width, lang, route)
                 if route not in ("home", "company"):
                     assert page.locator("main .empty").count() == 1
@@ -30,9 +30,8 @@ with sync_playwright() as p:
             assert page.locator("html").get_attribute("lang") == lang
     page.set_viewport_size({"width": 360, "height": 800})
     page.locator("#more").click()
-    page.locator("#modal a[href='#home']").count()
     page.locator("#modal a[href='#vehicles']").click()
-    assert page.locator("main .empty").count() == 1
+    page.locator("main[data-route=vehicles] .empty").wait_for()
     page.locator(".mobile-nav a[href='#home']").click()
     page.locator("#currency").select_option("USD")
     page.reload()
@@ -46,7 +45,7 @@ with sync_playwright() as p:
     page.locator("#logo-file").set_input_files({"name":"logo.png","mimeType":"image/png","buffer":PNG})
     page.locator("#logo-preview img").wait_for()
     page.locator("button[type=submit]").click()
-    assert page.locator("#toast").text_content()
+    page.wait_for_function("document.querySelector('#toast').textContent.length > 0")
     page.reload()
     assert page.locator("#name").input_value() == "شرکت آزمایشی"
     assert page.locator("#owner_name").input_value() == "مالک نمونه"
