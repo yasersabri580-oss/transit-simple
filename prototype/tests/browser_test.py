@@ -6,7 +6,7 @@ URL = "http://127.0.0.1:8000/"
 ROUTES = ["home", "persons", "receipts", "payments", "cashboxes", "incomes", "expenses", "vehicles", "waybills", "shipments", "reports", "company"]
 PNG = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jR3sAAAAASUVORK5CYII=")
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    browser = p.chromium.launch(channel="chrome")
     page = browser.new_page()
     errors, external = [], []
     page.on("pageerror", lambda e: errors.append(str(e)))
