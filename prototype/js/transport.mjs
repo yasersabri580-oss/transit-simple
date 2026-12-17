@@ -1,5 +1,4 @@
 import {parseMinor,parseAmount,formatMinor,normalizeDigits,currencies} from './numbers.mjs';
-import {activeRecords} from './store.mjs';
 import {ledger,period,total} from './finance.mjs';
 export const vehicleTypes=['tiller','trailer','tenWheel','sixWheel','fourWheel','containerTruck','tanker','other'];
 export const cargoUnits=['sack','carton','piece','package','kg','ton'];
@@ -58,3 +57,5 @@ return s.saveWaybill(id,f,items.map(normalizeItem))
 }
 export const billWeight=n=>formatMinor(n,weightScale);
 export const itemQuantity=n=>formatMinor(n,quantityScale);
+export function quantityGroups(items){const groups=new Map();for(const row of items){const key=row.unit_key?'key:'+row.unit_key:'custom:'+row.unit;const prev=groups.get(key);groups.set(key,{unit:row.unit,unit_key:row.unit_key,quantity:(prev?.quantity??0n)+BigInt(row.quantity)})}return [...groups.values()]}
+export const sortBills=rows=>[...rows].sort((a,b)=>(b.initial_order??b.id)-(a.initial_order??a.id));

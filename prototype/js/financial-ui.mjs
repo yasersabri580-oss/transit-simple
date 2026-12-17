@@ -12,7 +12,8 @@ const people=()=>store.select('persons');
 const person=id=>people().find(p=>p.id===id);
 const categories=k=>store.select('financial_categories').filter(x=>x.type===k);
 const category=r=>categoryName(store.select('financial_categories').find(x=>x.id===r.category_id),t);
-const label=r=>r.person_id?person(r.person_id)?.name??'':catKind(r.kind)?category(r):t(r.kind);
+const vehicleLabel=id=>{if(id==null)return '';const v=store.snapshot.collections.vehicles.find(x=>x.id===id&&x.tenant_id===store.snapshot.tenant_id);return v?t('vehicle_number')+' '+(v.vehicle_number||v.plate_number||v.chassis_number):''};
+const label=r=>r.person_id?person(r.person_id)?.name??'':catKind(r.kind)?[category(r),vehicleLabel(r.vehicle_id)].filter(Boolean).join(' · '):t(r.kind);
 const rows=()=>ledger(store.snapshot,currency());
 const amount=(n,c=currency())=>'<bdi class="number">'+esc(formatAmount(n,c))+'</bdi>';
 const money=(n,c=currency())=>amount(n,c)+' <small>'+esc(t(c))+'</small>';
@@ -34,6 +35,7 @@ function operationForm(k,old=null,personId=null,refs={}){const c=old?.currency??
 const categoryOptions=()=>[['',t('choose')],...categories(k).map(r=>[String(r.id),categoryName(r,t)])];
 let extra='';if(isPerson(k))extra=search('person-search',t('search'))+selectField('op-person',t('person'),personOptions(),String(sel??''));
 if(catKind(k))extra=selectField('op-category',t('category'),categoryOptions(),String(cat??''))+'<div class="category-add">'+field('new-category',t('newCategory'))+action('newCategory','type="button" id="add-category"')+'</div>';
+if(k==='expense'&&(old?.vehicle_id??refs.vehicle_id)!=null)extra='<p class="muted">'+esc(vehicleLabel(old?.vehicle_id??refs.vehicle_id))+'</p>'+extra;
 const d=showDialog(t(old?'edit':k),'<form class="form" novalidate>'+extra+numericInput('op-amount',t('amount'),old?formatAmount(old.amount,c):'')+(k==='addition'?'<p>'+esc(t(c))+'</p>':selectField('op-currency',t('currency'),currencies.map(x=>[x,t(x)]),c))+textfield('op-description',t('description'),old?.description)+dateField('op-date','date',old?.transaction_date??today())+endForm(),t('close'),true);
 if(isPerson(k)){d.querySelector('#person-search').oninput=e=>{const s=d.querySelector('#op-person'),prev=s.value;const q=e.target.value;const options=personOptions().filter(([id,name])=>!id||matches(q,name));s.innerHTML=options.map(([id,name])=>'<option value="'+esc(id)+'">'+esc(name)+'</option>').join('');if(options.some(([id])=>id===prev))s.value=prev;else if(options.length===2)s.value=options[1][0]}}
 if(catKind(k)){d.querySelector('#add-category').onclick=()=>{const error=d.querySelector('[role=alert]');try{const row=saveCategory(store,k,value('new-category'));const s=d.querySelector('#op-category');s.innerHTML=categoryOptions().map(([id,name])=>'<option value="'+esc(id)+'">'+esc(name)+'</option>').join('');s.value=String(row.id);d.querySelector('#new-category').value='';error.textContent='';error.className=''}catch(e){error.textContent=safeError(e);error.className='error'}}}
