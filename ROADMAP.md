@@ -3,7 +3,7 @@
 مرجع الزامی: [AGENTS.md](AGENTS.md). قبل از هر تسک آن را کامل بخوانید. این نقشه راه فقط فاز پروتوتایپ است؛ طراحی Flutter، دیتابیس واقعی، سرور و ادغام موتور قالب به فاز آینده موکول شده‌اند.
 
 ## وضعیت و روش کار
-- [ ] TS-P01 — Foundation & design system
+- [x] TS-P01 — Foundation & design system — تکمیل و تست شد (۵ تست Node و ۱۲۰ ترکیب مسیر/اندازه/زبان در Chrome؛ [نتیجه آزمون](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49981226388))
 - [ ] TS-P02 — People & money
 - [ ] TS-P03 — Vehicles & waybills
 - [ ] TS-P04 — Border cargo & goods
