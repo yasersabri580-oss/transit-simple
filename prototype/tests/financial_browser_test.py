@@ -7,13 +7,13 @@ with sync_playwright() as p:
         for lang in ("fa-AF","ps-AF"):
             page=browser.new_page(viewport={"width":width,"height":900})
             errors=[]; external=[]
-            page.on("pageerror",lambda e: errors.append(str(e)))
+            page.on("pageerror",lambda e: (errors.append(str(e)),print("PAGE ERROR:",str(e),flush=True)))
             page.on("console",lambda m: errors.append(m.text) if m.type=="error" else None)
             page.on("request",lambda r: external.append(r.url) if not r.url.startswith((URL,"data:")) else None)
             page.goto(URL);page.locator("#language").select_option(lang)
             def go(route):
                 page.evaluate("(r)=>location.hash=r",route)
-                page.wait_for_function("r=>document.querySelector('main')?.dataset.route===r.split('/')[0]",arg=route)
+                page.wait_for_function("r=>location.hash==='#'+r && document.querySelector('main')?.dataset.route===r.split('/')[0]",arg=route)
             def click(selector):
                 page.locator(selector).click()
             def save():
@@ -39,7 +39,7 @@ with sync_playwright() as p:
                 check();save();check()
             go("persons");click("#add-person");page.locator("#p-name").fill("Test Person");page.locator("#p-phone").fill("0700123456");save()
             page.locator("#filter-search").fill("0700123456");assert page.locator("#finance-list a").count()==1
-            click("#finance-list a");page.locator("#person-balance").wait_for()
+            click("#finance-list a");page.wait_for_function("location.hash==='#persons/1'");page.locator("#person-balance").wait_for()
             op("payment",10000,True);op("receive",4000,True)
             assert "6,000" in page.locator("#person-balance").inner_text()
             click("#statement");assert "6,000" in page.locator("#modal").inner_text();click("#modal [data-close]")
