@@ -1,7 +1,7 @@
 name: TS-P01 through TS-P05 acceptance
 on:
   push:
-    branches: [main, ts-p05-acceptance]
+    branches: [main]
     paths:
       - 'prototype/**'
       - '.github/workflows/ts-p01-test.yml'
