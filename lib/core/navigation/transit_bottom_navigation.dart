@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/nova_bottom_navigation_bar.dart';
 
 /// Stable navigation identities. No finance operation or business rule here.
 enum TransitTab { home, persons, waybills, incomingCargo, reports }
@@ -25,84 +26,13 @@ class TransitBottomNavigation extends StatelessWidget {
       (TransitTab.incomingCargo, ps ? 'راتلونکي بارونه' : 'بارهای ورودی', Icons.move_to_inbox_outlined, Icons.move_to_inbox_rounded),
       (TransitTab.reports, ps ? 'راپورونه' : 'گزارش‌ها', Icons.bar_chart_outlined, Icons.bar_chart_rounded),
     ];
-    final theme = Theme.of(context);
-    final colors = theme.colorScheme;
     return Directionality(
       textDirection: TextDirection.rtl,
-      child: Material(
-        color: colors.surface,
-        child: SafeArea(
-          top: false,
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              border: Border(top: BorderSide(color: colors.outlineVariant)),
-            ),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 4),
-              child: IntrinsicHeight(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    for (final (tab, label, icon, activeIcon) in destinations)
-                      Expanded(
-                        child: Semantics(
-                          selected: selectedTab == tab,
-                          button: true,
-                          label: label,
-                          onTap: () => onSelected(tab),
-                          excludeSemantics: true,
-                          child: InkWell(
-                            key: ValueKey(tab),
-                            onTap: () => onSelected(tab),
-                            child: ConstrainedBox(
-                              constraints: const BoxConstraints(minHeight: 60),
-                              child: Padding(
-                                padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 4),
-                                child: Column(
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  children: [
-                                    Container(
-                                      constraints: const BoxConstraints(minWidth: 42, minHeight: 30),
-                                      decoration: BoxDecoration(
-                                        borderRadius: BorderRadius.circular(16),
-                                        color: selectedTab == tab
-                                            ? colors.secondaryContainer
-                                            : Colors.transparent,
-                                      ),
-                                      child: Icon(
-                                        selectedTab == tab ? activeIcon : icon,
-                                        size: 23,
-                                        color: selectedTab == tab
-                                            ? colors.onSecondaryContainer
-                                            : colors.onSurfaceVariant,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 3),
-                                    Text(
-                                      label,
-                                      textAlign: TextAlign.center,
-                                      style: theme.textTheme.labelSmall?.copyWith(
-                                        color: selectedTab == tab
-                                            ? colors.onSurface
-                                            : colors.onSurfaceVariant,
-                                        fontWeight: selectedTab == tab
-                                            ? FontWeight.w700
-                                            : FontWeight.w500,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
+      child: NovaBottomNavigationBar(
+        labels: [for (final destination in destinations) destination.$2],
+        icons: [for (final destination in destinations) destination.$3],
+        selectedIndex: selectedTab.index,
+        onTabItemSelected: (index) => onSelected(destinations[index].$1),
       ),
     );
   }
