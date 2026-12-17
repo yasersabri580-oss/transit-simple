@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
-import '../../../../core/widgets/compact_list_controls.dart';
+import '../../../../core/widgets/primitives/app_button.dart';
+import '../../../../core/widgets/compact_list_controls.dart' hide AppSearchField;
+import '../../../../core/widgets/compound/app_input_fields.dart' show AppSearchField;
+import '../../../../core/widgets/compound/app_dialogs.dart' show AppBottomSheet;
 import '../person_view_data.dart';
 import '../widgets/person_card.dart';
 
@@ -18,13 +21,11 @@ class PartiesPage extends StatelessWidget {
   final bool loading;
 
   Future<void> _filters(BuildContext context) async {
-    final result = await showModalBottomSheet<PersonsQuery>(
-      context: context, useSafeArea: true, builder: (context) => Directionality(
+    final result = await AppBottomSheet.show<PersonsQuery>(context,
+      title: listText(context, 'فیلتر اشخاص', 'د اشخاصو چاڼ'), expand: false, body: Builder(builder: (context) => Directionality(
         textDirection: TextDirection.rtl,
         child: SafeArea(child: Padding(padding: const EdgeInsets.all(16),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text(listText(context, 'فیلتر اشخاص', 'د اشخاصو چاڼ'),
-              style: Theme.of(context).textTheme.titleMedium),
             ListTile(title: Text(listText(context, 'همه', 'ټول')),
               selected: query.status == null,
               onTap: () => Navigator.pop(context, query.copyWith(clearStatus: true))),
@@ -34,7 +35,7 @@ class PartiesPage extends StatelessWidget {
                 onTap: () => Navigator.pop(context, query.copyWith(status: status))),
           ]),
         )),
-      ));
+      )));
     if (result != null) onQueryChanged(result);
   }
 
@@ -48,11 +49,11 @@ class PartiesPage extends StatelessWidget {
         header: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Row(children: [
             Expanded(child: Text('اشخاص', style: Theme.of(context).textTheme.titleLarge)),
-            FilledButton.icon(onPressed: onAdd, icon: const Icon(Icons.person_add_outlined, size: 18),
-              label: Text(listText(context, 'افزودن', 'زیاتول'))),
+            AppButton(onPressed: onAdd, icon: Icons.person_add_outlined,
+              label: listText(context, 'افزودن', 'زیاتول')),
           ]),
           const SizedBox(height: 4),
-          AppSearchField(value: query.search, activeFilters: query.status == null ? 0 : 1,
+          AppSearchField(initialValue: query.search, hint: listText(context, 'جستجو', 'لټون'), compact: true, debounce: Duration.zero,
             onChanged: (value) => onQueryChanged(query.copyWith(search: value)),
             onFilterPressed: () => _filters(context)),
           const SizedBox(height: 4),
