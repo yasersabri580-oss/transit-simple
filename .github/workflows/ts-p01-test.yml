@@ -1,4 +1,4 @@
-name: TS-P01 through TS-P03 acceptance
+name: TS-P01 through TS-P04 acceptance
 on:
   push:
     branches: [main]
@@ -30,3 +30,5 @@ jobs:
           python prototype/tests/financial_browser_test.py
 
           python prototype/tests/transport_browser_test.py
+
+          python prototype/tests/cargo_browser_test.py
