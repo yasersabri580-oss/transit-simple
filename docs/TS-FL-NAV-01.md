@@ -1,0 +1,5 @@
+# TS-FL-NAV-01 — Mobile bottom navigation
+Owner request: exactly five permanent RTL tabs: خانه، اشخاص، بارنامه‌ها، بارهای ورودی، گزارش‌ها. Remove receive, payment and more from bottom navigation only. Existing finance operations are not removed; Home retains its shortcuts.
+Added TransitBottomNavigation and TransitMobileShell with stable enum destinations, selected-state feedback, safe area, localized Dari/Pashto labels, and preserved page state using IndexedStack. The host passes actual screens and controls the selected tab; no routes, placeholder feature pages, business logic, permissions, desktop UI or original Transity changes.
+Integration: host initializes selectedTab to TransitTab.home, passes Home and the actual people, waybill, incoming-cargo and report screens, and updates selectedTab on callback. Register the existing localization infrastructure for fa-AF and ps-AF.
+Main had no Flutter pubspec or application entry point at implementation time. Flutter execution, analysis, device rendering and widget tests could not be performed in this task; widget test source supplied. Prototype remains unchanged.
