@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 enum TransitDrawerDestination {
   receipts, payments, incomes, expenses, cashboxes, vehicles, users,
-  company, printTemplates, settings, security, learning, diagnostics,
+  company, printTemplates, settings, security, backup, learning, diagnostics,
 }
 
 class TransitDrawer extends StatelessWidget {
@@ -57,6 +57,7 @@ class TransitDrawer extends StatelessWidget {
         item(TransitDrawerDestination.printTemplates, t('قالب‌های چاپ','د چاپ قالبونه'), Icons.print_outlined),
         item(TransitDrawerDestination.settings, t('تنظیمات برنامه','د پروګرام تنظیمات'), Icons.settings_outlined),
         item(TransitDrawerDestination.security, t('امنیت و قفل برنامه','امنیت او د پروګرام قلف'), Icons.shield_outlined),
+        item(TransitDrawerDestination.backup, t('پشتیبان‌گیری','شاتړ'), Icons.backup_outlined),
         item(TransitDrawerDestination.learning, t('مرکز آموزش','د زده کړې مرکز'), Icons.school_outlined),
         item(TransitDrawerDestination.diagnostics, t('ارسال گزارش و خطا','د راپور او تېروتنې لېږل'), Icons.bug_report_outlined),
       ])),
