@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../../../../core/widgets/primitives/app_surfaces.dart';
+import '../../../../core/widgets/primitives/app_button.dart';
 import '../../../../core/widgets/compact_list_controls.dart';
 import '../../../local_finance/presentation/cash_journal_card.dart';
 import '../person_view_data.dart';
@@ -64,12 +66,12 @@ class PersonDetailsPage extends StatelessWidget {
                   tooltip: listText(context, 'پاک کردن', 'پاکول'),
                   onPressed: () => setSheetState(() => draft = draft.copyWith(clearTo: true)))),
               Row(children: [
-                Expanded(child: OutlinedButton(
+                Expanded(child: AppButton(variant: AppButtonVariant.outline,
                   onPressed: () => setSheetState(() => draft = draft.copyWith(clearKind: true, clearFrom: true, clearTo: true)),
-                  child: Text(listText(context, 'پاک کردن', 'پاکول')))),
+                  label: listText(context, 'پاک کردن', 'پاکول'))),
                 const SizedBox(width: 8),
-                Expanded(child: FilledButton(onPressed: () => Navigator.pop(context, draft),
-                  child: Text(listText(context, 'تطبیق', 'پلي کول')))),
+                Expanded(child: AppButton(onPressed: () => Navigator.pop(context, draft),
+                  label: listText(context, 'تطبیق', 'پلي کول'))),
               ]),
             ]),
           )),
@@ -131,7 +133,7 @@ class PersonDetailsPage extends StatelessWidget {
               ),
             ]),
             const SizedBox(height: 4),
-            FinanceSurface(child: Column(children: [
+            AppCard(child: Column(children: [
               Row(children: [
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(listText(context, 'مانده حساب', 'د حساب پاتې'), style: theme.textTheme.labelSmall),
@@ -157,14 +159,11 @@ class PersonDetailsPage extends StatelessWidget {
             const SizedBox(height: 8),
             Row(children: [
               for (final kind in PersonTransactionKind.values) ...[
-                Expanded(child: OutlinedButton.icon(
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: FinanceCardStyle.readable(context,
-                      FinanceCardStyle.accent(context, transactionVisual(kind)), theme.colorScheme.surface),
-                    minimumSize: const Size(0, 44)),
+                Expanded(child: AppButton(
+                  variant: AppButtonVariant.outline,
                   onPressed: () => onTransaction(kind),
-                  icon: Icon(FinanceCardStyle.identity(transactionVisual(kind)).$2, size: 19),
-                  label: Text(transactionLabel(context, kind)))),
+                  icon: FinanceCardStyle.identity(transactionVisual(kind)).$2,
+                  label: transactionLabel(context, kind))),
                 if (kind == PersonTransactionKind.receive) const SizedBox(width: 8),
               ],
             ]),
