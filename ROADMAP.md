@@ -5,7 +5,7 @@
 ## وضعیت و روش کار
 - [x] TS-P01 — Foundation & design system — تکمیل و تست شد (۵ تست Node و ۱۲۰ ترکیب مسیر/اندازه/زبان در Chrome؛ [نتیجه آزمون](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49981226388))
 - [x] TS-P02 — People & money — تکمیل و تست شد (۱۵ تست Node، ۱۲۰ ترکیب رگرسیون مسیر/اندازه/زبان و ۱۰ سناریوی تعاملی مالی در Chrome؛ [نتیجه آزمون](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49982940542)، [انتشار GitHub Pages](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49982939031))
-- [ ] TS-P03 — Vehicles & waybills
+- [x] TS-P03 — Vehicles & waybills — تکمیل و تست شد (۲۴ تست Node، ۱۲۰ ترکیب مسیر/اندازه/زبان و ۲۰ سناریوی تعاملی P02/P03 در Chrome؛ [نتیجه آزمون](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49984874887)، [انتشار GitHub Pages](https://github.com/yasersabri580-oss/transit-simple/actions/runs/49984872760))
 - [ ] TS-P04 — Border cargo & goods
 - [ ] TS-P05 — Reports, integration & final UX
 
