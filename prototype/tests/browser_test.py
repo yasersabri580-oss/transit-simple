@@ -59,7 +59,7 @@ with sync_playwright() as p:
     assert page.locator("#logo-preview img").count() == 0
     page.locator("#language").select_option("fa-AF")
     page.locator("#name").fill("نام ذخیره نشود")
-    page.evaluate("Storage.prototype.setItem = () => {throw new Error('quota')}")
+    page.evaluate("() => { Storage.prototype.setItem = () => {throw new Error('quota')}; }")
     page.locator("button[type=submit]").click()
     assert page.locator("#form-error").text_content()
     page.reload()
